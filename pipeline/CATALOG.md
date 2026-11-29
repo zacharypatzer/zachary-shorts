@@ -8,7 +8,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 - **MP4 lyric videos**: released songs are on YouTube @zacharypatzer. Drive/early-take videos were sent in chat on Nov 16, 2026 (Drive folder "Lyric Videos" id `1vM0ChQnyB8X59E226k0lO7mpNmx4GRkD`, if saved there). Any video can be rebuilt in ~5 min: restore.sh, download the MP3, then `scripts/drive_build.sh <slug> "<palette>"` (palette in `scripts/prep_song.py` PAL).
 - Lines still to check by ear: `drive_versions/REVIEW.md`.
 
-## Released and new songs (final versions) (50)
+## Released and new songs (final versions) (51)
 
 | Song | Folder | MP3 (Drive id) | Artwork |
 |---|---|---|---|
@@ -47,6 +47,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 | Pray for Somebody Else | `songs/pray_for_somebody_else` | `1VQGutNKcub7QXarw3os6zWte_CxRWqVi` (Pray for Somebody Else (Remastered).mp3) | out/Pray_for_Somebody_Else_Cover.jpg, out/Pray_for_Somebody_Else_Facebook_Vertical.jpg, out/Pray_for_Somebody_Else_Thumbnail.jpg |
 | Put It Together | `songs/put_it_together` | `1SAiRSTnzueAxUqz4TLVKpTmguEJQPFUM` (Put It Together (Remastered).mp3) | out/Put_It_Together_Cover.jpg, out/Put_It_Together_Thumbnail.jpg, out/Put_It_Together_Facebook_Vertical.jpg |
 | Quiet Fire | `songs/quiet_fire` | `1BVf3PiDnIyJKD00p_4iEPkFQ5FneNxMh` (Quiet Fire (Remastered) (2).mp3) | out/Quiet_Fire_Facebook_Vertical.jpg, out/Quiet_Fire_Thumbnail.jpg, qh/covers/quiet_fire.jpg |
+| Rearrange | `songs/rearrange` | (not in Drive yet - add Rearrange (Remastered).mp3) | out/Rearrange_Thumbnail.jpg, out/rearrange_cover.png |
 | Remember Me When I'm Gone | `songs/remember_me_when_im_gone` | `1NH273fQ7vPiDNbw8dLJZ3PGl88mmPWUS` (Remember Me When I'm Gone (Remastered) (3).mp3) | out/Remember_Me_When_Im_Gone_Facebook_Reel_Cover.jpg, out/Remember_Me_When_Im_Gone_Thumbnail.jpg, qh/covers/remember_me_when_im_gone.jpg |
 | Say It Like a Kid Would | `songs/say_it_like_a_kid_would` | `1kYVMrUcu7anLz7LrjDvBqm5qjlxEUUZ6` (Say It Like a Kid Would (Remastered).mp3) | out/Say_It_Like_a_Kid_Would_Facebook_Vertical.jpg, out/Say_It_Like_a_Kid_Would_Cover.jpg, out/Say_It_Like_a_Kid_Would_Thumbnail.jpg |
 | Say Thank You For Me | `songs/say_thank_you_for_me` | `1UI66BCvdR43-fjPIErkGznyl_av6HsQI` (Say Thank You For Me (Remastered) (1).mp3) | out/Say_Thank_You_For_Me_Thumbnail.jpg, out/Say_Thank_You_For_Me_Cover.jpg, out/Say_Thank_You_For_Me_Facebook_Vertical.jpg |
@@ -63,6 +64,16 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 | We Die Before We Quit (rewrite, on hold) | `songs/we_die_v2` (+ `hold/` Suno boxes) | `1kvjouuWyaK90Xxls4e8SiK7FRKK0v6Is` (We Die Before We Quit (Remastered) (12).mp3) | out/We_Die_Before_We_Quit_Facebook_Reel_Cover.jpg, out/We_Die_Before_We_Quit_v2_Facebook_Vertical.jpg, out/We_Die_Before_We_Quit_v2_Thumbnail.jpg, out/We_Die_Before_We_Quit_Thumbnail.jpg |
 | What I'm Livin' | `songs/what_im_livin` | `1nV0E5ivdo0wVyHgUxwBxnpnlx5qkNv9F` (What I'm Livin' (Remastered).mp3) | out/What_Im_Livin_Cover.jpg, out/What_Im_Livin_Facebook_Vertical.jpg, out/What_Im_Livin_Thumbnail.jpg |
 | Who You Stay For | `songs/who_you_stay_for` | `1a90L44h4NOIImtPB-nqSvlKhVoaoNS7m` (Who You Stay For (Remastered).mp3) | out/Who_You_Stay_For_Facebook_Vertical.jpg, out/Who_You_Stay_For_Cover.jpg, out/Who_You_Stay_For_Thumbnail.jpg |
+
+## Added Nov 28, 2026 (folders that weren't listed yet)
+
+| Song | Folder | MP3 (Drive id) | Notes |
+|---|---|---|---|
+| Raise One for Jim | `songs/raise_one_for_jim` | (not in Drive yet - add Raise One for Jim (Remastered).mp3) | lyrics + timings only; no cover/thumbnail yet |
+| I Feel the Weight | `songs/d_i_feel_the_weight` | `1-hU18eFy8HcGtyo-Stt0vePMLQAW1Zhz` (I feel the weight of every heart that's .mp3) | Drive take; transcripts only |
+| A New God Rises (take 2) | `songs/d_a_new_god_rises_v2` | `1HWJK0Q9FvaJYXMf-KlXFCy7W2qUZdKLA` (A New God Rises (1).mp3, likely) | second Drive take; transcripts only |
+| True Strength Isn't Loud (take 2) | `songs/d_true_strength_v2` | `1xIlVj-hLZbjG4FgK0HHDQF5XATW9sgOA` (True Strength Isn't Loud (1).mp3, likely) | second Drive take; transcripts only |
+| Pour One More | `songs/pour_one_more` | none (not through Suno yet) | `draft_lyrics.txt` only |
 
 ## Drive takes (unreleased songs) (24)
 
