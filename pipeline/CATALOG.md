@@ -8,7 +8,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 - **MP4 lyric videos**: released songs are on YouTube @zacharypatzer. Drive/early-take videos were sent in chat on Nov 16, 2026 (Drive folder "Lyric Videos" id `1vM0ChQnyB8X59E226k0lO7mpNmx4GRkD`, if saved there). Any video can be rebuilt in ~5 min: restore.sh, download the MP3, then `scripts/drive_build.sh <slug> "<palette>"` (palette in `scripts/prep_song.py` PAL).
 - Lines still to check by ear: `drive_versions/REVIEW.md`.
 
-## Released and new songs (final versions) (51)
+## Released and new songs (final versions) (52)
 
 | Song | Folder | MP3 (Drive id) | Artwork |
 |---|---|---|---|
@@ -60,6 +60,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 | The Sunrise Kind | `songs/the_sunrise_kind` | `1flYq-Wkuc2oAu5gCsHud_iUn6X4vQQ5s` (The Sunrise Kind (Remastered).mp3) | out/The_Sunrise_Kind_Cover.jpg, out/The_Sunrise_Kind_Thumbnail.jpg, out/The_Sunrise_Kind_Facebook_Vertical.jpg |
 | People Rebuild | `songs/things_break_people_rebuild` | `10P8wHXQWC3kokZWC8mbDkcbRiwav_zCV` (Things Break, People Rebuild (Remastered).mp3) | out/People_Rebuild_Facebook_Vertical.jpg, out/People_Rebuild_Cover.jpg, out/People_Rebuild_Thumbnail.jpg |
 | Unfinished | `songs/unfinished` | `1UhRowAX8l0DCpB6GD8h6WAh7oB5ZpHTV` (Unfinished (Remastered) (1).mp3) | out/Unfinished_Thumbnail.jpg, out/Unfinished_Cover.jpg, out/Unfinished_Facebook_Vertical.jpg, qh/covers/unfinished.jpg |
+| Two Percent | `songs/two_percent` | (add Two_Percent_Remastered.mp3 to Drive) | out/Two_Percent_Cover.jpg, out/Two_Percent_Thumbnail.jpg; cover script scripts/cover_two_percent.py; audio notch at 12.8/15.6 kHz removes Suno whine (song_14 step) |
 | We Die Before We Quit | `songs/we_die_before_we_quit` | `15zLWw6rlE1JdrA56kpNMGPwFLY4wtA0J` (We Die Before We Quit.mp3) | out/We_Die_Before_We_Quit_Facebook_Reel_Cover.jpg, out/We_Die_Before_We_Quit_v2_Facebook_Vertical.jpg, out/We_Die_Before_We_Quit_v2_Thumbnail.jpg, out/We_Die_Before_We_Quit_Thumbnail.jpg, qh/covers/we_die_before_we_quit.jpg |
 | We Die Before We Quit (rewrite, on hold) | `songs/we_die_v2` (+ `hold/` Suno boxes) | `1kvjouuWyaK90Xxls4e8SiK7FRKK0v6Is` (We Die Before We Quit (Remastered) (12).mp3) | out/We_Die_Before_We_Quit_Facebook_Reel_Cover.jpg, out/We_Die_Before_We_Quit_v2_Facebook_Vertical.jpg, out/We_Die_Before_We_Quit_v2_Thumbnail.jpg, out/We_Die_Before_We_Quit_Thumbnail.jpg |
 | What I'm Livin' | `songs/what_im_livin` | `1nV0E5ivdo0wVyHgUxwBxnpnlx5qkNv9F` (What I'm Livin' (Remastered).mp3) | out/What_Im_Livin_Cover.jpg, out/What_Im_Livin_Facebook_Vertical.jpg, out/What_Im_Livin_Thumbnail.jpg |
