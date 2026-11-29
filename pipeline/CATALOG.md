@@ -69,7 +69,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 
 | Song | Folder | MP3 (Drive id) | Notes |
 |---|---|---|---|
-| Raise One for Jim | `songs/raise_one_for_jim` | (not in Drive yet - add Raise One for Jim (Remastered).mp3) | lyrics + timings only; no cover/thumbnail yet |
+| Raise One for Jim | `songs/raise_one_for_jim` | (not in Drive yet - add Raise One for Jim (Remastered).mp3) | PRIVATE one-time song (his call, Nov 28, 2026): never make Shorts or posts of it; keep for the record only |
 | I Feel the Weight | `songs/d_i_feel_the_weight` | `1-hU18eFy8HcGtyo-Stt0vePMLQAW1Zhz` (I feel the weight of every heart that's .mp3) | Drive take; transcripts only |
 | A New God Rises (take 2) | `songs/d_a_new_god_rises_v2` | `1HWJK0Q9FvaJYXMf-KlXFCy7W2qUZdKLA` (A New God Rises (1).mp3, likely) | second Drive take; transcripts only |
 | True Strength Isn't Loud (take 2) | `songs/d_true_strength_v2` | `1xIlVj-hLZbjG4FgK0HHDQF5XATW9sgOA` (True Strength Isn't Loud (1).mp3, likely) | second Drive take; transcripts only |
@@ -95,7 +95,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 | Lone Wolf Rising | `songs/d_lone_wolf_rising` | `1Rj6Lv2G84PFiMEM04AQmzEPUEhb19zsG` | rebuild: drive_versions/scenes/d_lone_wolf_rising.jpg |
 | The Man Behind the Scenes | `songs/d_man_behind_the_scenes` | `1exQok490sd6Z0WNKYtU_w0l3GeIHqeyQ` | rebuild: drive_versions/scenes/d_man_behind_the_scenes.jpg |
 | Maze Made the Man | `songs/d_maze_made_the_man` | `1A-R7Oxh9Eig793GhWissKqGGR7aAB88h` | rebuild: drive_versions/scenes/d_maze_made_the_man.jpg |
-| Monsters Out of Shadows | `songs/d_monsters_out_of_shadows` | `1n3PVqKwWpuez87UYWKDXIOos_eO2pCq1` | rebuild: drive_versions/scenes/d_monsters_out_of_shadows.jpg |
+| Monsters Out of Shadows | `songs/d_monsters_out_of_shadows` | `1n3PVqKwWpuez87UYWKDXIOos_eO2pCq1` | out/Monsters_Out_of_Shadows_Cover.jpg (posted cover, Nov 2026); rebuild: drive_versions/scenes/d_monsters_out_of_shadows.jpg |
 | The Patzer Pro-Files | `songs/d_patzer_pro_files` | `1EVvBTB7g6-RhLfM8unF7_1FwgcfSingo` | rebuild: drive_versions/scenes/d_patzer_pro_files.jpg |
 | Quality Over Quantity | `songs/d_quality_over_quantity` | `1ghra3O2qQB4kBcuBpxNoxjXeMSFsT8wt` | rebuild: drive_versions/scenes/d_quality_over_quantity.jpg |
 | Stranger's Anchor | `songs/d_strangers_anchor` | `1iTeoooCrTMYUhR00TkB_1LpicggPnV0a` | rebuild: drive_versions/scenes/d_strangers_anchor.jpg |
