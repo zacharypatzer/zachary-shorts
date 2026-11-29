@@ -47,7 +47,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 | Pray for Somebody Else | `songs/pray_for_somebody_else` | `1VQGutNKcub7QXarw3os6zWte_CxRWqVi` (Pray for Somebody Else (Remastered).mp3) | out/Pray_for_Somebody_Else_Cover.jpg, out/Pray_for_Somebody_Else_Facebook_Vertical.jpg, out/Pray_for_Somebody_Else_Thumbnail.jpg |
 | Put It Together | `songs/put_it_together` | `1SAiRSTnzueAxUqz4TLVKpTmguEJQPFUM` (Put It Together (Remastered).mp3) | out/Put_It_Together_Cover.jpg, out/Put_It_Together_Thumbnail.jpg, out/Put_It_Together_Facebook_Vertical.jpg |
 | Quiet Fire | `songs/quiet_fire` | `1BVf3PiDnIyJKD00p_4iEPkFQ5FneNxMh` (Quiet Fire (Remastered) (2).mp3) | out/Quiet_Fire_Facebook_Vertical.jpg, out/Quiet_Fire_Thumbnail.jpg, qh/covers/quiet_fire.jpg |
-| Rearrange | `songs/rearrange` | (not in Drive yet - add Rearrange (Remastered).mp3) | out/Rearrange_Thumbnail.jpg, out/rearrange_cover.png |
+| Rearrange | `songs/rearrange` | `1XrzLUuqPLLZeGUZUJxge6sXVZVTJSaUM` (Rearrange (Remastered).mp3) | out/Rearrange_Thumbnail.jpg, out/rearrange_cover.png |
 | Remember Me When I'm Gone | `songs/remember_me_when_im_gone` | `1NH273fQ7vPiDNbw8dLJZ3PGl88mmPWUS` (Remember Me When I'm Gone (Remastered) (3).mp3) | out/Remember_Me_When_Im_Gone_Facebook_Reel_Cover.jpg, out/Remember_Me_When_Im_Gone_Thumbnail.jpg, qh/covers/remember_me_when_im_gone.jpg |
 | Say It Like a Kid Would | `songs/say_it_like_a_kid_would` | `1kYVMrUcu7anLz7LrjDvBqm5qjlxEUUZ6` (Say It Like a Kid Would (Remastered).mp3) | out/Say_It_Like_a_Kid_Would_Facebook_Vertical.jpg, out/Say_It_Like_a_Kid_Would_Cover.jpg, out/Say_It_Like_a_Kid_Would_Thumbnail.jpg |
 | Say Thank You For Me | `songs/say_thank_you_for_me` | `1UI66BCvdR43-fjPIErkGznyl_av6HsQI` (Say Thank You For Me (Remastered) (1).mp3) | out/Say_Thank_You_For_Me_Thumbnail.jpg, out/Say_Thank_You_For_Me_Cover.jpg, out/Say_Thank_You_For_Me_Facebook_Vertical.jpg |
@@ -55,7 +55,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 | Take a Number | `songs/take_a_number` | `1Py6hXP_ZLAUMhWDv64XvHDdvssWYxyXJ` (Take a Number (Remastered) (2).mp3) | out/Take_a_Number_Facebook_Vertical.jpg, out/Take_a_Number_Thumbnail.jpg, qh/covers/take_a_number.jpg |
 | That'd Be Easy | `songs/thatd_be_easy` | `1YI4fZTLYxwmKSOkTKeRljNRyYlYIf1k1` (That'd Be Easy (Remastered).mp3) | out/Thatd_Be_Easy_Cover.jpg, out/Thatd_Be_Easy_Thumbnail.jpg |
 | That's Up | `songs/thats_up` | `1e3SLPTTNWyjIpNhuFhwPp60cXIRgKikL` (That's Up (Remastered) (1).mp3) | out/Thats_Up_Thumbnail.jpg, out/Thats_Up_Cover.jpg |
-| Nobody Watches a Draw | `songs/nobody_watches_a_draw` | (not in Drive yet - add Nobody_Watches_a_Draw_Remastered.mp3) | out/Nobody_Watches_a_Draw_Thumbnail.jpg, out/Nobody_Watches_a_Draw_Cover.png |
+| Nobody Watches a Draw | `songs/nobody_watches_a_draw` | `12wkOPRLceulJ71szkUCmvO7YMFJrjWQT` (Nobody Watches a Draw (Remastered) (1).mp3) | out/Nobody_Watches_a_Draw_Thumbnail.jpg, out/Nobody_Watches_a_Draw_Cover.png |
 | The Seventh Day | `songs/the_seventh_day` | `1-gL8ZSIewbMJhaSVLKrboQsVSx91LjPt` (The Seventh Day (Remastered) (1).mp3) | out/The_Seventh_Day_Facebook_Vertical.jpg, out/The_Seventh_Day_Facebook_Reel_Cover.jpg, out/The_Seventh_Day_Cover.jpg |
 | The Sunrise Kind | `songs/the_sunrise_kind` | `1flYq-Wkuc2oAu5gCsHud_iUn6X4vQQ5s` (The Sunrise Kind (Remastered).mp3) | out/The_Sunrise_Kind_Cover.jpg, out/The_Sunrise_Kind_Thumbnail.jpg, out/The_Sunrise_Kind_Facebook_Vertical.jpg |
 | People Rebuild | `songs/things_break_people_rebuild` | `10P8wHXQWC3kokZWC8mbDkcbRiwav_zCV` (Things Break, People Rebuild (Remastered).mp3) | out/People_Rebuild_Facebook_Vertical.jpg, out/People_Rebuild_Cover.jpg, out/People_Rebuild_Thumbnail.jpg |
@@ -66,6 +66,9 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 | Who You Stay For | `songs/who_you_stay_for` | `1a90L44h4NOIImtPB-nqSvlKhVoaoNS7m` (Who You Stay For (Remastered).mp3) | out/Who_You_Stay_For_Facebook_Vertical.jpg, out/Who_You_Stay_For_Cover.jpg, out/Who_You_Stay_For_Thumbnail.jpg |
 
 ## Added Nov 28, 2026 (folders that weren't listed yet)
+
+The Audacity (one-off viral test, Nov 25, 2026): MP3 `1LHESX_QS1s1C1e3bveDU3lswEZDtPGnY` (The Audacity (Remastered).mp3); Short in `shorts/one_off/`; lyrics/details in Claude memory `/areas/bless-your-heart.md`.
+
 
 | Song | Folder | MP3 (Drive id) | Notes |
 |---|---|---|---|
