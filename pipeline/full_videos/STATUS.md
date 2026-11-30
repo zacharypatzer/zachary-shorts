@@ -52,3 +52,15 @@ The Audacity: the ASR hears little of this style, so its lines are pinned to the
 After Dec 16, same slot, one a day into 2027: the 23 Drive songs (`d_*`), then the 18 early takes (`o_*`, cover gets the take badge),
 then the removed and replaced songs. Never: Light the Way (Drive take), Raise One for Jim, the under-3-minute takes, duplicate takes.
 Caution noted in an Oct 30, 2026 chat: early takes of songs already on YouTube can split views or get flagged as reused content. Check with him before the `o_*` and removed-song posts.
+
+## Phase 2 progress (Nov 30, 2026)
+Scheduled so far (7 PM PT, ids in `sched_log.tsv`): Dec 17 Living 2 Die or Dying 2 Live, Dec 18 Time Is the Currency, Dec 19 Keep On Breathing, Dec 20 Cancer Fighter.
+Built and pushed but NOT yet scheduled: the other 19 Drive songs, dated Dec 21, 2026 to Jan 8, 2027 in this order:
+Cancer Fighters Blueprint, Quality Over Quantity, Words Unspoken Remain Thoughts, Empty Out the Cup, The Man Behind the Scenes, Stranger's Anchor,
+Beacon of Hope, The Patzer Pro-Files, Just Remember My Name, Bloodline Endures, Even If We Fall, Bleeding the Same, Bleeding the Same Red,
+The Ink Is Setting, Intertwined Motivational Minds, Maze Made the Man, True Strength Isn't Loud, Lone Wolf Rising, A New God Rises.
+Their ready-to-send Metricool payloads are `full_videos/sched/<slug>.json` (date already inside). To schedule one: createScheduledPost with blogId 7494992,
+date = publicationDate + "-08:00", info = that JSON. Then add its id to `sched_log.tsv`. Check `stage_rest.log` for any FAILED.
+Drive-song texts come from `scripts/gen_drive_texts.py` (hook = first two sung lines).
+After Jan 8: early takes (`o_*`, 18; MP3 ids in `drive_versions/early_takes.tsv`), then the removed/replaced songs (ids in CATALOG.md). Ask him first about the reused-content risk.
+Tough On Me: lyrics and timing done (`songs/tough_on_me`), texts written; needs his cover image, then render and schedule into the open Dec 14 slot (or the next open date).
