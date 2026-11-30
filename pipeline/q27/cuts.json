@@ -1,0 +1,2234 @@
+[
+ {
+  "id": "N01",
+  "slot": "N",
+  "slug": "two_percent",
+  "title": "Two Percent",
+  "src": "full",
+  "s0": 94.07,
+  "s1": 105.0,
+  "dur": 10.93,
+  "audio": "/home/claude/zachary-shorts/full/Two_Percent_Lyric_Video.mp4",
+  "audio_off": 94.07,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Two_Percent_Cover.jpg",
+  "accent": "#ff5a3c",
+  "hook": [
+   "Some days I wake up on",
+   "2 PERCENT."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Low ain't empty... dim ain't done",
+  "last": "I can't do it all, but I can do one"
+ },
+ {
+  "id": "N02",
+  "slot": "N",
+  "slug": "the_sunrise_kind",
+  "title": "The Sunrise Kind",
+  "src": "full",
+  "s0": 46.49,
+  "s1": 60.97,
+  "dur": 14.48,
+  "audio": "/home/claude/zachary-shorts/full/The_Sunrise_Kind_Lyric_Video.mp4",
+  "audio_off": 46.49,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/The_Sunrise_Kind_Cover.jpg",
+  "accent": "#ffb347",
+  "hook": [
+   "Cancer showed me who",
+   "REALLY SHOWS UP."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Find you the sunrise kind",
+  "last": "After every dark night, they come around"
+ },
+ {
+  "id": "N03",
+  "slot": "N",
+  "slug": "count_the_arms_you_hold",
+  "title": "Lost It in the Paperwork",
+  "src": "full",
+  "s0": 57.29,
+  "s1": 68.33,
+  "dur": 11.04,
+  "audio": "/home/claude/zachary-shorts/full/Lost_It_in_the_Paperwork_Lyric_Video.mp4",
+  "audio_off": 57.29,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Lost_It_in_the_Paperwork_Cover.jpg",
+  "accent": "#ff4d4d",
+  "hook": [
+   "My doctor circled a date",
+   "IN RED."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Lost it in the paperwork, lost it in the stack",
+  "last": "Don't count the days, count the arms you hold"
+ },
+ {
+  "id": "N04",
+  "slot": "N",
+  "slug": "things_break_people_rebuild",
+  "title": "People Rebuild",
+  "src": "full",
+  "s0": 35.61,
+  "s1": 50.97,
+  "dur": 15.36,
+  "audio": "/home/claude/zachary-shorts/full/People_Rebuild_Lyric_Video.mp4",
+  "audio_off": 35.61,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/People_Rebuild_Cover.jpg",
+  "accent": "#ffd23f",
+  "hook": [
+   "Who do you call when",
+   "IT ALL BREAKS?"
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Things break, people rebuild",
+  "last": "So make the call, and pick up the phone"
+ },
+ {
+  "id": "N05",
+  "slot": "N",
+  "slug": "just_a_nod",
+  "title": "Just a Nod",
+  "src": "full",
+  "s0": 51.29,
+  "s1": 63.82,
+  "dur": 12.53,
+  "audio": "/home/claude/zachary-shorts/full/Just_a_Nod_Lyric_Video.mp4",
+  "audio_off": 51.29,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Just_a_Nod_Cover.jpg",
+  "accent": "#4fc3ff",
+  "hook": [
+   "A stranger saw my port.",
+   "THEN NODDED."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "It's just a nod (just a nod)",
+  "last": "And you nod right back"
+ },
+ {
+  "id": "N06",
+  "slot": "N",
+  "slug": "pray_for_somebody_else",
+  "title": "Pray for Somebody Else",
+  "src": "full",
+  "s0": 53.37,
+  "s1": 68.192,
+  "dur": 14.82,
+  "audio": "/home/claude/zachary-shorts/full/Pray_for_Somebody_Else_Lyric_Video.mp4",
+  "audio_off": 53.37,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Pray_for_Somebody_Else_Cover.jpg",
+  "accent": "#ffcf6b",
+  "hook": [
+   "I prayed:",
+   "GIVE ME ALL OF IT."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Pray for somebody else (somebody else)",
+  "last": "Feel the weight come off your bones"
+ },
+ {
+  "id": "N07",
+  "slot": "N",
+  "slug": "who_you_stay_for",
+  "title": "Who You Stay For",
+  "src": "full",
+  "s0": 48.09,
+  "s1": 61.85,
+  "dur": 13.76,
+  "audio": "/home/claude/zachary-shorts/full/Who_You_Stay_For_Lyric_Video.mp4",
+  "audio_off": 48.09,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Who_You_Stay_For_Cover.jpg",
+  "accent": "#ff9f6b",
+  "hook": [
+   "Too tired?",
+   "LOOK AT YOUR FRIDGE."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "That's who you stay for",
+  "last": "You hold on one day more"
+ },
+ {
+  "id": "N08",
+  "slot": "N",
+  "slug": "if_we_can_we_do",
+  "title": "If We Can, We Do",
+  "src": "full",
+  "s0": 39.77,
+  "s1": 53.45,
+  "dur": 13.68,
+  "audio": "/home/claude/zachary-shorts/full/If_We_Can_We_Do_Lyric_Video.mp4",
+  "audio_off": 39.77,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/If_We_Can_We_Do_Cover.jpg",
+  "accent": "#7ee081",
+  "hook": [
+   "My family's only heirloom:",
+   "FIVE WORDS."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "We show up (we show up)",
+  "last": "That's been passed around (around)"
+ },
+ {
+  "id": "N09",
+  "slot": "N",
+  "slug": "im_good_for_it",
+  "title": "Good for It",
+  "src": "full",
+  "s0": 78.41,
+  "s1": 96.834,
+  "dur": 18.42,
+  "audio": "/home/claude/zachary-shorts/full/Good_for_It_Lyric_Video.mp4",
+  "audio_off": 78.41,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Good_for_It_Cover.jpg",
+  "accent": "#ffb84d",
+  "hook": [
+   "Can't pay you back.",
+   "I'M GOOD FOR IT."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "I don't say a lot (don't say a lot)",
+  "last": "And I'm good for it (good for it)"
+ },
+ {
+  "id": "N10",
+  "slot": "N",
+  "slug": "put_it_together",
+  "title": "Put It Together",
+  "src": "full",
+  "s0": 60.01,
+  "s1": 75.77,
+  "dur": 15.76,
+  "audio": "/home/claude/zachary-shorts/full/Put_It_Together_Lyric_Video.mp4",
+  "audio_off": 60.01,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Put_It_Together_Cover.jpg",
+  "accent": "#ff7a3d",
+  "hook": [
+   "Decades of notes in",
+   "AN OLD PHONE."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Put it together, put it together",
+  "last": "They were meant for somebody you've never known"
+ },
+ {
+  "id": "N11",
+  "slot": "N",
+  "slug": "givin_time_more_life",
+  "title": "Giving Time More Life",
+  "src": "full",
+  "s0": 43.43,
+  "s1": 55.13,
+  "dur": 11.7,
+  "audio": "/home/claude/zachary-shorts/full/Giving_Time_More_Life_Lyric_Video.mp4",
+  "audio_off": 43.43,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Giving_Time_More_Life_Cover.jpg",
+  "accent": "#ff5fa2",
+  "hook": [
+   "I begged God for",
+   "MORE TIME."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "I stopped beggin' for more time (more time)",
+  "last": "And I give that yes my best"
+ },
+ {
+  "id": "N12",
+  "slot": "N",
+  "slug": "tough_on_me",
+  "title": "Tough On Me",
+  "src": "full",
+  "s0": 62.65,
+  "s1": 76.89,
+  "dur": 14.24,
+  "audio": "/home/claude/zachary-shorts/full/Tough_On_Me_Lyric_Video.mp4",
+  "audio_off": 62.65,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Tough_On_Me_Cover.jpg",
+  "accent": "#ffb347",
+  "hook": [
+   "I thought Dad didn't",
+   "LOVE ME."
+  ],
+  "payoff": [
+   "Thank yours",
+   "WHILE YOU CAN."
+  ],
+  "first": "You were tough on me",
+  "last": "Got me ready piece by piece"
+ },
+ {
+  "id": "N13",
+  "slot": "N",
+  "slug": "say_it_like_a_kid_would",
+  "title": "Say It Like a Kid Would",
+  "src": "full",
+  "s0": 25.29,
+  "s1": 40.89,
+  "dur": 15.6,
+  "audio": "/home/claude/zachary-shorts/shorts/say_it_like_a_kid_would_full.mp4",
+  "audio_off": 25.29,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Say_It_Like_a_Kid_Would_Cover.jpg",
+  "accent": "#7fd4ff",
+  "hook": [
+   "A kid at the wake:",
+   "\"YOU GONNA CRY?\""
+  ],
+  "payoff": [
+   "Who needs to hear",
+   "\"I MISS YOU\"?"
+  ],
+  "first": "A little boy climbed in Grandma's lap and asked, you gonna cry?",
+  "last": "And she finally let it go, and that boy just held her tight"
+ },
+ {
+  "id": "N14",
+  "slot": "N",
+  "slug": "i_see_you",
+  "title": "I See You",
+  "src": "full",
+  "s0": 55.45,
+  "s1": 68.13,
+  "dur": 12.68,
+  "audio": "/home/claude/q27/audio/i_see_you.m4a",
+  "audio_off": 55.45,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/I_See_You_Cover.jpg",
+  "accent": "#8fa8ff",
+  "hook": [
+   "Still awake at",
+   "3 A.M.?"
+  ],
+  "payoff": [
+   "You're not",
+   "THE ONLY ONE."
+  ],
+  "first": "And you swear you're all alone",
+  "last": "Are hurtin' and nobody knows it"
+ },
+ {
+  "id": "N15",
+  "slot": "N",
+  "slug": "how_you_come_back",
+  "title": "How You Come Back",
+  "src": "full",
+  "s0": 49.05,
+  "s1": 63.89,
+  "dur": 14.84,
+  "audio": "/home/claude/q27/audio/how_you_come_back.m4a",
+  "audio_off": 49.05,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/How_You_Come_Back_Cover.jpg",
+  "accent": "#ffcc33",
+  "hook": [
+   "The call came.",
+   "I COULDN'T MOVE."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Get up scared (get up), get up shaking (get up)",
+  "last": "'Cause scared is not the same as stuck"
+ },
+ {
+  "id": "N16",
+  "slot": "N",
+  "slug": "hold_it_lightly",
+  "title": "Hold It Lightly, Love It Hard",
+  "src": "full",
+  "s0": 58.97,
+  "s1": 71.21,
+  "dur": 12.24,
+  "audio": "/home/claude/q27/audio/hold_it_lightly.m4a",
+  "audio_off": 58.97,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Hold_It_Lightly_Love_It_Hard_Cover.jpg",
+  "accent": "#ff8fb1",
+  "hook": [
+   "They read my chart",
+   "IN A QUIET VOICE."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Hold it lightly, love it hard",
+  "last": "Nothing here was ever ours"
+ },
+ {
+  "id": "N17",
+  "slot": "N",
+  "slug": "thats_up",
+  "title": "That's Up",
+  "src": "full",
+  "s0": 32.25,
+  "s1": 46.09,
+  "dur": 13.84,
+  "audio": "/home/claude/q27/audio/thats_up.m4a",
+  "audio_off": 32.25,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Thats_Up_Cover.jpg",
+  "accent": "#ffd23f",
+  "hook": [
+   "20 minutes now to do",
+   "WHAT TOOK 2."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Hand on the nightstand, hand on the wall, then I finally make it to the door",
+  "last": "It might take me twenty minutes now to do what only took me two before"
+ },
+ {
+  "id": "N18",
+  "slot": "N",
+  "slug": "accidental_motivation",
+  "title": "Accidental Motivation",
+  "src": "full",
+  "s0": 65.35,
+  "s1": 79.53,
+  "dur": 14.18,
+  "audio": "/home/claude/q27/audio/accidental_motivation.m4a",
+  "audio_off": 65.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Accidental_Motivation_Cover.jpg",
+  "accent": "#58d6ff",
+  "hook": [
+   "Pain wakes me up at",
+   "3 A.M."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Three a.m., the ceiling fan and me",
+  "last": "So I answer it back with a song and a prayer"
+ },
+ {
+  "id": "N19",
+  "slot": "N",
+  "slug": "rearrange",
+  "title": "Rearrange",
+  "src": "full",
+  "s0": 216.97,
+  "s1": 233.21,
+  "dur": 16.24,
+  "audio": "/home/claude/zachary-shorts/full/Rearrange_Lyric_Video.mp4",
+  "audio_off": 216.97,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/rearrange_cover.png",
+  "accent": "#c38bff",
+  "hook": [
+   "Turn EVIL backwards.",
+   "IT SPELLS LIVE."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "I was nowhere, I was running out of road",
+  "last": "So I flipped what was breaking me and chose to survive"
+ },
+ {
+  "id": "N20",
+  "slot": "N",
+  "slug": "nobody_watches_a_draw",
+  "title": "Nobody Watches a Draw",
+  "src": "full",
+  "s0": 84.57,
+  "s1": 97.54,
+  "dur": 12.97,
+  "audio": "/home/claude/zachary-shorts/full/Nobody_Watches_a_Draw_Lyric_Video.mp4",
+  "audio_off": 84.57,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Nobody_Watches_a_Draw_Cover.png",
+  "accent": "#ff4d4d",
+  "hook": [
+   "Peace has never",
+   "TRENDED ONCE."
+  ],
+  "payoff": [
+   "Nobody watches",
+   "A DRAW."
+  ],
+  "first": "Nobody watches a draw",
+  "last": "The truth's a bore, but the bleeding draws"
+ },
+ {
+  "id": "N21",
+  "slot": "N",
+  "slug": "plot_twist",
+  "title": "Plot Twist",
+  "src": "full",
+  "s0": 142.09,
+  "s1": 153.45,
+  "dur": 11.36,
+  "audio": "/home/claude/zachary-shorts/full/Plot_Twist_Lyric_Video.mp4",
+  "audio_off": 142.09,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Plot_Twist_Cover.jpg",
+  "accent": "#ffc94d",
+  "hook": [
+   "The doctor wrote my",
+   "FINAL PAGE."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Now me? I was a footnote, the doctor wrote my final page",
+  "last": "Life ain't in the headlines, it's in moments just like this"
+ },
+ {
+  "id": "N22",
+  "slot": "N",
+  "slug": "im_fine",
+  "title": "I'm Fine",
+  "src": "full",
+  "s0": 14.57,
+  "s1": 28.73,
+  "dur": 14.16,
+  "audio": "/home/claude/q27/audio/im_fine.m4a",
+  "audio_off": 14.57,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Im_Fine_Cover.jpg",
+  "accent": "#7fd4ff",
+  "hook": [
+   "In the chemo chair, I said",
+   "\"I'M FINE.\""
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "I said it in the chemo chair",
+  "last": "And I never let her know"
+ },
+ {
+  "id": "N23",
+  "slot": "N",
+  "slug": "what_im_livin",
+  "title": "What I'm Livin'",
+  "src": "full",
+  "s0": 32.57,
+  "s1": 46.25,
+  "dur": 13.68,
+  "audio": "/home/claude/q27/audio/what_im_livin.m4a",
+  "audio_off": 32.57,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/What_Im_Livin_Cover.jpg",
+  "accent": "#ffb347",
+  "hook": [
+   "20 years of notes.",
+   "CHEMO MADE THEM SONGS."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "I been takin' notes on life",
+  "last": "Never made 'em into music till chemo knocked me to the floor"
+ },
+ {
+  "id": "N24",
+  "slot": "N",
+  "slug": "say_thank_you_for_me",
+  "title": "Say Thank You For Me",
+  "src": "full",
+  "s0": 12.89,
+  "s1": 24.41,
+  "dur": 11.52,
+  "audio": "/home/claude/zachary-shorts/shorts/say_thank_you_for_me_full.mp4",
+  "audio_off": 12.89,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Say_Thank_You_For_Me_Cover.jpg",
+  "accent": "#ffd23f",
+  "hook": [
+   "The app keeps deleting",
+   "MY THANK-YOUS."
+  ],
+  "payoff": [
+   "So say it",
+   "FOR ME."
+  ],
+  "first": "They tried to cut my reach, but I been cut before",
+  "last": "Who can't find the words, so I'm writing the track"
+ },
+ {
+  "id": "N25",
+  "slot": "N",
+  "slug": "glad_youre_here",
+  "title": "Glad You're Here",
+  "src": "full",
+  "s0": 73.13,
+  "s1": 85.13,
+  "dur": 12.0,
+  "audio": "/home/claude/zachary-shorts/shorts/glad_youre_here_full_lyric_video.mp4",
+  "audio_off": 73.13,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Glad_Youre_Here_Cover.jpg",
+  "accent": "#ffb347",
+  "hook": [
+   "I rang that bell",
+   "MORE THAN ONCE."
+  ],
+  "payoff": [
+   "Glad you're",
+   "STILL HERE."
+  ],
+  "first": "I rang that bell more than once",
+  "last": "Every word I write is real"
+ },
+ {
+  "id": "N26",
+  "slot": "N",
+  "slug": "two_percent",
+  "title": "Two Percent",
+  "src": "full",
+  "s0": 23.13,
+  "s1": 38.25,
+  "dur": 15.12,
+  "audio": "/home/claude/zachary-shorts/full/Two_Percent_Lyric_Video.mp4",
+  "audio_off": 23.13,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Two_Percent_Cover.jpg",
+  "accent": "#ff5a3c",
+  "hook": [
+   "Me and my phone:",
+   "BOTH ON 2%."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Me and my phone woke up runnin' low today",
+  "last": "It flashed me a warnin', \"Switch to low power mode\""
+ },
+ {
+  "id": "N27",
+  "slot": "N",
+  "slug": "the_sunrise_kind",
+  "title": "The Sunrise Kind",
+  "src": "full",
+  "s0": 198.89,
+  "s1": 213.85,
+  "dur": 14.96,
+  "audio": "/home/claude/zachary-shorts/full/The_Sunrise_Kind_Lyric_Video.mp4",
+  "audio_off": 198.89,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/The_Sunrise_Kind_Cover.jpg",
+  "accent": "#ffb347",
+  "hook": [
+   "Some friends are fireworks.",
+   "SOME ARE SUNRISE."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Some folks are fireworks, bright and then gone",
+  "last": "Spend it on the ones who stay till the end"
+ },
+ {
+  "id": "N28",
+  "slot": "N",
+  "slug": "count_the_arms_you_hold",
+  "title": "Lost It in the Paperwork",
+  "src": "full",
+  "s0": 93.13,
+  "s1": 107.53,
+  "dur": 14.4,
+  "audio": "/home/claude/zachary-shorts/full/Lost_It_in_the_Paperwork_Lyric_Video.mp4",
+  "audio_off": 93.13,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Lost_It_in_the_Paperwork_Cover.jpg",
+  "accent": "#ff4d4d",
+  "hook": [
+   "Months I couldn't",
+   "HUG MY FAMILY."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "For months I couldn't, had to stay apart",
+  "last": "It's 'cause there were months I couldn't hold you tight"
+ },
+ {
+  "id": "N29",
+  "slot": "N",
+  "slug": "things_break_people_rebuild",
+  "title": "People Rebuild",
+  "src": "full",
+  "s0": 190.17,
+  "s1": 201.97,
+  "dur": 11.8,
+  "audio": "/home/claude/zachary-shorts/full/People_Rebuild_Lyric_Video.mp4",
+  "audio_off": 190.17,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/People_Rebuild_Cover.jpg",
+  "accent": "#ffd23f",
+  "hook": [
+   "Strong isn't never",
+   "BREAKING."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Strong ain't the one who never breaks",
+  "last": "It's their words comin' through"
+ },
+ {
+  "id": "N30",
+  "slot": "N",
+  "slug": "just_a_nod",
+  "title": "Just a Nod",
+  "src": "full",
+  "s0": 168.49,
+  "s1": 183.13,
+  "dur": 14.64,
+  "audio": "/home/claude/zachary-shorts/full/Just_a_Nod_Lyric_Video.mp4",
+  "audio_off": 168.49,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Just_a_Nod_Cover.jpg",
+  "accent": "#4fc3ff",
+  "hook": [
+   "Fighting something nobody sees?",
+   "THIS IS MY NOD."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "If you're listening tonight with a scar nobody knows",
+  "last": "So take this song as my nod, the only way that we can meet"
+ },
+ {
+  "id": "N31",
+  "slot": "N",
+  "slug": "two_percent",
+  "title": "Two Percent",
+  "src": "full",
+  "s0": 225.93,
+  "s1": 245.61,
+  "dur": 19.68,
+  "audio": "/home/claude/zachary-shorts/full/Two_Percent_Lyric_Video.mp4",
+  "audio_off": 225.93,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Two_Percent_Cover.jpg",
+  "accent": "#ff5a3c",
+  "hook": [
+   "Running on empty?",
+   "CALL SOMEBODY."
+  ],
+  "payoff": [
+   "Two percent",
+   "STILL MAKES THE CALL."
+  ],
+  "first": "I never charged it up sittin' all alone",
+  "last": "\"You don't gotta fix a thing, just listen today\""
+ },
+ {
+  "id": "T01",
+  "slot": "T",
+  "slug": "remember_me_when_im_gone",
+  "title": "Remember Me When I'm Gone",
+  "src": "R3",
+  "s0": 185.69,
+  "s1": 206.73,
+  "dur": 21.04,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_remember_me_when_im_gone.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/remember_me_when_im_gone.png",
+  "accent": "#f6dcef",
+  "hook": [
+   "Who would you give anything",
+   "TO HEAR AGAIN?"
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Maybe I'm your father, maybe I'm your friend",
+  "last": "And I'm proud of who you are"
+ },
+ {
+  "id": "T02",
+  "slot": "T",
+  "slug": "take_a_number",
+  "title": "Take a Number",
+  "src": "R2",
+  "s0": 92.25,
+  "s1": 111.61,
+  "dur": 19.36,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_take_a_number.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/take_a_number.png",
+  "accent": "#f1d9ad",
+  "hook": [
+   "Death visited me",
+   "DURING CHEMO."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "He came back Tuesday when the treatment hit hard",
+  "last": "I said, \"Funny, so is your patience, partner, take it slow\""
+ },
+ {
+  "id": "T03",
+  "slot": "T",
+  "slug": "living_in_the_echo",
+  "title": "Living in the Echo",
+  "src": "R2",
+  "s0": 56.97,
+  "s1": 78.41,
+  "dur": 21.44,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_living_in_the_echo.mp4",
+  "audio_off": 41.07,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/living_in_the_echo.png",
+  "accent": "#ffa31a",
+  "hook": [
+   "Clean scans.",
+   "MY BODY DOESN'T BELIEVE IT."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "'Cause the last time they said nothing's wrong, it was there, and I could feel it",
+  "last": "Four years clear, and it's ringing just as strong"
+ },
+ {
+  "id": "T04",
+  "slot": "T",
+  "slug": "we_die_before_we_quit",
+  "title": "We Die Before We Quit",
+  "src": "R3",
+  "s0": 20.25,
+  "s1": 36.33,
+  "dur": 16.08,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_we_die_before_we_quit.mp4",
+  "audio_off": 13.55,
+  "cover": "/home/claude/zachary-shorts/pipeline/songs/we_die_before_we_quit/cover_full.jpg",
+  "accent": "#ff3640",
+  "hook": [
+   "Doctors whispered numbers.",
+   "I STOLE DEATH'S BREATH."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Stage four tried to take it all",
+  "last": "I'm sitting in the room, consuming the gloom"
+ },
+ {
+  "id": "T05",
+  "slot": "T",
+  "slug": "floor_of_shadows",
+  "title": "Floor of Shadows",
+  "src": "R3",
+  "s0": 165.53,
+  "s1": 181.37,
+  "dur": 15.84,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_floor_of_shadows.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/floor_of_shadows.png",
+  "accent": "#fff03a",
+  "hook": [
+   "Chemo chair by day.",
+   "HOSPITAL BED BY NIGHT."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "I've done hours in those chairs, and I've done nights in those beds",
+  "last": "And the stranger in the next chair is putting up a fight"
+ },
+ {
+  "id": "T06",
+  "slot": "T",
+  "slug": "lions_heart",
+  "title": "Lion's Heart",
+  "src": "R2",
+  "s0": 103.61,
+  "s1": 124.68,
+  "dur": 21.07,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_lions_heart.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/lions_heart.png",
+  "accent": "#ffc160",
+  "hook": [
+   "For every caregiver",
+   "NOBODY THANKS."
+  ],
+  "payoff": [
+   "Send this to someone",
+   "WHO NEEDS IT."
+  ],
+  "first": "There's a husband learning how to cook",
+  "last": "Just to sit and hold a hand"
+ },
+ {
+  "id": "T07",
+  "slot": "T",
+  "slug": "my_word_wont_die",
+  "title": "My Word Won't Die",
+  "src": "R3",
+  "s0": 188.17,
+  "s1": 210.2,
+  "dur": 22.03,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_my_word_wont_die.mp4",
+  "audio_off": 14.43,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/my_word_wont_die.png",
+  "accent": "#f6e3bc",
+  "hook": [
+   "Chemo took the feeling",
+   "IN MY FEET."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "I can't feel the floor beneath me",
+  "last": "'Cause I'm ten times weak"
+ },
+ {
+  "id": "T08",
+  "slot": "T",
+  "slug": "a_mile_an_hour",
+  "title": "A Mile An Hour",
+  "src": "R2",
+  "s0": 184.73,
+  "s1": 204.17,
+  "dur": 19.44,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_a_mile_an_hour.mp4",
+  "audio_off": 35.63,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/a_mile_an_hour.png",
+  "accent": "#5ec0ff",
+  "hook": [
+   "I rang the bell.",
+   "THEN LEARNED TO WALK."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Rang that bell three times, cried like a child",
+  "last": "Ain't nobody passin' me but the leaves in the breeze"
+ },
+ {
+  "id": "T09",
+  "slot": "T",
+  "slug": "remember_me_when_im_gone",
+  "title": "Remember Me When I'm Gone",
+  "src": "R2",
+  "s0": 14.33,
+  "s1": 35.22,
+  "dur": 20.89,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_remember_me_when_im_gone.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/remember_me_when_im_gone.png",
+  "accent": "#f6dcef",
+  "hook": [
+   "When I'm gone,",
+   "PLAY THIS SONG."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "This body that I lived in",
+  "last": "I just finished up my race"
+ },
+ {
+  "id": "T10",
+  "slot": "T",
+  "slug": "take_a_number",
+  "title": "Take a Number",
+  "src": "R3",
+  "s0": 182.73,
+  "s1": 201.81,
+  "dur": 19.08,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_take_a_number.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/take_a_number.png",
+  "accent": "#f1d9ad",
+  "hook": [
+   "Death came back",
+   "WITH TWO COFFEES."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "By the second winter he quit bringing the clipboard",
+  "last": "Every time you sit, I say the things I should"
+ },
+ {
+  "id": "T11",
+  "slot": "T",
+  "slug": "living_in_the_echo",
+  "title": "Living in the Echo",
+  "src": "R3",
+  "s0": 246.01,
+  "s1": 262.93,
+  "dur": 16.92,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_living_in_the_echo.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/living_in_the_echo.png",
+  "accent": "#ffa31a",
+  "hook": [
+   "Survivors look fine.",
+   "WE'RE NOT ALWAYS."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "This song is for the survivors everybody thinks are fine",
+  "last": "We all need the reminder, I need it as much as you"
+ },
+ {
+  "id": "T12",
+  "slot": "T",
+  "slug": "island_time",
+  "title": "Island Time",
+  "src": "R3",
+  "s0": 163.77,
+  "s1": 185.49,
+  "dur": 21.72,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_island_time.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/island_time.png",
+  "accent": "#46e8e4",
+  "hook": [
+   "Family through",
+   "A SCREEN DOOR."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "There was a season I could only wave hello",
+  "last": "No glass, no screen, no distance, just a bonfire glowing bright"
+ },
+ {
+  "id": "T13",
+  "slot": "T",
+  "slug": "only_the_strong_survive",
+  "title": "Only The Strong Survive",
+  "src": "R3",
+  "s0": 297.45,
+  "s1": 315.25,
+  "dur": 17.8,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_only_the_strong_survive.mp4",
+  "audio_off": 14.51,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/only_the_strong_survive.png",
+  "accent": "#ff4a4a",
+  "hook": [
+   "Strong was",
+   "NEVER STEEL."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "And the strong ain't the ones who never fall",
+  "last": "To say goodbye"
+ },
+ {
+  "id": "T14",
+  "slot": "T",
+  "slug": "beautiful_anyway",
+  "title": "Beautiful Anyway",
+  "src": "R3",
+  "s0": 214.49,
+  "s1": 229.81,
+  "dur": 15.32,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_beautiful_anyway.mp4",
+  "audio_off": 7.63,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/beautiful_anyway.png",
+  "accent": "#e3874f",
+  "hook": [
+   "Cancer taught me to",
+   "HUG TOO LONG."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "So I hold on too long every time that we part",
+  "last": "'Cause I won't let a last chance turn into regret"
+ },
+ {
+  "id": "T15",
+  "slot": "T",
+  "slug": "remember_me_when_im_gone",
+  "title": "Remember Me When I'm Gone",
+  "src": "R3",
+  "s0": 215.85,
+  "s1": 231.37,
+  "dur": 15.52,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_remember_me_when_im_gone.mp4",
+  "audio_off": 30.51,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/remember_me_when_im_gone.png",
+  "accent": "#f6dcef",
+  "hook": [
+   "For anyone grieving",
+   "TONIGHT."
+  ],
+  "payoff": [
+   "Send this to someone",
+   "WHO NEEDS IT."
+  ],
+  "first": "Let your eyes fall closed a while",
+  "last": "I'm right here, you know"
+ },
+ {
+  "id": "T16",
+  "slot": "T",
+  "slug": "take_a_number",
+  "title": "Take a Number",
+  "src": "R2",
+  "s0": 129.99,
+  "s1": 145.51,
+  "dur": 15.52,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_take_a_number.mp4",
+  "audio_off": 38.09,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/take_a_number.png",
+  "accent": "#f1d9ad",
+  "hook": [
+   "Death walked in.",
+   "I HANDED HIM A TICKET."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "So take a number, take a number",
+  "last": "So take a number, take a seat"
+ },
+ {
+  "id": "T17",
+  "slot": "T",
+  "slug": "living_in_the_echo",
+  "title": "Living in the Echo",
+  "src": "R2",
+  "s0": 16.25,
+  "s1": 33.95,
+  "dur": 17.7,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_living_in_the_echo.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/living_in_the_echo.png",
+  "accent": "#ffa31a",
+  "hook": [
+   "Just a blood test.",
+   "MY BODY PANICS."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "It's only a simple check, just some lab work, nothing more",
+  "last": "My heart picks up the pace, and my fingertips go numb"
+ },
+ {
+  "id": "T18",
+  "slot": "T",
+  "slug": "footprints_of_gold",
+  "title": "Footprints of Gold",
+  "src": "R2",
+  "s0": 151.71,
+  "s1": 167.53,
+  "dur": 15.82,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_footprints_of_gold.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/footprints_of_gold.png",
+  "accent": "#f4c23c",
+  "hook": [
+   "My dad heard",
+   "WHAT YOU DON'T SAY."
+  ],
+  "payoff": [
+   "Send this to someone",
+   "WHO NEEDS IT."
+  ],
+  "first": "Oh, my daddy taught me something that I hold on to today",
+  "last": "He could hear a heart that's hurting and a fire between the teeth"
+ },
+ {
+  "id": "T19",
+  "slot": "T",
+  "slug": "light_one_let_it_go",
+  "title": "Light One, Let It Go",
+  "src": "R2",
+  "s0": 27.93,
+  "s1": 44.09,
+  "dur": 16.16,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_light_one_let_it_go.mp4",
+  "audio_off": 14.83,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/light_one_let_it_go.png",
+  "accent": "#c7a6ff",
+  "hook": [
+   "Too weak to",
+   "LIFT A SPOON."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "There was a season I could barely lift a spoon",
+  "last": "And I fold every prayer into a song"
+ },
+ {
+  "id": "T20",
+  "slot": "T",
+  "slug": "make_your_time_count",
+  "title": "Make Your Time Count",
+  "src": "R3",
+  "s0": 190.17,
+  "s1": 211.81,
+  "dur": 21.64,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_make_your_time_count.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/make_your_time_count.png",
+  "accent": "#f2a88a",
+  "hook": [
+   "Chemo taught me",
+   "LAUGHTER IS FREE."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "In the hardest rooms I've sat in, I found out that laughter's free",
+  "last": "If you can laugh through the cancer, laugh through the hurting and the grief"
+ },
+ {
+  "id": "T21",
+  "slot": "T",
+  "slug": "i_live_on_through_you",
+  "title": "I Live On Through You",
+  "src": "R2",
+  "s0": 30.49,
+  "s1": 46.57,
+  "dur": 16.08,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_i_live_on_through_you.mp4",
+  "audio_off": 16.19,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/i_live_on_through_you.png",
+  "accent": "#ffd890",
+  "hook": [
+   "No fortune to leave.",
+   "SO I LEFT SONGS."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "I never had a fortune, I never wore a crown",
+  "last": "All the roads I had to walk and the corners that I turned"
+ },
+ {
+  "id": "T22",
+  "slot": "T",
+  "slug": "dying_to_live",
+  "title": "Dying to Live",
+  "src": "R2",
+  "s0": 101.69,
+  "s1": 122.89,
+  "dur": 21.2,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_dying_to_live.mp4",
+  "audio_off": 23.39,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/dying_to_live.png",
+  "accent": "#b4f24c",
+  "hook": [
+   "I never promised",
+   "I'D BEAT IT."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Then I looked at my family, and I told them what I'd do",
+  "last": "Now I'm dying to live every hour that I can"
+ },
+ {
+  "id": "T23",
+  "slot": "T",
+  "slug": "even_if_we_stumble",
+  "title": "Even If We Stumble",
+  "src": "R2",
+  "s0": 176.09,
+  "s1": 192.45,
+  "dur": 16.36,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_even_if_we_stumble.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/even_if_we_stumble.png",
+  "accent": "#92f7cf",
+  "hook": [
+   "This love song",
+   "IS ABOUT CHEMO."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "They don't understand what we've got going on",
+  "last": "They don't know you're the reason I'm still alive"
+ },
+ {
+  "id": "T24",
+  "slot": "T",
+  "slug": "unfinished",
+  "title": "Unfinished",
+  "src": "R3",
+  "s0": 279.61,
+  "s1": 295.49,
+  "dur": 15.88,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_unfinished.mp4",
+  "audio_off": 34.27,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/unfinished.png",
+  "accent": "#ffbf9c",
+  "hook": [
+   "It's okay",
+   "TO NOT BE OKAY."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "It's okay to not be okay",
+  "last": "In a hand, in a stranger's smile"
+ },
+ {
+  "id": "T25",
+  "slot": "T",
+  "slug": "no_complaints",
+  "title": "No Complaints",
+  "src": "R3",
+  "s0": 165.85,
+  "s1": 185.56,
+  "dur": 19.71,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_no_complaints.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/no_complaints.png",
+  "accent": "#5f8bff",
+  "hook": [
+   "Most friends",
+   "STOPPED CALLING."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Nine out of ten of the names that used to call me don't call at all",
+  "last": "But the one in ten shows up when it's ugly, and that one's worth it all"
+ },
+ {
+  "id": "T26",
+  "slot": "T",
+  "slug": "embrace_every_scar",
+  "title": "Embrace Every Scar",
+  "src": "R3",
+  "s0": 182.65,
+  "s1": 197.73,
+  "dur": 15.08,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_embrace_every_scar.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/embrace_every_scar.png",
+  "accent": "#d0b8ff",
+  "hook": [
+   "The scars you",
+   "CAN'T SEE."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "But the ones nobody sees are the ones I wear the most",
+  "last": "There's a scar behind the smile that you won't catch with the naked eye"
+ },
+ {
+  "id": "T27",
+  "slot": "T",
+  "slug": "live_now_die_later",
+  "title": "Live Now, Die Later",
+  "src": "R2",
+  "s0": 119.21,
+  "s1": 137.85,
+  "dur": 18.64,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_live_now_die_later.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/live_now_die_later.png",
+  "accent": "#c4ebff",
+  "hook": [
+   "I thought crying",
+   "MADE ME WEAK."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "I used to fight back every tear, bury it where none could see",
+  "last": "Now when I need to, I just cry, and I let it have its say"
+ },
+ {
+  "id": "T28",
+  "slot": "T",
+  "slug": "quiet_fire",
+  "title": "Quiet Fire",
+  "src": "R2",
+  "s0": 37.93,
+  "s1": 54.37,
+  "dur": 16.44,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_quiet_fire.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/quiet_fire.png",
+  "accent": "#ff8a2a",
+  "hook": [
+   "My body has a fence.",
+   "MY MIND DOESN'T."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "These old hands can't haul the load they hauled back then",
+  "last": "Lot of folks see odds like that and fold before the turn"
+ },
+ {
+  "id": "T29",
+  "slot": "T",
+  "slug": "remember_me_when_im_gone",
+  "title": "Remember Me When I'm Gone",
+  "src": "R3",
+  "s0": 230.97,
+  "s1": 246.89,
+  "dur": 15.92,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_remember_me_when_im_gone.mp4",
+  "audio_off": 45.63,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/remember_me_when_im_gone.png",
+  "accent": "#f6dcef",
+  "hook": [
+   "Grieving someone?",
+   "THEY'D WANT THIS."
+  ],
+  "payoff": [
+   "Send this to someone",
+   "WHO NEEDS IT."
+  ],
+  "first": "You don't have to hurt forever",
+  "last": "I'm never really gone"
+ },
+ {
+  "id": "T30",
+  "slot": "T",
+  "slug": "take_a_number",
+  "title": "Take a Number",
+  "src": "R3",
+  "s0": 211.69,
+  "s1": 231.29,
+  "dur": 19.6,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_take_a_number.mp4",
+  "audio_off": 29.31,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/take_a_number.png",
+  "accent": "#f1d9ad",
+  "hook": [
+   "We all hold",
+   "A TICKET."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Truth is, friend, we all hold a ticket of our own",
+  "last": "Don't wait to start your living, friend, the living's right here"
+ },
+ {
+  "id": "T31",
+  "slot": "T",
+  "slug": "living_in_the_echo",
+  "title": "Living in the Echo",
+  "src": "R3",
+  "s0": 259.53,
+  "s1": 272.81,
+  "dur": 13.28,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_living_in_the_echo.mp4",
+  "audio_off": 13.87,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/living_in_the_echo.png",
+  "accent": "#ffa31a",
+  "hook": [
+   "Don't let tomorrow",
+   "STEAL TODAY."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "We all need the reminder, I need it as much as you",
+  "last": "'Cause the echo can keep ringing, but it doesn't own my day"
+ },
+ {
+  "id": "Q01",
+  "slot": "Q",
+  "slug": "we_die_before_we_quit",
+  "title": "We Die Before We Quit",
+  "src": "R2",
+  "s0": 88.81,
+  "s1": 103.0,
+  "dur": 14.19,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_we_die_before_we_quit.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/songs/we_die_before_we_quit/cover_full.jpg",
+  "accent": "#ff3640",
+  "hook": [
+   "I saw little kids",
+   "IN THE CHEMO ROOM."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "I look around the waiting room, I see the little kids",
+  "last": "That I would rather die"
+ },
+ {
+  "id": "Q02",
+  "slot": "Q",
+  "slug": "floor_of_shadows",
+  "title": "Floor of Shadows",
+  "src": "R2",
+  "s0": 14.73,
+  "s1": 30.09,
+  "dur": 15.36,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_floor_of_shadows.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/floor_of_shadows.png",
+  "accent": "#fff03a",
+  "hook": [
+   "The elevator to",
+   "THE CANCER FLOOR."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "I take the elevator up",
+  "last": "Every single time"
+ },
+ {
+  "id": "Q03",
+  "slot": "Q",
+  "slug": "lions_heart",
+  "title": "Lion's Heart",
+  "src": "R3",
+  "s0": 248.49,
+  "s1": 263.49,
+  "dur": 15.0,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_lions_heart.mp4",
+  "audio_off": 29.87,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/lions_heart.png",
+  "accent": "#ffc160",
+  "hook": [
+   "For whoever's in",
+   "THE CHAIR TONIGHT."
+  ],
+  "payoff": [
+   "Send this to someone",
+   "WHO NEEDS IT."
+  ],
+  "first": "Oh, you got a lion's heart",
+  "last": "Holding on or letting go"
+ },
+ {
+  "id": "Q04",
+  "slot": "Q",
+  "slug": "my_word_wont_die",
+  "title": "My Word Won't Die",
+  "src": "R2",
+  "s0": 117.45,
+  "s1": 131.05,
+  "dur": 13.6,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_my_word_wont_die.mp4",
+  "audio_off": 28.67,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/my_word_wont_die.png",
+  "accent": "#f6e3bc",
+  "hook": [
+   "They counted",
+   "MY DAYS."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "They counted my days",
+  "last": "Is the word I'm living out"
+ },
+ {
+  "id": "Q05",
+  "slot": "Q",
+  "slug": "a_mile_an_hour",
+  "title": "A Mile An Hour",
+  "src": "R3",
+  "s0": 351.05,
+  "s1": 361.68,
+  "dur": 10.63,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_a_mile_an_hour.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/a_mile_an_hour.png",
+  "accent": "#5ec0ff",
+  "hook": [
+   "I walk a",
+   "MILE AN HOUR."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Yeah, I'm walkin' this road at a mile an hour (mile an hour)",
+  "last": "Ain't got the speed... but Lord, I got the power (I got the power)"
+ },
+ {
+  "id": "Q06",
+  "slot": "Q",
+  "slug": "island_time",
+  "title": "Island Time",
+  "src": "R2",
+  "s0": 91.29,
+  "s1": 106.33,
+  "dur": 15.04,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_island_time.mp4",
+  "audio_off": 7.39,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/island_time.png",
+  "accent": "#46e8e4",
+  "hook": [
+   "Pineapple in",
+   "MY CHEMO CUP."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "I'd ask the nurse for pineapple and an umbrella in my cup",
+  "last": "But I can feel the sunshine, and I can hear the shore"
+ },
+ {
+  "id": "Q07",
+  "slot": "Q",
+  "slug": "only_the_strong_survive",
+  "title": "Only The Strong Survive",
+  "src": "R2",
+  "s0": 253.37,
+  "s1": 267.1,
+  "dur": 13.73,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_only_the_strong_survive.mp4",
+  "audio_off": 16.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/only_the_strong_survive.png",
+  "accent": "#ff4a4a",
+  "hook": [
+   "Too sick for stages.",
+   "SO I WROTE IT."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "But my body can't go do it, couldn't stand all night on stage",
+  "last": "And I wrote it on the page"
+ },
+ {
+  "id": "Q08",
+  "slot": "Q",
+  "slug": "beautiful_anyway",
+  "title": "Beautiful Anyway",
+  "src": "R2",
+  "s0": 30.09,
+  "s1": 45.05,
+  "dur": 14.96,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_beautiful_anyway.mp4",
+  "audio_off": 15.39,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/beautiful_anyway.png",
+  "accent": "#e3874f",
+  "hook": [
+   "Your hand feels",
+   "SMALLER SOMEHOW."
+  ],
+  "payoff": [
+   "Send this to someone",
+   "WHO NEEDS IT."
+  ],
+  "first": "I'm holding your hand, and it's smaller somehow",
+  "last": "Than the one that once carried the whole world around"
+ },
+ {
+  "id": "Q09",
+  "slot": "Q",
+  "slug": "light_one_let_it_go",
+  "title": "Light One, Let It Go",
+  "src": "R3",
+  "s0": 158.17,
+  "s1": 169.13,
+  "dur": 10.96,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_light_one_let_it_go.mp4",
+  "audio_off": 23.47,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/light_one_let_it_go.png",
+  "accent": "#c7a6ff",
+  "hook": [
+   "Write it down.",
+   "IT DOESN'T HAVE TO RHYME."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "It doesn't have to be pretty, and it doesn't have to rhyme",
+  "last": "And I see a little glow"
+ },
+ {
+  "id": "Q10",
+  "slot": "Q",
+  "slug": "make_your_time_count",
+  "title": "Make Your Time Count",
+  "src": "R2",
+  "s0": 38.17,
+  "s1": 52.65,
+  "dur": 14.48,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_make_your_time_count.mp4",
+  "audio_off": 28.19,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/make_your_time_count.png",
+  "accent": "#f2a88a",
+  "hook": [
+   "Hard news shows",
+   "WHO REALLY STAYS."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Everybody shows up for the party when the music's playing loud",
+  "last": "But when there's work that needs doing, watch how quick you lose the crowd"
+ },
+ {
+  "id": "Q11",
+  "slot": "Q",
+  "slug": "footprints_of_gold",
+  "title": "Footprints of Gold",
+  "src": "R3",
+  "s0": 218.89,
+  "s1": 233.24,
+  "dur": 14.35,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_footprints_of_gold.mp4",
+  "audio_off": 22.59,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/footprints_of_gold.png",
+  "accent": "#f4c23c",
+  "hook": [
+   "Rich isn't",
+   "IN YOUR POCKET."
+  ],
+  "payoff": [
+   "Send this to someone",
+   "WHO NEEDS IT."
+  ],
+  "first": "'Cause the gold ain't in your pocket, and it ain't up on your shelf",
+  "last": "So leave footprints of gold (footprints of gold)"
+ },
+ {
+  "id": "Q12",
+  "slot": "Q",
+  "slug": "i_live_on_through_you",
+  "title": "I Live On Through You",
+  "src": "R3",
+  "s0": 242.17,
+  "s1": 254.41,
+  "dur": 12.24,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_i_live_on_through_you.mp4",
+  "audio_off": 11.95,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/i_live_on_through_you.png",
+  "accent": "#ffd890",
+  "hook": [
+   "Pull a chair",
+   "BY THE BED."
+  ],
+  "payoff": [
+   "Send this to someone",
+   "WHO NEEDS IT."
+  ],
+  "first": "Keep your circle small and tight, and let the good ones in",
+  "last": "Pull a chair up by the bed and stay the whole night through"
+ },
+ {
+  "id": "Q13",
+  "slot": "Q",
+  "slug": "dying_to_live",
+  "title": "Dying to Live",
+  "src": "R3",
+  "s0": 267.69,
+  "s1": 279.45,
+  "dur": 11.76,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_dying_to_live.mp4",
+  "audio_off": 0.35,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/dying_to_live.png",
+  "accent": "#b4f24c",
+  "hook": [
+   "Counting down",
+   "INSTEAD OF ON?"
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "So if you're sitting where I sat, counting down instead of on",
+  "last": "Make a promise you can keep to the ones who make you strong"
+ },
+ {
+  "id": "Q14",
+  "slot": "Q",
+  "slug": "shout_yes",
+  "title": "Shout Yes",
+  "src": "R3",
+  "s0": 224.41,
+  "s1": 239.25,
+  "dur": 14.84,
+  "audio": "/home/claude/zachary-shorts/shorts/R3_shout_yes.mp4",
+  "audio_off": 4.79,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/shout_yes.png",
+  "accent": "#4fe3ff",
+  "hook": [
+   "Can't get out",
+   "OF BED TODAY?"
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Maybe getting out of bed today feels like an impossible test",
+  "last": "You don't have to feel it yet, you don't have to mean it all the way"
+ },
+ {
+  "id": "Q15",
+  "slot": "Q",
+  "slug": "from_where_i_stand",
+  "title": "From Where I Stand",
+  "src": "R2",
+  "s0": 52.01,
+  "s1": 66.65,
+  "dur": 14.64,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_from_where_i_stand.mp4",
+  "audio_off": 14.91,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/from_where_i_stand.png",
+  "accent": "#e9d9a6",
+  "hook": [
+   "Years of",
+   "\"IT'S PROBABLY NOTHING.\""
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Till the scans came back with answers",
+  "last": "\"At least now we know where to begin\""
+ },
+ {
+  "id": "Q16",
+  "slot": "Q",
+  "slug": "a_seat_at_the_table",
+  "title": "A Seat at the Table",
+  "src": "R2",
+  "s0": 91.45,
+  "s1": 106.97,
+  "dur": 15.52,
+  "audio": "/home/claude/zachary-shorts/shorts/R2_a_seat_at_the_table.mp4",
+  "audio_off": 15.55,
+  "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/a_seat_at_the_table.png",
+  "accent": "#35d47d",
+  "hook": [
+   "For every dad",
+   "STILL WITH US."
+  ],
+  "payoff": [
+   "Send this to someone",
+   "WHO NEEDS IT."
+  ],
+  "first": "They taught us that a real man is the shelter, not the storm",
+  "last": "Every one of them still with us in the way we carry on"
+ },
+ {
+  "id": "Q17",
+  "slot": "Q",
+  "slug": "pray_for_somebody_else",
+  "title": "Pray for Somebody Else",
+  "src": "full",
+  "s0": 182.65,
+  "s1": 193.73,
+  "dur": 11.08,
+  "audio": "/home/claude/zachary-shorts/full/Pray_for_Somebody_Else_Lyric_Video.mp4",
+  "audio_off": 182.65,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Pray_for_Somebody_Else_Cover.jpg",
+  "accent": "#ffcf6b",
+  "hook": [
+   "My prayer during",
+   "CHEMO."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Give me all of it, Lord",
+  "last": "From watching me hurt"
+ },
+ {
+  "id": "Q18",
+  "slot": "Q",
+  "slug": "who_you_stay_for",
+  "title": "Who You Stay For",
+  "src": "full",
+  "s0": 194.81,
+  "s1": 208.987,
+  "dur": 14.18,
+  "audio": "/home/claude/zachary-shorts/full/Who_You_Stay_For_Lyric_Video.mp4",
+  "audio_off": 194.81,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Who_You_Stay_For_Cover.jpg",
+  "accent": "#ff9f6b",
+  "hook": [
+   "Mama, asleep on",
+   "THE COUCH."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Some nights I get up for water And there's Mama on the couch",
+  "last": "Coat on and her phone still glowin' Leaned back and all wore out"
+ },
+ {
+  "id": "Q19",
+  "slot": "Q",
+  "slug": "if_we_can_we_do",
+  "title": "If We Can, We Do",
+  "src": "full",
+  "s0": 112.49,
+  "s1": 125.69,
+  "dur": 13.2,
+  "audio": "/home/claude/zachary-shorts/full/If_We_Can_We_Do_Lyric_Video.mp4",
+  "audio_off": 112.49,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/If_We_Can_We_Do_Cover.jpg",
+  "accent": "#7ee081",
+  "hook": [
+   "Then the one",
+   "IN NEED WAS ME."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Then the year came when the one in need was me",
+  "last": "And one by one they came, and nobody said a word"
+ },
+ {
+  "id": "Q20",
+  "slot": "Q",
+  "slug": "im_good_for_it",
+  "title": "Good for It",
+  "src": "full",
+  "s0": 240.89,
+  "s1": 251.77,
+  "dur": 10.88,
+  "audio": "/home/claude/zachary-shorts/full/Good_for_It_Lyric_Video.mp4",
+  "audio_off": 240.89,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Good_for_It_Cover.jpg",
+  "accent": "#ffb84d",
+  "hook": [
+   "Tell your people",
+   "WHAT THEY MEAN."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "There's one thing I tell folks, and I tell it every time",
+  "last": "Tell your people what they mean, it doesn't cost a dime"
+ },
+ {
+  "id": "Q21",
+  "slot": "Q",
+  "slug": "put_it_together",
+  "title": "Put It Together",
+  "src": "full",
+  "s0": 86.89,
+  "s1": 101.61,
+  "dur": 14.72,
+  "audio": "/home/claude/zachary-shorts/full/Put_It_Together_Lyric_Video.mp4",
+  "audio_off": 86.89,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Put_It_Together_Cover.jpg",
+  "accent": "#ff7a3d",
+  "hook": [
+   "Too sick to tour.",
+   "MY BEDROOM'S THE STAGE."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "They said \"go out and speak, take it town to town\"",
+  "last": "Now a phone's my stadium, my bedroom is my stage"
+ },
+ {
+  "id": "Q22",
+  "slot": "Q",
+  "slug": "givin_time_more_life",
+  "title": "Giving Time More Life",
+  "src": "full",
+  "s0": 61.37,
+  "s1": 71.69,
+  "dur": 10.32,
+  "audio": "/home/claude/zachary-shorts/full/Giving_Time_More_Life_Lyric_Video.mp4",
+  "audio_off": 61.37,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Giving_Time_More_Life_Cover.jpg",
+  "accent": "#ff5fa2",
+  "hook": [
+   "Every birthday I said no.",
+   "THIS YEAR: YES."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "My birthday came around",
+  "last": "Cake out on the patio"
+ },
+ {
+  "id": "Q23",
+  "slot": "Q",
+  "slug": "tough_on_me",
+  "title": "Tough On Me",
+  "src": "full",
+  "s0": 202.09,
+  "s1": 216.89,
+  "dur": 14.8,
+  "audio": "/home/claude/zachary-shorts/full/Tough_On_Me_Lyric_Video.mp4",
+  "audio_off": 202.09,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Tough_On_Me_Cover.jpg",
+  "accent": "#ffb347",
+  "hook": [
+   "After Dad died,",
+   "I FOUND THIS."
+  ],
+  "payoff": [
+   "Thank yours",
+   "WHILE YOU CAN."
+  ],
+  "first": "Goin' through your things after you were gone",
+  "last": "You'd been cheerin' me on the whole way through"
+ },
+ {
+  "id": "Q24",
+  "slot": "Q",
+  "slug": "say_it_like_a_kid_would",
+  "title": "Say It Like a Kid Would",
+  "src": "full",
+  "s0": 88.81,
+  "s1": 104.17,
+  "dur": 15.36,
+  "audio": "/home/claude/zachary-shorts/shorts/say_it_like_a_kid_would_full.mp4",
+  "audio_off": 88.81,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Say_It_Like_a_Kid_Would_Cover.jpg",
+  "accent": "#7fd4ff",
+  "hook": [
+   "An empty chair",
+   "AT DINNER."
+  ],
+  "payoff": [
+   "Say their name.",
+   "OUT LOUD."
+  ],
+  "first": "Little girl asks where's Grandpa sittin'? and every fork just waits",
+  "last": "And for the first time all year long, we said his name out loud"
+ },
+ {
+  "id": "Q25",
+  "slot": "Q",
+  "slug": "i_see_you",
+  "title": "I See You",
+  "src": "full",
+  "s0": 102.85,
+  "s1": 114.89,
+  "dur": 12.04,
+  "audio": "/home/claude/q27/audio/i_see_you.m4a",
+  "audio_off": 102.85,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/I_See_You_Cover.jpg",
+  "accent": "#8fa8ff",
+  "hook": [
+   "3 a.m. text:",
+   "\"YOU UP?\""
+  ],
+  "payoff": [
+   "Text the friend",
+   "WHO'S \"FINE.\""
+  ],
+  "first": "Your phone lights up at a quarter after three",
+  "last": "They write back \"me too,\" like you hoped they would"
+ },
+ {
+  "id": "Q26",
+  "slot": "Q",
+  "slug": "how_you_come_back",
+  "title": "How You Come Back",
+  "src": "full",
+  "s0": 98.25,
+  "s1": 111.59,
+  "dur": 13.34,
+  "audio": "/home/claude/q27/audio/how_you_come_back.m4a",
+  "audio_off": 98.25,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/How_You_Come_Back_Cover.jpg",
+  "accent": "#ffcc33",
+  "hook": [
+   "Scared? Move",
+   "ANYWAY."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "But it came out, and that's the first inch of coming back",
+  "last": "They move scared anyway"
+ },
+ {
+  "id": "Q27",
+  "slot": "Q",
+  "slug": "hold_it_lightly",
+  "title": "Hold It Lightly, Love It Hard",
+  "src": "full",
+  "s0": 75.85,
+  "s1": 87.29,
+  "dur": 11.44,
+  "audio": "/home/claude/q27/audio/hold_it_lightly.m4a",
+  "audio_off": 75.85,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Hold_It_Lightly_Love_It_Hard_Cover.jpg",
+  "accent": "#ff8fb1",
+  "hook": [
+   "Laugh out loud in",
+   "THE WAITING ROOM."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Laugh out loud in the waiting room",
+  "last": "Say \"I love you\" first, say it soon"
+ },
+ {
+  "id": "Q28",
+  "slot": "Q",
+  "slug": "thats_up",
+  "title": "That's Up",
+  "src": "full",
+  "s0": 58.81,
+  "s1": 72.34,
+  "dur": 13.53,
+  "audio": "/home/claude/q27/audio/thats_up.m4a",
+  "audio_off": 58.81,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Thats_Up_Cover.jpg",
+  "accent": "#ffd23f",
+  "hook": [
+   "My body votes",
+   "AGAINST ME DAILY."
+  ],
+  "payoff": [
+   "That was 4 years ago.",
+   "STILL HERE."
+  ],
+  "first": "Not okay, not done, but I'm up (but I'm up)",
+  "last": "So I'm up, yeah, I'm up (I'm up!)"
+ },
+ {
+  "id": "Q29",
+  "slot": "Q",
+  "slug": "accidental_motivation",
+  "title": "Accidental Motivation",
+  "src": "full",
+  "s0": 2.75,
+  "s1": 15.69,
+  "dur": 12.94,
+  "audio": "/home/claude/q27/audio/accidental_motivation.m4a",
+  "audio_off": 2.75,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Accidental_Motivation_Cover.jpg",
+  "accent": "#58d6ff",
+  "hook": [
+   "You don't know me,",
+   "BUT YOU STOPPED."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "You don't know me, but your thumb just stopped tonight",
+  "last": "Stay a minute, let me tell you why"
+ },
+ {
+  "id": "Q30",
+  "slot": "Q",
+  "slug": "rearrange",
+  "title": "Rearrange",
+  "src": "full",
+  "s0": 105.37,
+  "s1": 117.65,
+  "dur": 12.28,
+  "audio": "/home/claude/zachary-shorts/full/Rearrange_Lyric_Video.mp4",
+  "audio_off": 105.37,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/rearrange_cover.png",
+  "accent": "#c38bff",
+  "hook": [
+   "One letter turns",
+   "PAIN INTO GAIN."
+  ],
+  "payoff": [
+   "Stage 4 Hodgkin's.",
+   "3 BELLS RUNG."
+  ],
+  "first": "Change a single letter and the pain becomes a gain",
+  "last": "Four little steps and I'm walking out the storm"
+ },
+ {
+  "id": "Q31",
+  "slot": "Q",
+  "slug": "im_fine",
+  "title": "I'm Fine",
+  "src": "full",
+  "s0": 76.65,
+  "s1": 90.97,
+  "dur": 14.32,
+  "audio": "/home/claude/q27/audio/im_fine.m4a",
+  "audio_off": 76.65,
+  "cover": "/home/claude/zachary-shorts/pipeline/out/Im_Fine_Cover.jpg",
+  "accent": "#7fd4ff",
+  "hook": [
+   "4 years cancer-free.",
+   "STILL NOT \"FINE.\""
+  ],
+  "payoff": [
+   "How are you",
+   "REALLY DOING?"
+  ],
+  "first": "Now it's years since that last bell rang",
+  "last": "I sit down and don't tell anyone"
+ }
+]

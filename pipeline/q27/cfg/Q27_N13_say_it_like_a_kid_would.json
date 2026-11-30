@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/say_it_like_a_kid_would/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/Say_It_Like_a_Kid_Would_Cover.jpg",
+ "song_start": 25.29,
+ "song_end": 40.89,
+ "audio_src": "/home/claude/zachary-shorts/shorts/say_it_like_a_kid_would_full.mp4",
+ "audio_off": 25.29,
+ "accent": "#7fd3ff",
+ "hook": [
+  "A kid at the wake:",
+  "\"YOU GONNA CRY?\""
+ ],
+ "payoff": [
+  "Who needs to hear",
+  "\"I MISS YOU\"?"
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_N13_say_it_like_a_kid_would.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 483
+}
