@@ -19,6 +19,16 @@ desc = desc.replace('Listen to the full Zachary Patzer playlist: [PLAYLIST LINK]
 if re.search(r'^LYRICS\s*\n\s*(#|$)', desc, re.M):
     desc = re.sub(r'^LYRICS\s*$', 'LYRICS\n' + dk.replace('\\', '\\\\') + '\n', desc, count=1, flags=re.M)
 desc = desc.strip()
+if len(desc) >= 5000:  # YouTube limit: show repeated stanzas once, then "(Chorus)"
+    head, _, rest = desc.partition('LYRICS\n')
+    blocks = rest.split('\n\n'); seen = set(); out = []
+    for b in blocks:
+        k = b.strip()
+        if k in seen and len(k.split('\n')) > 2 and not k.startswith('#'):
+            out.append('(Chorus)')
+        else:
+            seen.add(k); out.append(b)
+    desc = head + 'LYRICS\n' + '\n\n'.join(out)
 assert '[PLAYLIST' not in desc and '[LYRICS' not in desc, 'placeholder left'
 assert len(desc) < 5000, len(desc)
 assert len(title) <= 100, title
