@@ -1,0 +1,154 @@
+{
+ "weeks": [
+  {
+   "week": "2026-11-23",
+   "included_posts": "music Shorts posted Nov 23-26 PT (>=3 days old on Nov 30)",
+   "posts": [
+    {
+     "song": "Beautiful Anyway",
+     "slot": "Mon Nov 23, 3 PM",
+     "hook": "Say \"I love you\" every chance.",
+     "tiktok": 10,
+     "instagram": 45,
+     "youtube": 12,
+     "threads": 18,
+     "total": 85,
+     "interactions": 10,
+     "one_off": false
+    },
+    {
+     "song": "Take a Number",
+     "slot": "Mon Nov 23, 5:30 PM",
+     "hook": "Every time death knocked, I held on longer.",
+     "tiktok": 21,
+     "instagram": 133,
+     "youtube": 7,
+     "threads": 13,
+     "total": 174,
+     "interactions": 7,
+     "one_off": false
+    },
+    {
+     "song": "Take a Number",
+     "slot": "Tue Nov 24, 3 PM",
+     "hook": "Death started bringing me coffee.",
+     "tiktok": 13,
+     "instagram": 175,
+     "youtube": 10,
+     "threads": 9,
+     "total": 207,
+     "interactions": 12,
+     "one_off": false
+    },
+    {
+     "song": "How You Come Back",
+     "slot": "Tue Nov 24, 5:30 PM",
+     "hook": "Nobody waits until they're brave.",
+     "tiktok": 42,
+     "instagram": 31,
+     "youtube": 47,
+     "threads": 9,
+     "total": 129,
+     "interactions": 11,
+     "one_off": false
+    },
+    {
+     "song": "The Audacity",
+     "slot": "Wed Nov 25, 10:30 AM",
+     "hook": "Ladies, hands on your hips (dance challenge)",
+     "tiktok": 32,
+     "instagram": 50,
+     "youtube": 121,
+     "threads": 4,
+     "total": 207,
+     "interactions": 5,
+     "one_off": true
+    },
+    {
+     "song": "Living in the Echo",
+     "slot": "Wed Nov 25, 3 PM",
+     "hook": "For the survivors everybody thinks are fine.",
+     "tiktok": 10,
+     "instagram": 116,
+     "youtube": 20,
+     "threads": 5,
+     "total": 151,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "Remember Me When I'm Gone",
+     "slot": "Wed Nov 25, 5:30 PM",
+     "hook": "A voice you'd give anything to hear.",
+     "tiktok": 7,
+     "instagram": 217,
+     "youtube": 84,
+     "threads": 5,
+     "total": 313,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "Light One, Let It Go",
+     "slot": "Thu Nov 26, 3 PM",
+     "hook": "Write the words you needed to hear.",
+     "tiktok": 2,
+     "instagram": 51,
+     "youtube": 27,
+     "threads": 5,
+     "total": 85,
+     "interactions": 7,
+     "one_off": false
+    },
+    {
+     "song": "Dying to Live",
+     "slot": "Thu Nov 26, 5:30 PM",
+     "hook": "You told me the odds were unbeatable...",
+     "tiktok": 6,
+     "instagram": 50,
+     "youtube": 9,
+     "threads": 4,
+     "total": 69,
+     "interactions": 9,
+     "one_off": false
+    }
+   ],
+   "account_views_wow": {
+    "tiktok": {
+     "this": 735,
+     "last": 726,
+     "days": "Mon-Sat"
+    },
+    "instagram": {
+     "this": 1980,
+     "last": 1006,
+     "days": "Mon-Sat"
+    },
+    "threads": {
+     "this": 184,
+     "last": 200,
+     "days": "Mon-Sun"
+    },
+    "youtube": {
+     "this": 94,
+     "last": 494,
+     "days": "Mon-Tue"
+    }
+   },
+   "slot_avg_views": {
+    "3PM": {
+     "tiktok": 8.75,
+     "instagram": 96.75,
+     "youtube": 17.25,
+     "threads": 9.25
+    },
+    "5:30PM": {
+     "tiktok": 19.0,
+     "instagram": 107.75,
+     "youtube": 36.75,
+     "threads": 7.75
+    }
+   }
+  }
+ ]
+}
