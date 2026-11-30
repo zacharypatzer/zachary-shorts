@@ -54,13 +54,20 @@ then the removed and replaced songs. Never: Light the Way (Drive take), Raise On
 Caution noted in an Oct 30, 2026 chat: early takes of songs already on YouTube can split views or get flagged as reused content. Check with him before the `o_*` and removed-song posts.
 
 ## Phase 2 progress (Nov 30, 2026)
-Scheduled so far (7 PM PT, ids in `sched_log.tsv`): Dec 17 Living 2 Die or Dying 2 Live, Dec 18 Time Is the Currency, Dec 19 Keep On Breathing, Dec 20 Cancer Fighter, Dec 21 Cancer Fighters Blueprint.
-Built, checked and pushed (all 23 Drive videos are in `full/`) but NOT yet scheduled: 18 Drive songs, dated Dec 22, 2026 to Jan 8, 2027 in this order:
-Quality Over Quantity, Words Unspoken Remain Thoughts, Empty Out the Cup, The Man Behind the Scenes, Stranger's Anchor,
-Beacon of Hope, The Patzer Pro-Files, Just Remember My Name, Bloodline Endures, Even If We Fall, Bleeding the Same, Bleeding the Same Red,
-The Ink Is Setting, Intertwined Motivational Minds, Maze Made the Man, True Strength Isn't Loud, Lone Wolf Rising, A New God Rises.
-Their ready-to-send Metricool payloads are `full_videos/sched/<slug>.json` (date already inside). To schedule one: createScheduledPost with blogId 7494992,
-date = publicationDate + "-08:00", info = that JSON. Then add its id to `sched_log.tsv`. Check `stage_rest.log` for any FAILED.
+Scheduled (7 PM PT, all ids in `sched_log.tsv`, every one checked in Metricool as Pending on Nov 30):
+Dec 17 Living 2 Die or Dying 2 Live, Dec 18 Time Is the Currency, Dec 19 Keep On Breathing, Dec 20 Cancer Fighter, Dec 21 Cancer Fighters Blueprint,
+Dec 22 Quality Over Quantity, Dec 23 Words Unspoken Remain Thoughts, Dec 24 Empty Out the Cup, Dec 25 The Man Behind the Scenes, Dec 26 Stranger's Anchor,
+Dec 27 Beacon of Hope, Dec 28 The Patzer Pro-Files, Dec 29 Just Remember My Name, Dec 30 Bloodline Endures, Jan 1 Bleeding the Same,
+Jan 3 The Ink Is Setting, Jan 4 Intertwined Motivational Minds, Jan 5 Maze Made the Man, Jan 6 True Strength Isn't Loud, Jan 7 Lone Wolf Rising, Jan 8 A New God Rises.
+
+ON HOLD, waiting on Zachary (built and in `full/`, payloads ready, NOT scheduled):
+- Even If We Fall (`d_even_if_we_fall`, payload dated Dec 31): same words as Bloodline Endures (Dec 30), a second take.
+- Bleeding the Same Red (`d_bleeding_the_same_red`, payload dated Jan 2): same words as Bleeding the Same (Jan 1), a second take.
+Held because YouTube may flag same-song repeats. Dec 31 and Jan 2 are open at 7 PM. If he says go, send the payload as-is (or move the date) and log it.
+
+Also note: Cancer Fighter (Dec 20) is an earlier take of We Die Before We Quit.
+
+Next after Jan 8 (ask him first, reused-content risk): early takes (`o_*`, 18; MP3 ids in `drive_versions/early_takes.tsv`), then the removed/replaced songs (ids in CATALOG.md).
+To schedule one: createScheduledPost with blogId 7494992, date = publicationDate + "-08:00", info = `full_videos/sched/<slug>.json`. Then add its id to `sched_log.tsv`.
 Drive-song texts come from `scripts/gen_drive_texts.py` (hook = first two sung lines).
-After Jan 8: early takes (`o_*`, 18; MP3 ids in `drive_versions/early_takes.tsv`), then the removed/replaced songs (ids in CATALOG.md). Ask him first about the reused-content risk.
 Tough On Me: done and scheduled Dec 14 (cover he sent Nov 30 is out/Tough_On_Me_Cover.jpg).
