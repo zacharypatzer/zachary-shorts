@@ -10,6 +10,8 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 
 ## Released and new songs (final versions) (52)
 
+All songs below are usable for Shorts and full releases (Zachary, Nov 30, 2026). Only Raise One for Jim (private, one-time occasion song) stays out.
+
 | Song | Folder | MP3 (Drive id) | Artwork |
 |---|---|---|---|
 | A Mile An Hour | `songs/a_mile_an_hour` | `1kXf7pi71JRZoVyFxYqIdJ_nR3AuZKlj6` (A Mile An Hour (Remastered) (3).mp3) | out/A_Mile_An_Hour_Thumbnail.jpg, out/A_Mile_An_Hour_Facebook_Vertical.jpg, qh/covers/a_mile_an_hour.jpg |
@@ -62,7 +64,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 | Unfinished | `songs/unfinished` | `1UhRowAX8l0DCpB6GD8h6WAh7oB5ZpHTV` (Unfinished (Remastered) (1).mp3) | out/Unfinished_Thumbnail.jpg, out/Unfinished_Cover.jpg, out/Unfinished_Facebook_Vertical.jpg, qh/covers/unfinished.jpg |
 | Two Percent | `songs/two_percent` | (add Two_Percent_Remastered.mp3 to Drive) | out/Two_Percent_Cover.jpg, out/Two_Percent_Thumbnail.jpg; cover script scripts/cover_two_percent.py; audio notch at 12.8/15.6 kHz removes Suno whine (song_14 step) |
 | We Die Before We Quit | `songs/we_die_before_we_quit` | `15zLWw6rlE1JdrA56kpNMGPwFLY4wtA0J` (We Die Before We Quit.mp3) | out/We_Die_Before_We_Quit_Facebook_Reel_Cover.jpg, out/We_Die_Before_We_Quit_v2_Facebook_Vertical.jpg, out/We_Die_Before_We_Quit_v2_Thumbnail.jpg, out/We_Die_Before_We_Quit_Thumbnail.jpg, qh/covers/we_die_before_we_quit.jpg |
-| We Die Before We Quit (rewrite, on hold) | `songs/we_die_v2` (+ `hold/` Suno boxes) | `1kvjouuWyaK90Xxls4e8SiK7FRKK0v6Is` (We Die Before We Quit (Remastered) (12).mp3) | out/We_Die_Before_We_Quit_Facebook_Reel_Cover.jpg, out/We_Die_Before_We_Quit_v2_Facebook_Vertical.jpg, out/We_Die_Before_We_Quit_v2_Thumbnail.jpg, out/We_Die_Before_We_Quit_Thumbnail.jpg |
+| We Die Before We Quit (rewrite, usable as of Nov 30, 2026) | `songs/we_die_v2` (+ `hold/` Suno boxes) | `1kvjouuWyaK90Xxls4e8SiK7FRKK0v6Is` (We Die Before We Quit (Remastered) (12).mp3) | out/We_Die_Before_We_Quit_Facebook_Reel_Cover.jpg, out/We_Die_Before_We_Quit_v2_Facebook_Vertical.jpg, out/We_Die_Before_We_Quit_v2_Thumbnail.jpg, out/We_Die_Before_We_Quit_Thumbnail.jpg |
 | What I'm Livin' | `songs/what_im_livin` | `1nV0E5ivdo0wVyHgUxwBxnpnlx5qkNv9F` (What I'm Livin' (Remastered).mp3) | out/What_Im_Livin_Cover.jpg, out/What_Im_Livin_Facebook_Vertical.jpg, out/What_Im_Livin_Thumbnail.jpg |
 | Who You Stay For | `songs/who_you_stay_for` | `1a90L44h4NOIImtPB-nqSvlKhVoaoNS7m` (Who You Stay For (Remastered).mp3) | out/Who_You_Stay_For_Facebook_Vertical.jpg, out/Who_You_Stay_For_Cover.jpg, out/Who_You_Stay_For_Thumbnail.jpg |
 
