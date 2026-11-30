@@ -29,6 +29,13 @@ if len(desc) >= 5000:  # YouTube limit: show repeated stanzas once, then "(Choru
         else:
             seen.add(k); out.append(b)
     desc = head + 'LYRICS\n' + '\n\n'.join(out)
+if len(desc) >= 5000:  # still too long: keep the start of the lyrics, point to the video for the rest
+    head, _, rest = desc.partition('LYRICS\n'); tags_line = rest.strip().split('\n')[-1]
+    blocks = rest.strip().split('\n\n')[:-1]
+    note = '(The rest of the lyrics are on screen in the video.)'
+    while blocks and len(head + 'LYRICS\n' + '\n\n'.join(blocks) + '\n\n' + note + '\n\n' + tags_line) >= 4950:
+        blocks.pop()
+    desc = head + 'LYRICS\n' + '\n\n'.join(blocks) + '\n\n' + note + '\n\n' + tags_line
 assert '[PLAYLIST' not in desc and '[LYRICS' not in desc, 'placeholder left'
 assert len(desc) < 5000, len(desc)
 assert len(title) <= 100, title
