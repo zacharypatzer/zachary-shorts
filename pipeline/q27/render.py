@@ -47,6 +47,6 @@ for c in cuts:
     cp = f"{P}/q27/cfg/{name}.json"; json.dump(cfg, open(cp, 'w'), indent=1)
     subprocess.run(['python3', f'{P}/scripts/make_quick_hook.py', cp], check=True, stdout=subprocess.DEVNULL)
     subprocess.run(['bash', f'{P}/scripts/norm_short.sh', raw, out], check=True)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '0.4', '-i', out, '-frames:v', '1', '-q:v', '2', cov], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '0', '-i', out, '-frames:v', '1', '-q:v', '2', cov], check=True)
     print('done', c['id'], name, flush=True)
 print('ALL DONE')

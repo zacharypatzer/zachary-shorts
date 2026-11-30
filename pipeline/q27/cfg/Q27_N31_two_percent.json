@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/two_percent/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/Two_Percent_Cover.jpg",
+ "song_start": 225.93,
+ "song_end": 245.61,
+ "audio_src": "/home/claude/zachary-shorts/full/Two_Percent_Lyric_Video.mp4",
+ "audio_off": 225.93,
+ "accent": "#ff5a3c",
+ "hook": [
+  "Running on empty?",
+  "CALL SOMEBODY."
+ ],
+ "payoff": [
+  "Two percent",
+  "STILL MAKES THE CALL."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_N31_two_percent.mp4",
+ "crop_cx": 1500.0,
+ "crop_cy": 1500.0,
+ "crop_h": 3000,
+ "hide_top": 869
+}

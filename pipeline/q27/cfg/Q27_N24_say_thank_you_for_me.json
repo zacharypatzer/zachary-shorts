@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/say_thank_you_for_me/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/Say_Thank_You_For_Me_Cover.jpg",
+ "song_start": 12.89,
+ "song_end": 24.41,
+ "audio_src": "/home/claude/zachary-shorts/shorts/say_thank_you_for_me_full.mp4",
+ "audio_off": 12.89,
+ "accent": "#ffd23f",
+ "hook": [
+  "The app keeps deleting",
+  "MY THANK-YOUS."
+ ],
+ "payoff": [
+  "So say it",
+  "FOR ME."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_N24_say_thank_you_for_me.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 483
+}
