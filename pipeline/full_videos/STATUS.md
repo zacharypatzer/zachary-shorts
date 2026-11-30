@@ -35,7 +35,7 @@ description = `yt_desc.txt` with the lyrics (`distrokid.txt`) filled in under LY
 | Dec 11 | Nobody Watches a Draw | nobody_watches_a_draw | (none on record) | scheduled 7 PM PT (Metricool id 448188383) |
 | Dec 12 | Two Percent | two_percent | (none on record) | scheduled 7 PM PT (Metricool id 448197425) |
 | Dec 13 | Plot Twist | plot_twist | (none on record) | scheduled 7 PM PT (Metricool id 448211237) |
-| Dec 14 | Tough On Me | tough_on_me | (none on record) | timings done; WAITING on cover from Zachary |
+| Dec 14 | Tough On Me | tough_on_me | (none on record) | scheduled 7 PM PT (Metricool id 448435548) |
 | Dec 15 | Monsters Out of Shadows | d_monsters_out_of_shadows | (Drive song) | scheduled 7 PM PT (Metricool id 448205292) |
 | Dec 16 | The Audacity | the_audacity | (one-off, under 3 min; he asked for it) | scheduled 7 PM PT (Metricool id 448216210) |
 
@@ -63,4 +63,4 @@ Their ready-to-send Metricool payloads are `full_videos/sched/<slug>.json` (date
 date = publicationDate + "-08:00", info = that JSON. Then add its id to `sched_log.tsv`. Check `stage_rest.log` for any FAILED.
 Drive-song texts come from `scripts/gen_drive_texts.py` (hook = first two sung lines).
 After Jan 8: early takes (`o_*`, 18; MP3 ids in `drive_versions/early_takes.tsv`), then the removed/replaced songs (ids in CATALOG.md). Ask him first about the reused-content risk.
-Tough On Me: lyrics and timing done (`songs/tough_on_me`), texts written; needs his cover image, then render and schedule into the open Dec 14 slot (or the next open date).
+Tough On Me: done and scheduled Dec 14 (cover he sent Nov 30 is out/Tough_On_Me_Cover.jpg).
