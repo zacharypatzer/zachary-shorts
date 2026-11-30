@@ -21,23 +21,23 @@ description = `yt_desc.txt` with the lyrics (`distrokid.txt`) filled in under LY
 
 | Date | Song | Slug | Replaces (he takes the old one down himself) | Status |
 |---|---|---|---|---|
-| Nov 30 | People Rebuild | things_break_people_rebuild | Live Now, Die Later | scheduled (Metricool id 448089140) |
-| Dec 1 | The Sunrise Kind | the_sunrise_kind | Make Your Time Count | todo |
-| Dec 2 | Lost It in the Paperwork | count_the_arms_you_hold | Island Time | todo |
-| Dec 3 | Pray for Somebody Else | pray_for_somebody_else | Footprints of Gold | todo |
-| Dec 4 | Put It Together | put_it_together | Only The Strong Survive | todo |
-| Dec 5 | Giving Time More Life | givin_time_more_life | Dying to Live | todo |
-| Dec 6 | If We Can, We Do | if_we_can_we_do | I Live On Through You | todo |
-| Dec 7 | Good for It | im_good_for_it | My Word Won't Die | todo |
-| Dec 8 | Just a Nod | just_a_nod | Embrace Every Scar | todo |
-| Dec 9 | Who You Stay For | who_you_stay_for | We Die Before We Quit | todo |
-| Dec 10 | Rearrange | rearrange | (none on record) | todo |
-| Dec 11 | Nobody Watches a Draw | nobody_watches_a_draw | (none on record) | todo |
-| Dec 12 | Two Percent | two_percent | (none on record) | todo |
-| Dec 13 | Plot Twist | plot_twist | (none on record) | todo |
+| Nov 30 | People Rebuild | things_break_people_rebuild | Live Now, Die Later | scheduled 7 PM PT (Metricool id 448089140) |
+| Dec 1 | The Sunrise Kind | the_sunrise_kind | Make Your Time Count | scheduled 7 PM PT (Metricool id 448098575) |
+| Dec 2 | Lost It in the Paperwork | count_the_arms_you_hold | Island Time | scheduled 7 PM PT (Metricool id 448107030) |
+| Dec 3 | Pray for Somebody Else | pray_for_somebody_else | Footprints of Gold | scheduled 7 PM PT (Metricool id 448117057) |
+| Dec 4 | Put It Together | put_it_together | Only The Strong Survive | scheduled 7 PM PT (Metricool id 448127692) |
+| Dec 5 | Giving Time More Life | givin_time_more_life | Dying to Live | scheduled 7 PM PT (Metricool id 448137276) |
+| Dec 6 | If We Can, We Do | if_we_can_we_do | I Live On Through You | scheduled 7 PM PT (Metricool id 448145087) |
+| Dec 7 | Good for It | im_good_for_it | My Word Won't Die | scheduled 7 PM PT (Metricool id 448154174) |
+| Dec 8 | Just a Nod | just_a_nod | Embrace Every Scar | scheduled 7 PM PT (Metricool id 448162725) |
+| Dec 9 | Who You Stay For | who_you_stay_for | We Die Before We Quit | scheduled 7 PM PT (Metricool id 448171367) |
+| Dec 10 | Rearrange | rearrange | (none on record) | scheduled 7 PM PT (Metricool id 448179032) |
+| Dec 11 | Nobody Watches a Draw | nobody_watches_a_draw | (none on record) | scheduled 7 PM PT (Metricool id 448188383) |
+| Dec 12 | Two Percent | two_percent | (none on record) | scheduled 7 PM PT (Metricool id 448197425) |
+| Dec 13 | Plot Twist | plot_twist | (none on record) | scheduled 7 PM PT (Metricool id 448211237) |
 | Dec 14 | Tough On Me | tough_on_me | (none on record) | timings done; WAITING on cover from Zachary |
-| Dec 15 | Monsters Out of Shadows | d_monsters_out_of_shadows | (Drive song) | todo |
-| Dec 16 | The Audacity | the_audacity | (one-off, under 3 min; he asked for it) | todo |
+| Dec 15 | Monsters Out of Shadows | d_monsters_out_of_shadows | (Drive song) | scheduled 7 PM PT (Metricool id 448205292) |
+| Dec 16 | The Audacity | the_audacity | (one-off, under 3 min; he asked for it) | scheduled 7 PM PT (Metricool id 448216210) |
 
 New Drive MP3 ids found Nov 30: Two Percent `1Rb-FEbbOsMHeArKsnuidqXA-di8hgK3t`, Plot Twist `1SE_kI5lHvAzTwTNlKIiK99oRAT1wpuvK`,
 Tough On Me `1rq6E_BtU4yB5r3-suP9sOFbfZIb9maRK`, The Audacity `1LHESX_QS1s1C1e3bveDU3lswEZDtPGnY`.
