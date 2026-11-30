@@ -9,6 +9,7 @@ slug, vid, thumb, day = sys.argv[1:5]
 D = f'/home/claude/songs/{slug}'
 title = open(f'{D}/yt_title.txt').read().strip()
 tags = [t.strip() for t in open(f'{D}/yt_tags.txt').read().replace('\n', ',').split(',') if t.strip()]
+tags = list(dict.fromkeys(tags))
 # YouTube: tags total under 500 chars
 while len(','.join(tags)) > 480:
     tags.pop()
