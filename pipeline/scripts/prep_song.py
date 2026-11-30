@@ -110,6 +110,7 @@ PAL = {
     'raise_one_for_jim': ('#c8962e', '#ffe6a8', '#ffe2a0', 0.3, 0.7),
     'things_break_people_rebuild': ('#f2c14e', '#fff1c8', '#fff6dc', 0.6, 1.0),
     'rearrange': ('#f0b445', '#ffe6a8', '#e0f4f4', 0.5, 0.9),
+    'plot_twist': ('#d98a2b', '#9cc8ff', '#f3e6cf', 0.4, 0.8),
     'two_percent': ('#e2452b', '#f4ff9a', '#ffe8d6', 0.35, 0.8),
 }
 

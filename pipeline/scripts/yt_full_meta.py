@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Build the Metricool payload for a FULL lyric video on YouTube (not a Short).
+
+usage: yt_full_meta.py SLUG VIDEO_FILE THUMB_PATH_IN_REPO DATE(YYYY-MM-DD)  -> prints JSON info for createScheduledPost
+Description = songs/<slug>/yt_desc.txt with the LYRICS line filled from distrokid.txt (exactly as sung).
+"""
+import sys, json, re, os
+slug, vid, thumb, day = sys.argv[1:5]
+D = f'/home/claude/songs/{slug}'
+title = open(f'{D}/yt_title.txt').read().strip()
+tags = [t.strip() for t in open(f'{D}/yt_tags.txt').read().replace('\n', ',').split(',') if t.strip()]
+# YouTube: tags total under 500 chars
+while len(','.join(tags)) > 480:
+    tags.pop()
+dk = open(f'{D}/distrokid.txt').read().strip()
+desc = open(f'{D}/yt_desc.txt').read()
+desc = desc.replace('Listen to the full Zachary Patzer playlist: [PLAYLIST LINK]', 'Listen to the full Zachary Patzer playlist on my channel.')
+if re.search(r'^LYRICS\s*$', desc, re.M) and dk.split('\n')[0] not in desc:
+    desc = re.sub(r'^LYRICS\s*$', 'LYRICS\n' + dk.replace('\\', '\\\\') + '\n', desc, count=1, flags=re.M)
+desc = desc.strip()
+assert '[PLAYLIST' not in desc and '[LYRICS' not in desc, 'placeholder left'
+assert len(desc) < 5000, len(desc)
+assert len(title) <= 100, title
+raw = 'https://raw.githubusercontent.com/zacharypatzer/zachary-shorts/main/'
+info = {
+    'autoPublish': True, 'draft': False, 'descendants': [], 'firstCommentText': '', 'hasNotReadNotes': False,
+    'text': desc,
+    'media': [raw + 'full/' + vid],
+    'videoThumbnailUrl': raw + thumb,
+    'mediaAltText': [], 'providers': [{'network': 'youtube'}],
+    'publicationDate': {'dateTime': f'{day}T19:00:00', 'timezone': 'America/Los_Angeles'},
+    'shortener': False, 'smartLinkData': {'ids': []},
+    'youtubeData': {'title': title, 'type': 'video', 'privacy': 'public', 'tags': tags, 'category': 'MUSIC',
+                    'madeForKids': False, 'isAiGeneratedContent': True},
+}
+os.makedirs('/home/claude/sched', exist_ok=True)
+json.dump(info, open(f'/home/claude/sched/{slug}.json', 'w'), indent=1)
+print(f'{slug}: title {len(title)} / desc {len(desc)} / tags {len(",".join(tags))} chars')
