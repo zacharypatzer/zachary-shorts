@@ -66,6 +66,7 @@ S = {
     'put_it_together': ('/home/claude/songs/put_it_together/scene_src.jpg', 'ofl/rubikdirt/RubikDirt-Regular.ttf', None, '#fff2dc', '#1e0f05', 'flat', True),
     'the_sunrise_kind': ('/home/claude/songs/the_sunrise_kind/scene_src.jpg', 'ofl/poiretone/PoiretOne-Regular.ttf', None, '#fffaf0', '#2a1606', 'flat', False),
     'things_break_people_rebuild': ('/home/claude/songs/things_break_people_rebuild/scene_src.jpg', 'ofl/mrdafoe/MrDafoe-Regular.ttf', None, '#fff4d0', '#2a1606', 'flat', False),
+    'nobody_wore_a_cape': ('/home/claude/songs/nobody_wore_a_cape/scene_src.jpg', 'ofl/cinzel/Cinzel-Black.ttf', None, '#fff1c8', '#0a1f2e', 'sunrise', True),
     'im_fine':                ('/home/claude/songs/im_fine/scene_thumb.jpg', 'ofl/dmserifdisplay/DMSerifDisplay-Italic.ttf', None, '#eaf1ff', '#0b1530', 'flat', False),
 }
 # per-song face-panel crop (fraction of cover width): Lion's Heart shifts right to keep the lion and drop the IV cape

@@ -114,6 +114,7 @@ PAL = {
     'the_audacity': ('#d63c8a', '#ffd27a', '#ffe0f0', 0.6, 0.9),
     'tough_on_me': ('#c8904a', '#ffe0b0', '#f6ead8', 0.35, 0.8),
     'two_percent': ('#e2452b', '#f4ff9a', '#ffe8d6', 0.35, 0.8),
+    'nobody_wore_a_cape': ('#f0b545', '#fff1c8', '#e0f2f4', 0.5, 0.9),
 }
 
 
