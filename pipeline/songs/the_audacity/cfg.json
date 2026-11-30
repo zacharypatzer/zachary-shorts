@@ -1,0 +1,29 @@
+{
+ "work": "/home/claude/songs/the_audacity",
+ "dur": 158.832,
+ "art_path": "/home/claude/songs/the_audacity/cover.png",
+ "title": "The Audacity",
+ "glow_col": [
+  77.4,
+  33.6,
+  120.0
+ ],
+ "ember_col": [
+  122.0,
+  210.0,
+  255.0
+ ],
+ "sub_tint": [
+  240,
+  224,
+  255
+ ],
+ "ember_speed": 0.6,
+ "ember_gain": 0.9,
+ "bg_tint": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "bg_gain": 0.4
+}
