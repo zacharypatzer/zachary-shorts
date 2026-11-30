@@ -60,14 +60,15 @@ Dec 22 Quality Over Quantity, Dec 23 Words Unspoken Remain Thoughts, Dec 24 Empt
 Dec 27 Beacon of Hope, Dec 28 The Patzer Pro-Files, Dec 29 Just Remember My Name, Dec 30 Bloodline Endures, Jan 1 Bleeding the Same,
 Jan 3 The Ink Is Setting, Jan 4 Intertwined Motivational Minds, Jan 5 Maze Made the Man, Jan 6 True Strength Isn't Loud, Jan 7 Lone Wolf Rising, Jan 8 A New God Rises.
 
-ON HOLD, waiting on Zachary (built and in `full/`, payloads ready, NOT scheduled):
-- Even If We Fall (`d_even_if_we_fall`, payload dated Dec 31): same words as Bloodline Endures (Dec 30), a second take.
-- Bleeding the Same Red (`d_bleeding_the_same_red`, payload dated Jan 2): same words as Bleeding the Same (Jan 1), a second take.
-Held because YouTube may flag same-song repeats. Dec 31 and Jan 2 are open at 7 PM. If he says go, send the payload as-is (or move the date) and log it.
+SKIPPED (his call, Nov 30): Even If We Fall (same words as Bloodline Endures) and Bleeding the Same Red (same words as Bleeding the Same).
+Videos stay in `full/` and payloads in `sched/` in case he changes his mind. Dec 31 and Jan 2 are open at 7 PM.
 
 Also note: Cancer Fighter (Dec 20) is an earlier take of We Die Before We Quit.
 
-Next after Jan 8 (ask him first, reused-content risk): early takes (`o_*`, 18; MP3 ids in `drive_versions/early_takes.tsv`), then the removed/replaced songs (ids in CATALOG.md).
+Next after Jan 8 (his call, Nov 30: do BOTH, spaced out): early takes (`o_*`, 18; MP3 ids in `drive_versions/early_takes.tsv`)
+and the removed/replaced songs (ids in CATALOG.md). Spacing rule: keep each one at least 30 days from any other video of the same song
+already on YouTube or in the queue, and never two versions of one song in the same week. Still one a day, 7 PM PT, starting Jan 9.
+Never: Raise One for Jim, Light the Way, under-3-minute takes, exact-duplicate takes.
 To schedule one: createScheduledPost with blogId 7494992, date = publicationDate + "-08:00", info = `full_videos/sched/<slug>.json`. Then add its id to `sched_log.tsv`.
 Drive-song texts come from `scripts/gen_drive_texts.py` (hook = first two sung lines).
 Tough On Me: done and scheduled Dec 14 (cover he sent Nov 30 is out/Tough_On_Me_Cover.jpg).
