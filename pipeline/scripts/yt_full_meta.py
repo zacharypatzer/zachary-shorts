@@ -16,7 +16,7 @@ while len(','.join(tags)) > 480:
 dk = open(f'{D}/distrokid.txt').read().strip()
 desc = open(f'{D}/yt_desc.txt').read()
 desc = desc.replace('Listen to the full Zachary Patzer playlist: [PLAYLIST LINK]', 'Listen to the full Zachary Patzer playlist on my channel.')
-if re.search(r'^LYRICS\s*$', desc, re.M) and dk.split('\n')[0] not in desc:
+if re.search(r'^LYRICS\s*\n\s*(#|$)', desc, re.M):
     desc = re.sub(r'^LYRICS\s*$', 'LYRICS\n' + dk.replace('\\', '\\\\') + '\n', desc, count=1, flags=re.M)
 desc = desc.strip()
 assert '[PLAYLIST' not in desc and '[LYRICS' not in desc, 'placeholder left'
