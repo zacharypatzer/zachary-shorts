@@ -1,5 +1,7 @@
 # Zachary Patzer: lyric-video and Shorts pipeline (backup)
 
+**Start with [`START_HERE.md`](START_HERE.md)**: every project, its status, and where everything lives.
+
 This folder holds everything needed to rebuild the production setup in a fresh workspace: scripts, lyrics, timings, fonts, the portrait and the finished thumbnails.
 
 It does **not** hold any audio. To make anything with sound, the song's MP3 or WAV is needed again.
