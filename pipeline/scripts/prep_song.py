@@ -111,6 +111,8 @@ PAL = {
     'things_break_people_rebuild': ('#f2c14e', '#fff1c8', '#fff6dc', 0.6, 1.0),
     'rearrange': ('#f0b445', '#ffe6a8', '#e0f4f4', 0.5, 0.9),
     'plot_twist': ('#d98a2b', '#9cc8ff', '#f3e6cf', 0.4, 0.8),
+    'the_audacity': ('#d63c8a', '#ffd27a', '#ffe0f0', 0.6, 0.9),
+    'tough_on_me': ('#c8904a', '#ffe0b0', '#f6ead8', 0.35, 0.8),
     'two_percent': ('#e2452b', '#f4ff9a', '#ffe8d6', 0.35, 0.8),
 }
 
