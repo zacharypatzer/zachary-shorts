@@ -34,6 +34,6 @@ Instagram brings most views. Average Instagram views per post:
 3. Ask him about reposting the bell-ringing video (it beat everything ~10x).
 
 ## Scheduling status (Nov 30, 2026)
-- Scheduled and confirmed Pending in Metricool: Jan 1-5 (all 3 music slots) + the Jan 2 book post. 16 posts, ids in `sched_log.tsv`.
+- Scheduled and confirmed Pending in Metricool: Jan 1 through Jan 10 3 PM, plus book posts Jan 2, 6, 9 (32 posts). Ids in `sched_log.tsv`. Anything in `to_schedule.json` not in the log is still to send.
 - Ready to send, in date order: `to_schedule.json` (86 posts: Jan 6-31 music + 8 book posts). Built, rendered, pushed and QC-passed.
 - To finish: for each entry, createScheduledPost(blogId 7494992, date = entry.date, info = entry.info), add "date<TAB>id<TAB>post id<TAB>uuid" to `sched_log.tsv`, push. Say "continue the 2027 Shorts scheduling".
