@@ -32,3 +32,8 @@ Instagram brings most views. Average Instagram views per post:
 1. Pull January's numbers per post (IGRE*, TKPO*, YTVP*), rank hooks/songs/slots.
 2. Write new cuts in `plan.py` (keep the patterns that won), run resolve -> schedule -> render -> gen_posts -> qc, then schedule.
 3. Ask him about reposting the bell-ringing video (it beat everything ~10x).
+
+## Scheduling status (Nov 30, 2026)
+- Scheduled and confirmed Pending in Metricool: Jan 1-5 (all 3 music slots) + the Jan 2 book post. 16 posts, ids in `sched_log.tsv`.
+- Ready to send, in date order: `to_schedule.json` (86 posts: Jan 6-31 music + 8 book posts). Built, rendered, pushed and QC-passed.
+- To finish: for each entry, createScheduledPost(blogId 7494992, date = entry.date, info = entry.info), add "date<TAB>id<TAB>post id<TAB>uuid" to `sched_log.tsv`, push. Say "continue the 2027 Shorts scheduling".

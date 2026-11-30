@@ -29,6 +29,9 @@
     },
     {
      "network": "threads"
+    },
+    {
+     "network": "youtube"
     }
    ],
    "publicationDate": {
@@ -47,7 +50,25 @@
     "photoCoverIndex": 0,
     "isAigc": true
    },
-   "threadsData": {}
+   "threadsData": {},
+   "youtubeData": {
+    "title": "She just finished chemo. | The Real Life Series #Shorts",
+    "type": "short",
+    "privacy": "public",
+    "tags": [
+     "Zachary Patzer",
+     "The Real Life Series",
+     "Figuring Things Out. Walk With Me.",
+     "self help books",
+     "kindle unlimited",
+     "booktok",
+     "cancer survivor",
+     "shorts"
+    ],
+    "category": "PEOPLE_BLOGS",
+    "madeForKids": false,
+    "isAiGeneratedContent": true
+   }
   }
  },
  {
