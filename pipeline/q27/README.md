@@ -33,7 +33,7 @@ Instagram brings most views. Average Instagram views per post:
 2. Write new cuts in `plan.py` (keep the patterns that won), run resolve -> schedule -> render -> gen_posts -> qc, then schedule.
 3. Ask him about reposting the bell-ringing video (it beat everything ~10x).
 
-## Scheduling status (Nov 30, 2026)
-- Scheduled and confirmed Pending in Metricool: Jan 1 through Jan 10 3 PM, plus book posts Jan 2, 6, 9 (32 posts). Ids in `sched_log.tsv`. Anything in `to_schedule.json` not in the log is still to send.
-- Ready to send, in date order: `to_schedule.json` (86 posts: Jan 6-31 music + 8 book posts). Built, rendered, pushed and QC-passed.
-- To finish: for each entry, createScheduledPost(blogId 7494992, date = entry.date, info = entry.info), add "date<TAB>id<TAB>post id<TAB>uuid" to `sched_log.tsv`, push. Say "continue the 2027 Shorts scheduling".
+## Scheduling status (Nov 30, 2026): JANUARY COMPLETE
+- All 102 January posts are scheduled in Metricool (Jan 1-31: 12 PM, 3 PM, 5:30 PM daily + 7 PM books Wed/Sat). Every id in `to_schedule.json` is in `sched_log.tsv` (102 rows, 102 unique uuids).
+- Verified with getScheduledPosts (Jan 10-13, 20-21, 30-31): all Pending on Instagram, TikTok, YouTube and Threads, no duplicates.
+- Next: February/March (see above) once January's numbers are in.
