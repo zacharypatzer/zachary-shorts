@@ -54,9 +54,9 @@ then the removed and replaced songs. Never: Light the Way (Drive take), Raise On
 Caution noted in an Oct 30, 2026 chat: early takes of songs already on YouTube can split views or get flagged as reused content. Check with him before the `o_*` and removed-song posts.
 
 ## Phase 2 progress (Nov 30, 2026)
-Scheduled so far (7 PM PT, ids in `sched_log.tsv`): Dec 17 Living 2 Die or Dying 2 Live, Dec 18 Time Is the Currency, Dec 19 Keep On Breathing, Dec 20 Cancer Fighter.
-Built and pushed but NOT yet scheduled: the other 19 Drive songs, dated Dec 21, 2026 to Jan 8, 2027 in this order:
-Cancer Fighters Blueprint, Quality Over Quantity, Words Unspoken Remain Thoughts, Empty Out the Cup, The Man Behind the Scenes, Stranger's Anchor,
+Scheduled so far (7 PM PT, ids in `sched_log.tsv`): Dec 17 Living 2 Die or Dying 2 Live, Dec 18 Time Is the Currency, Dec 19 Keep On Breathing, Dec 20 Cancer Fighter, Dec 21 Cancer Fighters Blueprint.
+Built, checked and pushed (all 23 Drive videos are in `full/`) but NOT yet scheduled: 18 Drive songs, dated Dec 22, 2026 to Jan 8, 2027 in this order:
+Quality Over Quantity, Words Unspoken Remain Thoughts, Empty Out the Cup, The Man Behind the Scenes, Stranger's Anchor,
 Beacon of Hope, The Patzer Pro-Files, Just Remember My Name, Bloodline Endures, Even If We Fall, Bleeding the Same, Bleeding the Same Red,
 The Ink Is Setting, Intertwined Motivational Minds, Maze Made the Man, True Strength Isn't Loud, Lone Wolf Rising, A New God Rises.
 Their ready-to-send Metricool payloads are `full_videos/sched/<slug>.json` (date already inside). To schedule one: createScheduledPost with blogId 7494992,
