@@ -40,7 +40,7 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 | Weekly stats report | Scheduled task, Mondays 8:37 AM PT; writes `pipeline/stats/` and the Resonance Tracker doc | `pipeline/stats/README.md` | (runs on its own) |
 
 ### Next up
-1. **February/March 2027 Shorts**: pull January's numbers (IGRE*, TKPO*, YTVP*), keep what won, build like January (`q27/README.md` "For February / March").
+1. **February/March 2027 Shorts**: pull January's numbers (IGRE*, TKPO*, YTVP*), keep what won, build like January (`q27/README.md` "For February / March"). Include the 3 saved Nobody Wore a Cape Shorts (`q27/README.md`, "Saved for February/March 2027").
 2. **Full lyric videos after Jan 8**: early takes (`o_*`) and removed songs. Check with him first (reused-content risk).
 3. Ask him about reposting the bell-ringing video. It beat everything about 10x, but on Nov 30 he chose not to repost it, so only bring it up again if the numbers call for it.
 

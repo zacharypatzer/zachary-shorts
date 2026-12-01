@@ -37,3 +37,10 @@ Instagram brings most views. Average Instagram views per post:
 - All 102 January posts are scheduled in Metricool (Jan 1-31: 12 PM, 3 PM, 5:30 PM daily + 7 PM books Wed/Sat). Every id in `to_schedule.json` is in `sched_log.tsv` (102 rows, 102 unique uuids).
 - Verified with getScheduledPosts (Jan 10-13, 20-21, 30-31): all Pending on Instagram, TikTok, YouTube and Threads, no duplicates.
 - Next: February/March (see above) once January's numbers are in.
+
+## Saved for February/March 2027 (added Nov 30, 2026): Nobody Wore a Cape
+New song (released Nov 30, 2026). Three finished Shorts, QC passed (hook from frame 1, -14 LUFS, synced lyrics, ~5 tags with #fyp). Use them in Feb/Mar and rank them against the January numbers. Also cut quick-hook (`Q`) and story (`N`) versions with plan.py (lyrics/timings in `songs/nobody_wore_a_cape/`).
+- `shorts/Cape_Who_Showed_Up.mp4` (29 s, team verse), strongest because it asks people to share. Caption: "Who showed up for you? Send this to them. Full song on my channel. #fyp #Shorts #CancerSurvivor #FaithMusic #NobodyWoreACape"
+- `shorts/Cape_Real_Heroes.mp4` (19 s, chorus). Caption: "Real heroes don't fly. They wear scrubs and bring coffee at 3 a.m. 💛 Full song on my channel. #fyp #Shorts #CancerSurvivor #Stage4Survivor #NobodyWoreACape"
+- `shorts/Cape_Origin.mp4` (25 s, opening verse). Caption: "Every hero has an origin story. Mine started in a padded chair. Full song on my channel. #fyp #NewMusic #CancerSurvivor #LifeAfterCancer #NobodyWoreACape"
+- Cover for videoThumbnailUrl: `pipeline/out/Nobody_Wore_a_Cape_Cover.png` (raw GitHub URL).
