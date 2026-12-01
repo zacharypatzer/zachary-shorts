@@ -46,6 +46,7 @@ S = {
     'glad_youre_here':        ('/home/claude/songs/glad_youre_here/scene_src.png', 'ofl/pacifico/Pacifico-Regular.ttf', None, '#ffd27a', '#5a1a04', 'sunrise', False),
     'say_thank_you_for_me':   ('/home/claude/songs/say_thank_you_for_me/scene_src.png', 'ofl/interdisplay/InterDisplay-BlackItalic.otf', None, '#f4c23c', '#0b1530', 'gold', True),
     'thats_up':               ('/home/claude/songs/thats_up/scene_src.jpg', 'ofl/holtwoodonesc/HoltwoodOneSC-Regular.ttf', None, '#fff4d8', '#2a1406', 'sunrise', False),
+    'patient':                ('/home/claude/songs/patient/scene_src.jpg', 'ofl/cardo/Cardo-Bold.ttf', None, '#fff8ea', '#0b1426', 'gold', True),
     'two_percent':            ('/home/claude/songs/two_percent/scene_src.jpg', 'ofl/archivoblack/ArchivoBlack-Regular.ttf', None, '#fff3df', '#0a0f1f', 'fire', True),
     'rearrange':              ('/home/claude/songs/rearrange/scene_src.jpg', 'ofl/shrikhand/Shrikhand-Regular.ttf', None, '#fff6dc', '#0e2a33', 'sunrise', True),
     'thatd_be_easy':          ('/home/claude/songs/thatd_be_easy/scene_src.jpg', 'ofl/bevan/Bevan-Regular.ttf', None, '#eaf4ff', '#06101f', 'flat', True),
@@ -75,7 +76,7 @@ PANEL_X = {}
 HIDE_LEFT_SCENE = {'lions_heart', 'hold_it_lightly', 'what_im_livin'}
 # per-song fixed title rows (so a phrase isn't split mid-thought)
 FIXED_ROWS = {'we_die_v2': ['WE DIE', 'BEFORE', 'WE QUIT'], 'hold_it_lightly': ['HOLD IT LIGHTLY,', 'LOVE IT HARD'], 'what_im_livin': ['WHAT I\u2019M', 'LIVIN\u2019']}
-EXTRA_TITLES = {'take_a_number': 'Take a Number', 'light_one_let_it_go': 'Light One, Let It Go',
+EXTRA_TITLES = {'patient': 'Patient', 'take_a_number': 'Take a Number', 'light_one_let_it_go': 'Light One, Let It Go',
                 'beautiful_anyway': 'Beautiful Anyway', 'a_mile_an_hour': 'A Mile An Hour',
                 'lions_heart': 'Lion\u2019s Heart', 'glad_youre_here': 'Glad You\u2019re Here',
                 'say_thank_you_for_me': 'Say Thank You For Me', 'thats_up': 'THAT\u2019S UP', 'thatd_be_easy': 'THAT\u2019D BE EASY'}
