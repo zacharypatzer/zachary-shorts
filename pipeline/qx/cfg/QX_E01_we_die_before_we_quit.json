@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/we_die_before_we_quit/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/songs/we_die_before_we_quit/cover_full.jpg",
+ "song_start": 102.65,
+ "song_end": 114.49,
+ "audio_src": "/home/claude/zachary-shorts/shorts/R2_we_die_before_we_quit.mp4",
+ "audio_off": 14.19,
+ "accent": "#ff3640",
+ "hook": [
+  "I prayed:",
+  "GIVE ME THEIR SICKNESS."
+ ],
+ "payoff": [
+  "Stage 4 Hodgkin's.",
+  "3 BELLS RUNG."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/qx/raw/QX_E01_we_die_before_we_quit.mp4",
+ "crop_cx": 966,
+ "crop_cy": 966,
+ "crop_h": 1932,
+ "hide_top": 470
+}
