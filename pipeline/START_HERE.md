@@ -37,7 +37,7 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 | Full lyric videos to YouTube, 7 PM daily | Scheduled Nov 30 → Jan 8 (38 posts). Next: early takes + removed/replaced songs from Jan 9, spaced 30+ days from other versions | `pipeline/full_videos/STATUS.md`, `full_videos/sched_log.tsv` | "continue the full lyric video uploads" |
 | Dec 2026 boost Shorts (Facebook limited till March) | DONE Dec 2: 40 extra quick-hook Shorts scheduled + checked Pending, 11 AM daily Dec 3-31 and 6:30 PM Dec 21-31, YouTube/TikTok/Instagram/Threads | `pipeline/qx/README.md`, ids `qx/sched_log.tsv` | "check the December boost numbers" |
 | Dec 2026 Shorts (3 PM, 5:30 PM, 12 PM story, 10 AM carousels) | Running through Dec 31 | `pipeline/qh/`, `pipeline/carousels/` | (runs on its own) |
-| Book commercials | Thursdays 10:45 AM: Dec 3, 10, 17, 24 | `shorts/books/RLS_Commercial_*` | (runs on its own) |
+| Book commercials | Thursdays 10:45 AM: Dec 3, 10, 17, 24, plus Dec 31 "Moving" (animated, People Rebuild instrumental; script pipeline/books_moving/render.py) | `shorts/books/RLS_Commercial_*` | (runs on its own) |
 | Weekly stats report | Scheduled task, Mondays 8:37 AM PT; writes `pipeline/stats/` and the Resonance Tracker doc | `pipeline/stats/README.md` | (runs on its own) |
 
 ### Next up
