@@ -12,7 +12,7 @@ mkdir -p small
 echo "$(date +%H:%M:%S) render start (cap ${VB}k)" >> pipeline.log
 RENDER_PRESET=faster RENDER_CRF=20 RENDER_MAXRATE=$VB SONG_CFG=$D/cfg.json nice -n 5 python3 /home/claude/scripts/render.py lyrics_final.json small/v.mp4 > render.log 2>&1 < /dev/null
 echo "$(date +%H:%M:%S) render done" >> pipeline.log
-ffmpeg -nostdin -v error -y -i small/v.mp4 -i song_14.m4a -map 0:v -map 1:a -c copy -shortest -movflags +faststart -metadata title="$TITLE (Remastered)" -metadata artist="Zachary Patzer" "/home/claude/out/${FN}_Lyric_Video.mp4"
+ffmpeg -nostdin -v error -y -i small/v.mp4 -i song_14.m4a -map 0:v -map 1:a -c copy -shortest -movflags +faststart -metadata title="$( [[ "$TITLE" == *"Early Take"* ]] && echo "$TITLE" || echo "$TITLE (Remastered)")" -metadata artist="Zachary Patzer" "/home/claude/out/${FN}_Lyric_Video.mp4"
 SZ=$(stat -c %s "/home/claude/out/${FN}_Lyric_Video.mp4")
 echo "$(date +%H:%M:%S) encoded ${FN}_Lyric_Video.mp4 $SZ bytes" >> pipeline.log
 rm -f small/v.mp4
