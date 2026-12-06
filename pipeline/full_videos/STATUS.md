@@ -109,3 +109,5 @@ RULE for any future version post: compare its audio against every other version 
 
 Removed/replaced songs (Island Time, Live Now Die Later, etc.): he said Dec 6 they are STILL UP on YouTube (and the 9 removed ones too, as far as we know). Do not repost them.
 I'm a Witness has no square cover in the repo (only the thumbnail) if it's ever needed.
+
+Dec 6, 2026 (his ask): Critic Eyes posts Dec 6 7 PM (id 456928295); If We Can, We Do moved from Dec 6 to Jan 12 7 PM (id 456928031).
