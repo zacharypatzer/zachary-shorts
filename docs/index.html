@@ -222,5 +222,15 @@ document.getElementById('shelf').innerHTML=books.map(([t,img,d],i)=>
  `<a class="book" href="https://www.amazon.com/author/zacharypatzer"><img src="img/${img}.jpg" alt="${esc(t)} book cover" loading="lazy" width="560" height="840"><h3>${esc(t)}</h3><p>Book ${i+1}. ${esc(d)}</p></a>`).join('');
 }
 </script>
+<script>
+// GoatCounter: count taps on songs, books, follow buttons and links (shows as events in the stats)
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="http"]'); if(!a||!window.goatcounter||!window.goatcounter.count) return;
+ const sec=a.closest('.card')?'song':a.closest('.book')?'book':a.closest('.soc')?'follow':a.closest('.cta')?'button':a.closest('footer')?'footer':'link';
+ const name=(a.querySelector('h3,b')||a).textContent.trim().replace(/\s+/g,' ');
+ window.goatcounter.count({path:sec+': '+name,title:a.href,event:true});
+});
+</script>
+<script data-goatcounter="https://zacharypatzer.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
