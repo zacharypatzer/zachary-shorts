@@ -35,6 +35,12 @@ if len(desc) >= 5000:  # still too long: keep the start of the lyrics, point to 
     note = '(The rest of the lyrics are on screen in the video.)'
     while blocks and len(head + 'LYRICS\n' + '\n\n'.join(blocks) + '\n\n' + note + '\n\n' + tags_line) >= 4950:
         blocks.pop()
+    if not blocks:  # one long block: keep whole lines instead
+        lines = rest.strip().split('\n\n')[0].split('\n'); keep = []
+        for l in lines:
+            if len(head + 'LYRICS\n' + '\n'.join(keep + [l]) + '\n\n' + note + '\n\n' + tags_line) >= 4950: break
+            keep.append(l)
+        blocks = ['\n'.join(keep)]
     desc = head + 'LYRICS\n' + '\n\n'.join(blocks) + '\n\n' + note + '\n\n' + tags_line
 assert '[PLAYLIST' not in desc and '[LYRICS' not in desc, 'placeholder left'
 assert len(desc) < 5000, len(desc)
