@@ -8,6 +8,7 @@ for slug in sys.argv[1:]:
     base = re.sub(r'\s*\(Early Take.*\)$', '', title)
     L = [l for l in open(f'{D}/lyrics.txt').read().split('\n') if not l.startswith('#')]
     L = [re.sub(r'^@[\d.]+ ', '', l) for l in L if l.strip() != '~']
+    L = [(x[:1].upper() + x[1:]) for l in L for x in l.split(" / ")]
     dk = re.sub(r'\n{3,}', '\n\n', '\n'.join(re.sub(r'[.,!?:;]+$', '', l).rstrip() for l in L).strip()) + '\n'
     open(f'{D}/distrokid.txt', 'w').write(dk)
     lines = [l for l in dk.split('\n') if l.strip()]
