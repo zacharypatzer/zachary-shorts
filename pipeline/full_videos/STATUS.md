@@ -79,5 +79,5 @@ Extra (Dec 5, 2026, his ask): It's Your Birthday posted as a YouTube Short at 8 
 Every song added to ZacharyPatzer.com (docs/ in this repo) must:
 1. Have a card in the same style as the rest: run `scripts/thumbs.py` (core songs) or `scripts/site_thumbs.py <slug>` (Drive songs / songs without a face cover), then save a 480x270 copy as `docs/s/<slug>.jpg`. Full-size copies: `out/site/`.
 2. Be listed in `SONGS` in docs/index.html: full songs (3 min+) use group "more" with their release date; songs under 3 min use group "quick".
-3. Open its exact YouTube video: once published, add its video id (Metricool providers.publicUrl) to the `VID` map. A daily scheduled task at 7:40 PM PT does this automatically for that night's 7 PM upload.
+3. Open its exact YouTube video: once published, add its video id (Metricool providers.publicUrl) to the `VID` map. Not automatic yet (Dec 5, 2026): ask in chat "add the new song links to the website".
 No "New" badge (his call).
