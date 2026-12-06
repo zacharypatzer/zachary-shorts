@@ -203,7 +203,7 @@ const coreL=live.filter(x=>x[3]==='pop').sort((a,b)=>a[4]-b[4]);
 const byNew=(a,b)=>(b[2]||'0').localeCompare(a[2]||'0');
 const moreL=live.filter(x=>x[3]==='more').sort(byNew);
 const quickL=live.filter(x=>x[3]==='quick').sort(byNew);
-const card=([t,s,d,g,r])=>`<a class="card" href="${yt(t)}" data-t="${esc(t.toLowerCase())}"><img src="s/${s}.jpg" alt="" loading="lazy" width="480" height="270">${r&&r<=3?`<span class="badge">#${r} most played</span>`:fresh(d)?'<span class="badge">New</span>':''}<div><h3>${esc(t)}</h3>${play}</div></a>`;
+const card=([t,s,d,g,r])=>`<a class="card" href="${yt(t)}" data-t="${esc(t.toLowerCase())}"><img src="s/${s}.jpg" alt="" loading="lazy" width="480" height="270">${r&&r<=3?`<span class="badge">#${r} most played</span>`:''}<div><h3>${esc(t)}</h3>${play}</div></a>`;
 const $=id=>document.getElementById(id);
 $('core').innerHTML=coreL.concat(moreL).map(card).join('');
 $('quickG').innerHTML=quickL.map(card).join('');
