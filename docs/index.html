@@ -16,7 +16,7 @@
 :root{color-scheme:dark;--bg:#0f141b;--bg2:#161d27;--ink:#f3efe6;--soft:#b9b4aa;--gold:#f2b33d;--line:#283241}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:transparent;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
 a{color:inherit}
 img{display:block;max-width:100%;height:auto}
@@ -26,6 +26,8 @@ img{display:block;max-width:100%;height:auto}
 .btn:hover{transform:translateY(-2px)}
 .btn:focus-visible,.card:focus-visible,.book:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .btn svg{width:20px;height:20px;flex:none}
+html{background:var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(img/bg.jpg) center/cover no-repeat,var(--bg)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -45,7 +47,7 @@ img{display:block;max-width:100%;height:auto}
 </div></nav>
 
 <style>
-.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(15,20,27,.15) 0%,rgba(15,20,27,.35) 70%,var(--bg) 100%),url(img/bg.jpg) center/cover no-repeat,#0f141b}
+.hero{position:relative;overflow:hidden;background:transparent}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
 .hero h1{font-size:clamp(46px,8vw,92px);letter-spacing:.01em}
 .hero h1 span{color:var(--gold);display:block}
@@ -76,7 +78,7 @@ img{display:block;max-width:100%;height:auto}
 </div></header>
 
 <style>
-.connect{background:var(--bg2);border-block:1px solid var(--line)}
+.connect{background:rgba(15,20,27,.35);border-block:1px solid var(--line)}
 .connect h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:20px;text-align:center}
 .socs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 .soc{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 16px;border-radius:16px;background:var(--bg);border:1px solid var(--line);text-decoration:none;transition:transform .15s,border-color .15s}
@@ -93,7 +95,7 @@ img{display:block;max-width:100%;height:auto}
 </div></section>
 
 <style>
-.music{background:var(--bg)}
+.music{background:transparent}
 .head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin-bottom:24px}
 .head h2{font-size:clamp(34px,4.5vw,48px)}
 .head p{margin:8px auto 0;color:var(--soft);max-width:52ch}
@@ -126,17 +128,15 @@ img{display:block;max-width:100%;height:auto}
     <a class="more" href="https://www.youtube.com/playlist?list=PLDYz544Fjmeg">Play the full playlist &rarr;</a>
   </div>
   <div class="tools"><input id="q" type="search" placeholder="Search songs" aria-label="Search songs" autocomplete="off"><span class="count" id="count"></span></div>
-  <h3 class="sub2" id="coreH">Most played <small>in order of plays</small></h3>
+  <h3 class="sub2" id="coreH">Full songs <small>most played first</small></h3>
   <div class="grid" id="core"></div>
-  <h3 class="sub2" id="moreH">New releases <small>newest first</small></h3>
-  <div class="grid" id="moreG"></div>
   <h3 class="sub2 quickh" id="quickH">Quick Listens <small>short songs, under 3 minutes</small></h3>
   <div class="grid" id="quickG"></div>
   <p class="empty" id="none" hidden>No songs match that search.</p>
 </div></section>
 
 <style>
-.books{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.books{background:rgba(15,20,27,.35);border-top:1px solid var(--line)}
 .shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
 .book{text-decoration:none;display:block;text-align:center}
 .book img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:6px 12px 12px 6px;box-shadow:-6px 0 0 rgba(255,255,255,.05) inset,0 30px 50px -20px rgba(0,0,0,.85);transition:transform .2s}
@@ -157,7 +157,7 @@ img{display:block;max-width:100%;height:auto}
 </div></section>
 
 <style>
-.story{background:linear-gradient(180deg,var(--bg) 0%,rgba(15,20,27,.55) 30%,rgba(15,20,27,.55) 70%,var(--bg) 100%),url(img/bg.jpg) center/cover no-repeat,var(--bg)}
+.story{background:transparent}
 .story .wrap{max-width:760px;text-align:center}
 .story h2{font-size:clamp(34px,4.5vw,48px);margin-bottom:20px}
 .story p{font-size:18px;margin:0 0 16px;color:#ddd8cd}
@@ -171,7 +171,7 @@ img{display:block;max-width:100%;height:auto}
 </div></section>
 
 <style>
-footer{border-top:1px solid var(--line);padding:32px max(5vw,18px);text-align:center;color:var(--soft);font-size:14px}
+footer{background:rgba(10,13,18,.7);border-top:1px solid var(--line);padding:32px max(5vw,18px);text-align:center;color:var(--soft);font-size:14px}
 footer .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-bottom:14px;font-size:15px}
 footer a{text-decoration:none;color:var(--ink)}footer a:hover{color:var(--gold)}
 </style>
@@ -205,13 +205,11 @@ const moreL=live.filter(x=>x[3]==='more').sort(byNew);
 const quickL=live.filter(x=>x[3]==='quick').sort(byNew);
 const card=([t,s,d,g,r])=>`<a class="card" href="${yt(t)}" data-t="${esc(t.toLowerCase())}"><img src="s/${s}.jpg" alt="" loading="lazy" width="480" height="270">${r&&r<=3?`<span class="badge">#${r} most played</span>`:fresh(d)?'<span class="badge">New</span>':''}<div><h3>${esc(t)}</h3>${play}</div></a>`;
 const $=id=>document.getElementById(id);
-$('core').innerHTML=coreL.map(card).join('');
-$('moreG').innerHTML=moreL.map(card).join('');
+$('core').innerHTML=coreL.concat(moreL).map(card).join('');
 $('quickG').innerHTML=quickL.map(card).join('');
 const filt=()=>{const q=$('q').value.trim().toLowerCase();let n=0;
  for(const c of document.querySelectorAll('.music .card')){const m=!q||c.dataset.t.includes(q);c.hidden=!m;if(m)n++}
  $('coreH').hidden=![...$('core').children].some(c=>!c.hidden);
- $('moreH').hidden=![...$('moreG').children].some(c=>!c.hidden);
  $('quickH').hidden=![...$('quickG').children].some(c=>!c.hidden);
  $('none').hidden=n>0;$('count').textContent=n+(n===1?' song':' songs');};
 $('q').addEventListener('input',filt);filt();

@@ -68,6 +68,9 @@ S = {
     'the_sunrise_kind': ('/home/claude/songs/the_sunrise_kind/scene_src.jpg', 'ofl/poiretone/PoiretOne-Regular.ttf', None, '#fffaf0', '#2a1606', 'flat', False),
     'things_break_people_rebuild': ('/home/claude/songs/things_break_people_rebuild/scene_src.jpg', 'ofl/mrdafoe/MrDafoe-Regular.ttf', None, '#fff4d0', '#2a1606', 'flat', False),
     'nobody_wore_a_cape': ('/home/claude/songs/nobody_wore_a_cape/scene_src.jpg', 'ofl/cinzel/Cinzel-Black.ttf', None, '#fff1c8', '#0a1f2e', 'sunrise', True),
+    'its_your_birthday': ('/home/claude/songs/its_your_birthday/scene_src.png', 'ofl/custom/Inter-Black.otf', None, None, '#2a0a33', 'gold', False),
+    'follow_along': ('/home/claude/songs/follow_along/scene_src.png', 'ofl/custom/Lora-Variable.ttf', 700, None, '#2a1606', 'sunrise', False),
+    'the_audacity': ('/home/claude/songs/the_audacity/scene_src.png', 'ofl/meddon/Meddon.ttf', None, None, '#3a0620', 'gold', False),
     'im_fine':                ('/home/claude/songs/im_fine/scene_thumb.jpg', 'ofl/dmserifdisplay/DMSerifDisplay-Italic.ttf', None, '#eaf1ff', '#0b1530', 'flat', False),
 }
 # per-song face-panel crop (fraction of cover width): Lion's Heart shifts right to keep the lion and drop the IV cape
@@ -79,7 +82,7 @@ FIXED_ROWS = {'we_die_v2': ['WE DIE', 'BEFORE', 'WE QUIT'], 'hold_it_lightly': [
 EXTRA_TITLES = {'patient': 'Patient', 'take_a_number': 'Take a Number', 'light_one_let_it_go': 'Light One, Let It Go',
                 'beautiful_anyway': 'Beautiful Anyway', 'a_mile_an_hour': 'A Mile An Hour',
                 'lions_heart': 'Lion\u2019s Heart', 'glad_youre_here': 'Glad You\u2019re Here',
-                'say_thank_you_for_me': 'Say Thank You For Me', 'thats_up': 'THAT\u2019S UP', 'thatd_be_easy': 'THAT\u2019D BE EASY'}
+                'say_thank_you_for_me': 'Say Thank You For Me', 'thats_up': 'THAT\u2019S UP', 'thatd_be_easy': 'THAT\u2019D BE EASY', 'follow_along': 'Follow Along'}
 
 
 def hexc(h):
