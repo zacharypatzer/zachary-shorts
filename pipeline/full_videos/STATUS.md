@@ -81,3 +81,31 @@ Every song added to ZacharyPatzer.com (docs/ in this repo) must:
 2. Be listed in `SONGS` in docs/index.html: full songs (3 min+) use group "more" with their release date; songs under 3 min use group "quick".
 3. Open its exact YouTube video: once published, add its video id (Metricool providers.publicUrl) to the `VID` map. Automatic since Dec 5, 2026 (his OK): GitHub Action `.github/workflows/site-links.yml` runs 8:20 PM, 9:20 PM, 8:20 AM PT and only edits the VID map. Check its commits ("site-links bot") for anything odd whenever working on the site; to stop it, delete that file. Manual fallback: "add the new song links to the website".
 No "New" badge (his call).
+
+## Early takes (Dec 6, 2026): 10 scheduled, 7 PM PT, YouTube only (ids in `sched_log.tsv`)
+Labels: title "(Early Take)" / "(Early Take A/B/C)", "EARLY TAKE" badge on cover and thumbnail (`scripts/take_cover.py`, `scripts/take_thumb.py`),
+description opens "EARLY TAKE: this is where ... started" (`scripts/gen_early_texts.py`), #EarlyTake.
+| Date | Song |
+|---|---|
+| Jan 9 | Floor of Shadows (Early Take) |
+| Jan 10 | Shout Yes (Early Take) |
+| Jan 11 | Embrace Every Scar (Early Take) |
+| Jan 13 | Footprints of Gold (Early Take) |
+| Jan 15 | Live Now, Die Later (Early Take A) |
+| Jan 16 | I Live On Through You (Early Take A) |
+| Jan 17 | Only The Strong Survive (Early Take B) |
+| Jan 18 | Remember Me When I'm Gone (Early Take B) |
+| Mar 20 | Live Now, Die Later (Early Take C) |
+| Mar 21 | Only The Strong Survive (Early Take C) |
+Open 7 PM slots: Jan 12, Jan 14, Jan 19 onward (except Mar 20-21).
+
+NOT posted (kept in backup, never post):
+- Same audio as a video already on YouTube (checked by audio-envelope cross-correlation > 0.8, his Dec 6 warning that some redone songs kept the same title):
+  Beautiful Anyway early take, Take a Number early take, We Die Before We Quit early take, I Live On Through You B, Live Now Die Later B.
+- Same audio as another early take: Only The Strong Survive A (= part of B), Remember Me When I'm Gone A (= part of B).
+- Even If We Stumble early take: his call (lyrics read romantic/sexual out of context).
+The 5 posts that were scheduled before the audio check were switched to drafts in Metricool (never publish).
+RULE for any future version post: compare its audio against every other version of the song (and the one on YouTube) before scheduling.
+
+Removed/replaced songs (Island Time, Live Now Die Later, etc.): he said Dec 6 they are STILL UP on YouTube (and the 9 removed ones too, as far as we know). Do not repost them.
+I'm a Witness has no square cover in the repo (only the thumbnail) if it's ever needed.
