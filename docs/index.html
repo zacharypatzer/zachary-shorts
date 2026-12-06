@@ -45,7 +45,7 @@ img{display:block;max-width:100%;height:auto}
 </div></nav>
 
 <style>
-.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 78% 20%,#2a3550 0%,#141b26 55%,var(--bg) 100%)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(15,20,27,.15) 0%,rgba(15,20,27,.35) 70%,var(--bg) 100%),url(img/bg.jpg) center/cover no-repeat,#0f141b}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
 .hero h1{font-size:clamp(46px,8vw,92px);letter-spacing:.01em}
 .hero h1 span{color:var(--gold);display:block}
@@ -94,15 +94,15 @@ img{display:block;max-width:100%;height:auto}
 
 <style>
 .music{background:var(--bg)}
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:24px}
+.head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin-bottom:24px}
 .head h2{font-size:clamp(34px,4.5vw,48px)}
-.head p{margin:8px 0 0;color:var(--soft);max-width:52ch}
+.head p{margin:8px auto 0;color:var(--soft);max-width:52ch}
 .more{color:var(--gold);font-weight:600;text-decoration:none;white-space:nowrap}
-.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;max-width:640px;margin:0 auto 8px}
 .tools input{flex:1 1 260px;min-height:48px;font:16px Inter,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:0 20px}
 .tools input:focus{outline:3px solid var(--gold);outline-offset:2px}
 .count{color:var(--soft);font-size:14px;white-space:nowrap}
-.sub2{font-size:24px;font-weight:500;margin:32px 0 16px;display:flex;align-items:baseline;gap:12px}
+.sub2{font-size:24px;font-weight:500;margin:32px 0 16px;display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:4px 12px;text-align:center}
 .sub2 small{font-family:Inter,sans-serif;font-size:14px;color:var(--soft);font-weight:400}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,18px)}
 .card{position:relative;display:block;text-decoration:none;background:var(--bg2);border-radius:14px;overflow:hidden;border:1px solid var(--line);transition:transform .2s,border-color .2s}
@@ -135,12 +135,12 @@ img{display:block;max-width:100%;height:auto}
 <style>
 .books{background:linear-gradient(180deg,var(--bg2),var(--bg))}
 .shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
-.book{text-decoration:none;display:block}
+.book{text-decoration:none;display:block;text-align:center}
 .book img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:6px 12px 12px 6px;box-shadow:-6px 0 0 rgba(255,255,255,.05) inset,0 30px 50px -20px rgba(0,0,0,.85);transition:transform .2s}
 .book:hover img{transform:translateY(-6px) rotate(-1deg)}
 .book h3{font-size:20px;font-weight:500;margin-top:16px}
 .book p{margin:6px 0 0;color:var(--soft);font-size:15px}
-.formats{margin-top:28px;color:var(--soft);font-size:15px}
+.formats{margin-top:28px;color:var(--soft);font-size:15px;text-align:center}
 .formats b{color:var(--ink);font-weight:600}
 @media(max-width:700px){.shelf{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.book h3{font-size:15px}.book p{display:none}}
 </style>
@@ -154,7 +154,7 @@ img{display:block;max-width:100%;height:auto}
 </div></section>
 
 <style>
-.story{background:var(--bg)}
+.story{background:linear-gradient(180deg,var(--bg) 0%,rgba(15,20,27,.55) 30%,rgba(15,20,27,.55) 70%,var(--bg) 100%),url(img/bg.jpg) center/cover no-repeat,var(--bg)}
 .story .wrap{max-width:760px;text-align:center}
 .story h2{font-size:clamp(34px,4.5vw,48px);margin-bottom:20px}
 .story p{font-size:18px;margin:0 0 16px;color:#ddd8cd}
@@ -186,7 +186,9 @@ footer a{text-decoration:none;color:var(--ink)}footer a:hover{color:var(--gold)}
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const yt=q=>'https://www.youtube.com/@zacharypatzer/search?query='+encodeURIComponent(q);
+// YouTube video ids: add one here as each song's video goes live so it opens that exact video
+const VID={"People Rebuild":"aXN2Lyuey9k","The Sunrise Kind":"1N1MRHdFG2I","Lost It in the Paperwork":"9xwGMooolH0","Pray for Somebody Else":"59LpQylpnH8","Put It Together":"HDyVAssVs50","Giving Time More Life":"zjAuvtqTlSs"};
+const yt=q=>VID[q]?'https://www.youtube.com/watch?v='+VID[q]:'https://www.youtube.com/results?search_query='+encodeURIComponent(q+' (Remastered) by Zachary Patzer - Official Lyric Video');
 const SONGS=[["A Mile An Hour", "a_mile_an_hour", null, "pop", 1], ["Lion's Heart", "lions_heart", null, "pop", 2], ["Remember Me When I'm Gone", "remember_me_when_im_gone", null, "pop", 3], ["Take a Number", "take_a_number", null, "pop", 4], ["Embrace Every Scar", "embrace_every_scar", null, "pop", 5], ["Island Time", "island_time", null, "pop", 6], ["Dying to Live", "dying_to_live", null, "pop", 7], ["I'm Fine", "im_fine", null, "pop", 8], ["Footprints of Gold", "footprints_of_gold", null, "pop", 9], ["Hold It Lightly, Love It Hard", "hold_it_lightly", null, "pop", 10], ["Beautiful Anyway", "beautiful_anyway", null, "pop", 11], ["I Live On Through You", "i_live_on_through_you", null, "pop", 12], ["My Word Won't Die", "my_word_wont_die", null, "pop", 13], ["We Die Before We Quit", "we_die_before_we_quit", null, "pop", 14], ["Only The Strong Survive", "only_the_strong_survive", null, "pop", 15], ["Light One, Let It Go", "light_one_let_it_go", null, "pop", 16], ["Live Now, Die Later", "live_now_die_later", null, "pop", 17], ["Living in the Echo", "living_in_the_echo", null, "pop", 18], ["That's Up", "thats_up", null, "pop", 19], ["Floor of Shadows", "floor_of_shadows", null, "pop", 20], ["Make Your Time Count", "make_your_time_count", null, "pop", 21], ["Accidental Motivation", "accidental_motivation", null, "pop", 22], ["Say It Like a Kid Would", "say_it_like_a_kid_would", null, "pop", 23], ["I See You", "i_see_you", null, "pop", 24], ["How You Come Back", "how_you_come_back", null, "pop", 25], ["The Sunrise Kind", "the_sunrise_kind", null, "pop", 26], ["People Rebuild", "things_break_people_rebuild", null, "pop", 27], ["Pray for Somebody Else", "pray_for_somebody_else", null, "pop", 28], ["Lost It in the Paperwork", "count_the_arms_you_hold", null, "pop", 29], ["Put It Together", "put_it_together", null, "pop", 30], ["Just a Nod", "just_a_nod", "2026-12-08", "more", 0], ["Who You Stay For", "who_you_stay_for", "2026-12-09", "more", 0], ["If We Can, We Do", "if_we_can_we_do", "2026-12-06", "more", 0], ["Giving Time More Life", "givin_time_more_life", "2026-12-05", "more", 0], ["Good for It", "im_good_for_it", "2026-12-07", "more", 0], ["Say Thank You For Me", "say_thank_you_for_me", null, "more", 0], ["Glad You're Here", "glad_youre_here", null, "more", 0], ["Rearrange", "rearrange", "2026-12-10", "more", 0], ["Nobody Watches a Draw", "nobody_watches_a_draw", "2026-12-11", "more", 0], ["Two Percent", "two_percent", "2026-12-12", "more", 0], ["Plot Twist", "plot_twist", "2026-12-13", "more", 0], ["Tough On Me", "tough_on_me", "2026-12-14", "more", 0], ["Monsters Out of Shadows", "d_monsters_out_of_shadows", "2026-12-15", "more", 0], ["The Audacity", "the_audacity", "2026-12-16", "more", 0], ["Living 2 Die or Dying 2 Live", "d_living_2_die", "2026-12-17", "more", 0], ["Time Is the Currency", "d_time_is_the_currency", "2026-12-18", "more", 0], ["Keep On Breathing", "d_keep_on_breathing", "2026-12-19", "more", 0], ["Cancer Fighter", "d_cancer_fighter", "2026-12-20", "more", 0], ["Cancer Fighters Blueprint", "d_cancer_fighters_blueprint", "2026-12-21", "more", 0], ["Quality Over Quantity", "d_quality_over_quantity", "2026-12-22", "more", 0], ["Words Unspoken Remain Thoughts", "d_words_unspoken", "2026-12-23", "more", 0], ["Empty Out the Cup", "d_empty_out_the_cup", "2026-12-24", "more", 0], ["The Man Behind the Scenes", "d_man_behind_the_scenes", "2026-12-25", "more", 0], ["Stranger's Anchor", "d_strangers_anchor", "2026-12-26", "more", 0], ["Beacon of Hope", "d_beacon_of_hope", "2026-12-27", "more", 0], ["The Patzer Pro-Files", "d_patzer_pro_files", "2026-12-28", "more", 0], ["Just Remember My Name", "d_just_remember_my_name", "2026-12-29", "more", 0], ["Bloodline Endures", "d_bloodline_endures", "2026-12-30", "more", 0], ["Bleeding the Same", "d_bleeding_the_same", "2027-01-01", "more", 0], ["The Ink Is Setting", "d_the_ink_is_setting", "2027-01-03", "more", 0], ["Intertwined Motivational Minds", "d_intertwined_motivational_minds", "2027-01-04", "more", 0], ["Maze Made the Man", "d_maze_made_the_man", "2027-01-05", "more", 0], ["True Strength Isn't Loud", "d_true_strength", "2027-01-06", "more", 0], ["Lone Wolf Rising", "d_lone_wolf_rising", "2027-01-07", "more", 0], ["A New God Rises", "d_a_new_god_rises", "2027-01-08", "more", 0]];
 const now=Date.now(),DAY=864e5;
 const rel=d=>Date.parse(d+'T19:00:00-08:00');
