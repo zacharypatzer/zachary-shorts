@@ -37,7 +37,7 @@ description = `yt_desc.txt` with the lyrics (`distrokid.txt`) filled in under LY
 | Dec 13 | Plot Twist | plot_twist | (none on record) | scheduled 7 PM PT (Metricool id 448211237) |
 | Dec 14 | Tough On Me | tough_on_me | (none on record) | scheduled 7 PM PT (Metricool id 448435548) |
 | Dec 15 | Monsters Out of Shadows | d_monsters_out_of_shadows | (Drive song) | scheduled 7 PM PT (Metricool id 448205292) |
-| Dec 16 | The Audacity | the_audacity | (one-off, under 3 min; he asked for it) | scheduled 7 PM PT (Metricool id 448216210) |
+| Dec 5 (moved from Dec 16, his ask) | The Audacity | the_audacity | (one-off, under 3 min; he asked for it) | scheduled 8:30 PM PT (Metricool id 456025134). Dec 16 7 PM slot now open |
 
 New Drive MP3 ids found Nov 30: Two Percent `1Rb-FEbbOsMHeArKsnuidqXA-di8hgK3t`, Plot Twist `1SE_kI5lHvAzTwTNlKIiK99oRAT1wpuvK`,
 Tough On Me `1rq6E_BtU4yB5r3-suP9sOFbfZIb9maRK`, The Audacity `1LHESX_QS1s1C1e3bveDU3lswEZDtPGnY`.
