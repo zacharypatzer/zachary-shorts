@@ -243,6 +243,13 @@ def thumb(slug):
         ty = np.clip(ty, 0, 1)[..., None]
         top_c, mid_c, low_c = hexc('#ffffff'), hexc('#8d9aaa'), hexc('#e6ecf3')
         col = np.where(ty < 0.55, top_c * (1 - ty / 0.55) + mid_c * (ty / 0.55), mid_c * (1 - (ty - 0.55) / 0.45) + low_c * ((ty - 0.55) / 0.45))
+    elif mode.startswith('grad:'):
+        _, g0, g1 = mode.split(':')
+        ty = np.zeros_like(yy)
+        for b in base:
+            ty = np.where((yy > b - asc) & (yy <= b + desc), (yy - (b - asc)) / (asc * 0.95), ty)
+        ty = np.clip(ty, 0, 1)[..., None]
+        col = hexc(g0) * (1 - ty) + hexc(g1) * ty
     elif mode in ('gold', 'fire', 'sunrise', 'lion', 'teal'):
         ty = np.zeros_like(yy)
         for b in base:
@@ -278,6 +285,8 @@ def thumb(slug):
         accent = hexc('#ffc160')
     elif mode == 'teal':
         accent = hexc('#4fd1c9')
+    elif mode.startswith('grad:'):
+        accent = hexc(mode.split(':')[2])
 
     # ---- artist + tags
     fa = font(INTER_B, 38)

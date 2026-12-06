@@ -74,3 +74,10 @@ Drive-song texts come from `scripts/gen_drive_texts.py` (hook = first two sung l
 Tough On Me: done and scheduled Dec 14 (cover he sent Nov 30 is out/Tough_On_Me_Cover.jpg).
 
 Extra (Dec 5, 2026, his ask): It's Your Birthday posted as a YouTube Short at 8 PM PT (Metricool id 456024759). Website lists it under Quick Listens.
+
+## Website step (every song, from Dec 5, 2026 — his rule)
+Every song added to ZacharyPatzer.com (docs/ in this repo) must:
+1. Have a card in the same style as the rest: run `scripts/thumbs.py` (core songs) or `scripts/site_thumbs.py <slug>` (Drive songs / songs without a face cover), then save a 480x270 copy as `docs/s/<slug>.jpg`. Full-size copies: `out/site/`.
+2. Be listed in `SONGS` in docs/index.html: full songs (3 min+) use group "more" with their release date; songs under 3 min use group "quick".
+3. Open its exact YouTube video: once published, add its video id (Metricool providers.publicUrl) to the `VID` map. A daily scheduled task at 7:40 PM PT does this automatically for that night's 7 PM upload.
+No "New" badge (his call).
