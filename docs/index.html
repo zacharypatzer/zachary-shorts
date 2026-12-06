@@ -183,7 +183,7 @@ footer a{text-decoration:none;color:var(--ink)}footer a:hover{color:var(--gold)}
     <a href="https://www.facebook.com/PatzerZachary">Facebook</a>
     <a href="https://www.youtube.com/playlist?list=PLDYz544Fjmeg">Playlist</a>
   </div>
-  © 2026 Zachary Patzer
+  © 2026 Zachary Patzer<br><small>As an Amazon Associate I earn from qualifying purchases.</small>
 </footer>
 
 <script>
@@ -214,12 +214,12 @@ const filt=()=>{const q=$('q').value.trim().toLowerCase();let n=0;
  $('none').hidden=n>0;$('count').textContent=n+(n===1?' song':' songs');};
 $('q').addEventListener('input',filt);filt();
 const books=[
- ['Real Life Happens. Real People Don’t.','book1','How to stay steady when life doesn’t.'],
- ['Things Break. People Rebuild.','book2','What to do when something comes apart.'],
- ['Figuring Things Out. Walk With Me.','book3','The not-so-comfortable path forward.']
+ ['Real Life Happens. Real People Don’t.','book1','How to stay steady when life doesn’t.','https://www.amazon.com/dp/B0HKTL5MJM/ref=cm_sw_r_as_gl_apa_gl_i_70VAQY4KK90E5NW69ZZS?linkCode=ml1&tag=zacharypatzer-20&linkId=2b32105696652db159b6abc6c0456e89'],
+ ['Things Break. People Rebuild.','book2','What to do when something comes apart.','https://www.amazon.com/dp/B0HL5V1YR5/ref=cm_sw_r_as_gl_apa_gl_i_M3T8NRW1RJKVKCF9MPJ6?linkCode=ml1&tag=zacharypatzer-20&linkId=bb76edd3d06e12444c99864728a949f6'],
+ ['Figuring Things Out. Walk With Me.','book3','The not-so-comfortable path forward.','https://www.amazon.com/dp/B0HLC5RFVN/ref=cm_sw_r_as_gl_apa_gl_i_J1NSH0DTH2WMPBA88JW7?linkCode=ml1&tag=zacharypatzer-20&linkId=fe52f08d5c0d5027e9e2508aab174ce4']
 ];
-document.getElementById('shelf').innerHTML=books.map(([t,img,d],i)=>
- `<a class="book" href="https://www.amazon.com/author/zacharypatzer"><img src="img/${img}.jpg" alt="${esc(t)} book cover" loading="lazy" width="560" height="840"><h3>${esc(t)}</h3><p>Book ${i+1}. ${esc(d)}</p></a>`).join('');
+document.getElementById('shelf').innerHTML=books.map(([t,img,d,u],i)=>
+ `<a class="book" href="${u}" rel="sponsored"><img src="img/${img}.jpg" alt="${esc(t)} book cover" loading="lazy" width="560" height="840"><h3>${esc(t)}</h3><p>Book ${i+1}. ${esc(d)}</p></a>`).join('');
 }
 </script>
 <script>
