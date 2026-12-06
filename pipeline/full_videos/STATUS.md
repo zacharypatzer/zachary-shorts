@@ -72,3 +72,5 @@ Never: Raise One for Jim, Light the Way, under-3-minute takes, exact-duplicate t
 To schedule one: createScheduledPost with blogId 7494992, date = publicationDate + "-08:00", info = `full_videos/sched/<slug>.json`. Then add its id to `sched_log.tsv`.
 Drive-song texts come from `scripts/gen_drive_texts.py` (hook = first two sung lines).
 Tough On Me: done and scheduled Dec 14 (cover he sent Nov 30 is out/Tough_On_Me_Cover.jpg).
+
+Extra (Dec 5, 2026, his ask): It's Your Birthday posted as a YouTube Short at 8 PM PT (Metricool id 456024759). Website lists it under Quick Listens.
