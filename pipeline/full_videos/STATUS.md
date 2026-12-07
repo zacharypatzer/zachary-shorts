@@ -127,3 +127,8 @@ Dec 6, 2026: Presents to Open (Christmas song) posts Dec 16 7 PM (Metricool id 4
 cover pipeline/out/Presents_to_Open_Cover.jpg (scripts/cover_christmas.py), thumbnail pipeline/out/Presents_to_Open_Thumbnail.jpg, website card added (Dec 16).
 Sung differences from the written draft (video + DistroKid follow what was sung): "snorin' ho, ho, ho", "Hadn't checked the list", "feel merry to finally see".
 Next Christmas song: I Ain't a Rapper (cover ready, pipeline/out/I_Aint_a_Rapper_Cover.jpg) once he runs it in Suno.
+
+Dec 7, 2026 (his ask): Presents to Open moved from Dec 16 to Dec 8 7 PM (id 458337880); Just a Nod moved from Dec 8 to Jan 2 7 PM (id 458337900).
+Nobody Wore a Cape full video (vertical, 28 MB, the one he had from the Nov 30 chat) added to full/ and scheduled Dec 16 7 PM (id 458370980; Marvel movie week, his pick). Metricool accepted video + thumbnail.
+RULE (Dec 7, 2026): every finished full lyric video goes into full/ in this repo the same day it's made (not Drive; Drive files can't be shared/pulled by Claude). Before scheduling, check the MP4 is in full/.
+Open 7 PM slots: Dec 31, Jan 19 onward (except Mar 20-21). Website: add cards for Presents (now Dec 8), Just a Nod (now Jan 2), Nobody Wore a Cape (Dec 16).
