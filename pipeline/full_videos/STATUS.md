@@ -132,3 +132,11 @@ Dec 7, 2026 (his ask): Presents to Open moved from Dec 16 to Dec 8 7 PM (id 4583
 Nobody Wore a Cape full video (vertical, 28 MB, the one he had from the Nov 30 chat) added to full/ and scheduled Dec 16 7 PM (id 458370980; Marvel movie week, his pick). Metricool accepted video + thumbnail.
 RULE (Dec 7, 2026): every finished full lyric video goes into full/ in this repo the same day it's made (not Drive; Drive files can't be shared/pulled by Claude). Before scheduling, check the MP4 is in full/.
 Open 7 PM slots: Dec 31, Jan 19 onward (except Mar 20-21). Website: add cards for Presents (now Dec 8), Just a Nod (now Jan 2), Nobody Wore a Cape (Dec 16).
+
+Dec 7, 2026: video backup check. Every finished full lyric video is now saved somewhere:
+- GitHub: full/ (54 + Nobody Wore a Cape), videos/ (core Nov songs + The Seventh Day, Glad You're Here), shorts/*_full.mp4 (Say It Like a Kid Would, Say Thank You For Me, Glad You're Here).
+- Drive folder "Lyric Videos" (id 1vM0ChQnyB8X59E226k0lO7mpNmx4GRkD), saved by him Dec 7: the original October core videos (A Mile An Hour, Lion's Heart, Light One Let It Go,
+  Remember Me When I'm Gone, Shout Yes, Living in the Echo, I Live On Through You, Embrace Every Scar, Dying to Live, Make Your Time Count, Island Time, Footprints of Gold,
+  Only The Strong Survive, Live Now Die Later, We Die Before We Quit, My Word Won't Die, Floor of Shadows, A Seat at the Table, From Where I Stand, Quiet Fire, I'm a Witness,
+  Beautiful Anyway, Take a Number, No Complaints) plus Unfinished, Even If We Stumble, Presents to Open ("12450.mp4"), Nobody Wore a Cape. Some saved 2-3 times (harmless).
+  Drive files are private and over the connector's 10 MB limit, so Claude can't pull them; if one is needed, ask him to attach it in chat, then put it in GitHub.
