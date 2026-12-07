@@ -22,3 +22,15 @@ Written by the "Weekly music stats report" scheduled task every Monday. Use this
 - Music Shorts at 3 PM and 5:30 PM run every day through Dec 31, 2026; nothing is scheduled after Jan 1, 2027 except the 7 PM full lyric videos (to Jan 8).
 - 7 PM clash: book Shorts and full lyric videos are both set for 7:00 PM on YouTube on Dec 2, 6, 9, 13 and 30.
 - Dec 5: Dying to Live is in both the 3 PM and the 5:30 PM slot, and it was the lowest song this week.
+
+## Week of Nov 30 – Dec 6, 2026 (logged Dec 7)
+- Doc NOT updated this run: no Google Docs editing connector in the scheduled session (Drive can't edit in place; didn't make a second doc). This week's section + all-time ranking are in `song_resonance.json` (`weeks[1]`, `all_time`); copy them into the doc when the Docs connector is on.
+- Included: music Shorts posted Nov 27 – Dec 3 PT (Nov 27–29 rolled over). Dec 3 Shorts were TikTok + YouTube only.
+- Account views vs last week: TikTok 1,045 vs 735 (Mon–Sat), Instagram 2,378 vs 1,980 (Mon–Sat), Threads 178 vs 189 (Mon–Sun), YouTube 2,217 vs 710 (Mon–Fri).
+- By song (avg views/post): Floor of Shadows 541.5 (2), Remember Me When I'm Gone 448 (2), Make Your Time Count 349, My Word Won't Die 322, Island Time 304, Embrace Every Scar 181, That's Up 149.5 (2), Accidental Motivation 139.5 (2), Hold It Lightly 130, Light One Let It Go 103, Lion's Heart 21.
+- All-time top 3: Floor of Shadows 541.5, Remember Me When I'm Gone 403 (2 weeks), Make Your Time Count 349.
+- Pattern with 2 weeks of data: Remember Me When I'm Gone is high both weeks (313, then 448 avg); Light One, Let It Go low both weeks (85, then 103). Everything else: too early to tell.
+- Slots (posts Nov 30–Dec 3, combined avg): 3 PM 232 (n=4) vs 5:30 PM 158.5 (n=4) — reversed from last week. Instagram still brings most views; two YouTube spikes of 579 (Nov 28 3 PM, Dec 3 11 AM boost).
+- December boost: only 1 boost Short 3+ days old (Dec 3, 587 views, 579 on YouTube) → too early to tell.
+- Failures: Dec 3 carousel "Say It Like a Kid Would" failed on Instagram + Threads, not reposted. Dec 5 3 PM TikTok failure was reposted Dec 6 8:30 AM (published).
+- Queue: non-draft 5:30 PM Shorts through Jan 31, 2027; Feb 2027 empty so far. 12 PM story Shorts are drafts most days (non-draft only Dec 8, 10, 12).
