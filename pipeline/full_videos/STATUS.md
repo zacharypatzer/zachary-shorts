@@ -111,3 +111,5 @@ Removed/replaced songs (Island Time, Live Now Die Later, etc.): he said Dec 6 th
 I'm a Witness has no square cover in the repo (only the thumbnail) if it's ever needed.
 
 Dec 6, 2026 (his ask): Critic Eyes posts Dec 6 7 PM (id 456928295); If We Can, We Do moved from Dec 6 to Jan 12 7 PM (id 456928031).
+Dec 6, 2026 (his ask): Patient posts Dec 7 7 PM (id 457021974); Good for It moved from Dec 7 to Jan 14 7 PM (id 457022143). Open 7 PM slots now: Jan 19 onward (except Mar 20-21); Dec 16 held for Presents to Open.
+Patient Shorts (12 PM, TikTok/YouTube/Instagram/Threads): A Dec 8 (457022597), B Dec 10 (457022615), C Dec 12 (457022635); they replaced old drafts in those slots.
