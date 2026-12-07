@@ -79,7 +79,7 @@ The Audacity (one-off viral test, Nov 25, 2026): MP3 `1LHESX_QS1s1C1e3bveDU3lswE
 
 | Song | Folder | MP3 (Drive id) | Notes |
 |---|---|---|---|
-| Raise One for Jim | `songs/raise_one_for_jim` | (not in Drive yet - add Raise One for Jim (Remastered).mp3) | PRIVATE one-time song (his call, Nov 28, 2026): never make Shorts or posts of it; keep for the record only |
+| Raise One for Jim | `songs/raise_one_for_jim` | Drive 1-2oorR2zbETSKD6rTHBbrbcS3hJEb7cU (Raise One for Jim (Remastered).mp3, Original MP3s) | PRIVATE one-time song (his call, Nov 28, 2026): never make Shorts or posts of it; keep for the record only |
 | I Feel the Weight | `songs/d_i_feel_the_weight` | `1-hU18eFy8HcGtyo-Stt0vePMLQAW1Zhz` (I feel the weight of every heart that's .mp3) | duplicate of Lone Wolf Rising (shares its video); transcripts only |
 | A New God Rises (take 2) | `songs/d_a_new_god_rises_v2` | `1HWJK0Q9FvaJYXMf-KlXFCy7W2qUZdKLA` (A New God Rises (1).mp3, likely) | duplicate take (shares the main take's video); transcripts only |
 | True Strength Isn't Loud (take 2) | `songs/d_true_strength_v2` | `1xIlVj-hLZbjG4FgK0HHDQF5XATW9sgOA` (True Strength Isn't Loud (1).mp3, likely) | duplicate take (shares the main take's video); transcripts only |
