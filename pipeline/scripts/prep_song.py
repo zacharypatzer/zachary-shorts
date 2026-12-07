@@ -110,6 +110,7 @@ PAL = {
     'raise_one_for_jim': ('#c8962e', '#ffe6a8', '#ffe2a0', 0.3, 0.7),
     'patient':                ('#e0a43c', '#ffd58a', '#fff1d6', 0.7, 1.0),
     'critic_eyes':            ('#ff5a1f', '#ffc46a', '#ffd9a8', 1.0, 1.0),
+    'presents_to_open':       ('#e8a33a', '#ffe6a8', '#fff6e0', 0.6, 0.9),
     'things_break_people_rebuild': ('#f2c14e', '#fff1c8', '#fff6dc', 0.6, 1.0),
     'rearrange': ('#f0b445', '#ffe6a8', '#e0f4f4', 0.5, 0.9),
     'plot_twist': ('#d98a2b', '#9cc8ff', '#f3e6cf', 0.4, 0.8),

@@ -47,6 +47,7 @@ S = {
     'say_thank_you_for_me':   ('/home/claude/songs/say_thank_you_for_me/scene_src.png', 'ofl/interdisplay/InterDisplay-BlackItalic.otf', None, '#f4c23c', '#0b1530', 'gold', True),
     'thats_up':               ('/home/claude/songs/thats_up/scene_src.jpg', 'ofl/holtwoodonesc/HoltwoodOneSC-Regular.ttf', None, '#fff4d8', '#2a1406', 'sunrise', False),
     'patient':                ('/home/claude/songs/patient/scene_src.jpg', 'ofl/cardo/Cardo-Bold.ttf', None, '#fff8ea', '#0b1426', 'gold', True),
+    'presents_to_open':       ('/home/claude/songs/presents_to_open/scene_src.jpg', 'ofl/crimsontext/CrimsonText-BoldItalic.ttf', None, None, '#4a0a0a', 'gold', False),
     'critic_eyes':            ('/home/claude/songs/critic_eyes/scene_src.jpg', 'ofl/firasans/FiraSans-BlackItalic.ttf', None, '#ffe9a8', '#120604', 'fire', True),
     'two_percent':            ('/home/claude/songs/two_percent/scene_src.jpg', 'ofl/archivoblack/ArchivoBlack-Regular.ttf', None, '#fff3df', '#0a0f1f', 'fire', True),
     'rearrange':              ('/home/claude/songs/rearrange/scene_src.jpg', 'ofl/shrikhand/Shrikhand-Regular.ttf', None, '#fff6dc', '#0e2a33', 'sunrise', True),
