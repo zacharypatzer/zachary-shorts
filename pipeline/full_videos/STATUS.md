@@ -113,3 +113,8 @@ I'm a Witness has no square cover in the repo (only the thumbnail) if it's ever 
 Dec 6, 2026 (his ask): Critic Eyes posts Dec 6 7 PM (id 456928295); If We Can, We Do moved from Dec 6 to Jan 12 7 PM (id 456928031).
 Dec 6, 2026 (his ask): Patient posts Dec 7 7 PM (id 457021974); Good for It moved from Dec 7 to Jan 14 7 PM (id 457022143). Open 7 PM slots now: Jan 19 onward (except Mar 20-21); Dec 16 held for Presents to Open.
 Patient Shorts (12 PM, TikTok/YouTube/Instagram/Threads): A Dec 8 (457022597), B Dec 10 (457022615), C Dec 12 (457022635); they replaced old drafts in those slots.
+
+Dec 6, 2026 website check: every 7 PM full video in Metricool through Jan 8 has a site card. Added Critic Eyes (link s_z3X8i4U98) and Patient (Dec 7, auto-link);
+If We Can, We Do moved to Jan 12 and Good for It to Jan 14 on the site. All 37 live card links checked against YouTube (titles match).
+Auto-link action notes: GitHub runs its schedule hours late (Dec 6 runs landed 6:31 AM and 2:47 PM PT), so a new song can show a YouTube search link for a few hours.
+Early takes ("(Early Take)" titles, from Jan 9) are NOT on the site and the action only matches "(Remastered)" titles — decide with him before Jan 9.
