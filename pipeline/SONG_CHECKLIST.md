@@ -77,6 +77,13 @@ Read it as someone who has never heard of Zachary.
 - [ ] Cover title font and color are different from every song still in the lineup. Fonts from songs taken down (replaced or removed) are free to reuse, with a new color.
 - [ ] Full pre-release check: audio level, lyric video sync, thumbnail (readable at phone size, bold high-contrast font, different from recent ones), title/tags/description, Facebook post (template, under 400 chars), Metricool post.
 
+## I2. Backup and versions (his rule, Dec 7, 2026; every new video)
+- [ ] The finished full lyric video MP4 is pushed to GitHub `full/` the SAME DAY it's made (not just sent in chat, not Drive). Confirm it with `git ls-tree origin/main full/` before saying it's saved, and tell him "it's in GitHub" in the reply.
+- [ ] Its row/note is added to `pipeline/full_videos/STATUS.md` (where it lives, schedule date, Metricool id) and `sched_log.tsv` when scheduled.
+- [ ] Another version of the same title? Keep the YouTube version's title unchanged; label the other one "(Early Take)", "(Early Take A/B)" or "(YEAR Version)" in its title, cover/thumbnail badge, description first line and file name, so files never overwrite each other.
+- [ ] Before posting ANY version, compare its audio with every other version of that song (and the one on YouTube). Same audio = don't post; same title but different song = needs its own label.
+- [ ] If a needed video only exists in his Drive (private, over the 10 MB connector limit), ask him to attach it in chat once, then push it to GitHub.
+
 ## J. Rating
 - [ ] Give an honest rating three ways: lyrics, stranger view, and what the Suno take adds.
 - [ ] Name the weakest remaining line. Ready only when nothing weak is left.
