@@ -1,0 +1,29 @@
+{
+ "work": "/home/claude/songs/patient",
+ "dur": 356.784,
+ "art_path": "/home/claude/songs/patient/cover.png",
+ "title": "Patient",
+ "glow_col": [
+  32.1,
+  87.9,
+  120.0
+ ],
+ "ember_col": [
+  138.0,
+  213.0,
+  255.0
+ ],
+ "sub_tint": [
+  214,
+  241,
+  255
+ ],
+ "ember_speed": 0.7,
+ "ember_gain": 1.0,
+ "bg_tint": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "bg_gain": 0.4
+}
