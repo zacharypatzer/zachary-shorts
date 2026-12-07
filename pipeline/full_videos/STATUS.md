@@ -122,3 +122,8 @@ Auto-link now matches "(Remastered)" AND "(Early Take X)" titles, reads the long
 runs 6 times a day (7:20, 7:50, 8:20, 9:20, 11:20 PM, 8:20 AM PT), checks out only docs/ + .github/ (9 s instead of 4 min), and pulls before pushing. Tested with a real run Dec 6.
 RULE for any new full video: add its card the same day it's scheduled (title must match the YouTube title minus "(Remastered)"; early takes keep "(Early Take X)").
 Still open: Dec 16 7 PM (held for Presents to Open) and Jan 19+ slots — add cards when those get scheduled.
+
+Dec 6, 2026: Presents to Open (Christmas song) posts Dec 16 7 PM (Metricool id 457193402), filling the held slot. Package in pipeline/songs/presents_to_open/,
+cover pipeline/out/Presents_to_Open_Cover.jpg (scripts/cover_christmas.py), thumbnail pipeline/out/Presents_to_Open_Thumbnail.jpg, website card added (Dec 16).
+Sung differences from the written draft (video + DistroKid follow what was sung): "snorin' ho, ho, ho", "Hadn't checked the list", "feel merry to finally see".
+Next Christmas song: I Ain't a Rapper (cover ready, pipeline/out/I_Aint_a_Rapper_Cover.jpg) once he runs it in Suno.
