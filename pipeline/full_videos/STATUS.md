@@ -141,3 +141,7 @@ Dec 7, 2026: video backup check. Every finished full lyric video is now saved so
   Beautiful Anyway, Take a Number, No Complaints) plus Unfinished, Even If We Stumble, Presents to Open ("12450.mp4"), Nobody Wore a Cape. Some saved 2-3 times (harmless).
   Drive files are private and over the connector's 10 MB limit, so Claude can't pull them; if one is needed, ask him to attach it in chat, then put it in GitHub.
 Dec 7, 2026 (his ask): Patient full video redone before its 7 PM post — ends right after "a patient... patient..." (332 s; last two outro lines cut), lyrics re-checked against the vocals (Since I heard it / teaching / comes at you straight / lay my head / nourishment / plate up to you, etc.); Metricool post 457021974 updated to the new MP4 + lyrics (new id 458750747; "taught me in a sense / I heard it" per Zachary).
+
+Dec 8, 2026 (his ask): Bloodline Endures (Dec 30), Bleeding the Same (Jan 1), True Strength Isn't Loud (Jan 6), Lone Wolf Rising (Jan 7) and A New God Rises (Jan 8)
+are on the DO NOT SHARE list (`pipeline/DO_NOT_SHARE.md`). Their Metricool posts are drafts now and their website cards are gone. Open 7 PM slots now: Dec 30, Dec 31, Jan 1, Jan 6, Jan 7, Jan 8, Jan 19 onward (except Mar 20-21).
+RULE: check DO_NOT_SHARE.md before scheduling anything.
