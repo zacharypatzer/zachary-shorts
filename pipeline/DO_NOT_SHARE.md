@@ -10,6 +10,9 @@ until he takes it off the list himself. Keep every file (videos in `full/`, payl
 | True Strength Isn't Loud | d_true_strength | Dec 8, 2026 | Jan 6, 2027 7 PM | Metricool post switched to draft (id 459603782), website card removed |
 | Lone Wolf Rising | d_lone_wolf_rising | Dec 8, 2026 | Jan 7, 2027 7 PM | Metricool post switched to draft (id 459603798), website card removed |
 | A New God Rises | d_a_new_god_rises | Dec 8, 2026 | Jan 8, 2027 7 PM | Metricool post switched to draft (id 459603811), website card removed |
+| Beacon of Hope | d_beacon_of_hope | Dec 8, 2026 | Dec 27, 2026 7 PM | Metricool post switched to draft (id 459634660), website card removed |
+| The Patzer Pro-Files | d_patzer_pro_files | Dec 8, 2026 | Dec 28, 2026 7 PM | Metricool post switched to draft (id 459634702), website card removed |
+| Maze Made the Man | d_maze_made_the_man | Dec 8, 2026 | Jan 5, 2027 7 PM | Metricool post switched to draft (id 459634752), website card removed |
 
 "For now" (his words): he may bring them back. To bring one back, set its Metricool draft to scheduled on an open 7 PM slot
 and re-add its card to `SONGS` in docs/index.html (`["Title", "slug", "YYYY-MM-DD", "more", 0]`).

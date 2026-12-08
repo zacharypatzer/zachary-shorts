@@ -145,3 +145,4 @@ Dec 7, 2026 (his ask): Patient full video redone before its 7 PM post — ends r
 Dec 8, 2026 (his ask): Bloodline Endures (Dec 30), Bleeding the Same (Jan 1), True Strength Isn't Loud (Jan 6), Lone Wolf Rising (Jan 7) and A New God Rises (Jan 8)
 are on the DO NOT SHARE list (`pipeline/DO_NOT_SHARE.md`). Their Metricool posts are drafts now and their website cards are gone. Open 7 PM slots now: Dec 30, Dec 31, Jan 1, Jan 6, Jan 7, Jan 8, Jan 19 onward (except Mar 20-21).
 RULE: check DO_NOT_SHARE.md before scheduling anything.
+Dec 8, 2026 (his ask, later): Beacon of Hope (Dec 27), The Patzer Pro-Files (Dec 28) and Maze Made the Man (Jan 5) also on DO NOT SHARE (drafts, cards removed). Open 7 PM slots now: Dec 27, 28, 30, 31, Jan 1, 5, 6, 7, 8, Jan 19 onward (except Mar 20-21).
