@@ -69,6 +69,7 @@ See drive_versions/early_takes.tsv (18 takes).
 ## Never upload (kept for the record)
 - Do Not Share list: Bloodline Endures, Bleeding the Same, True Strength Isn't Loud, Lone Wolf Rising,
   A New God Rises, Beacon of Hope, The Patzer Pro-Files, Maze Made the Man
+- Duplicate takes (same words, skipped Nov 30): Bleeding the Same Red, Even If We Fall
 - Raise One for Jim, Light the Way (Drive take), That'd Be Easy
 - Under 3 min: Follow Along, Thank You for Joining, Living 2 Die (short take), Tick Talk Whoa
 - Not through Suno yet: Pour One More
