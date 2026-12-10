@@ -77,6 +77,12 @@ Read it as someone who has never heard of Zachary.
 - [ ] Cover title font and color are different from every song still in the lineup. Fonts from songs taken down (replaced or removed) are free to reuse, with a new color.
 - [ ] Full pre-release check: audio level, lyric video sync, thumbnail (readable at phone size, bold high-contrast font, different from recent ones), title/tags/description, Facebook post (template, under 400 chars), Metricool post.
 
+## I1. Automatic quality checks (his rule, Dec 10, 2026; run all, fix what they flag)
+- [ ] Clean audio: `scripts/audio_check/scan.py` → `fix.py` → `verify.py` before anything is built (Suno whine at 12.8 kHz).
+- [ ] What Suno actually sang: `python3 scripts/qc_extra/sung_check.py songs/<slug>` after pipeline_one.sh. Listen at each flagged time; fix the on-screen/DistroKid words to what was sung, or rerun that part in Suno. (ASR also misses words on its own, so a flag means "listen here".)
+- [ ] Phone-speaker test: `python3 scripts/qc_extra/phone_test.py song.mp3 songs/<slug>`. THIN (under -9 dB; catalog is -2.6 to -9.1) or BURIED vocals = tell him and suggest a Suno take with more vocal presence.
+- [ ] Final file test: `python3 scripts/qc_extra/final_check.py video.mp4 [--short] [--audio song.mp3]` on EVERY finished lyric video and Short, after the last render step. Must print PASS (no black/frozen picture, no audio dropout, about -14 LUFS, peak -1 dBTP or lower, under 30 MiB, audio and video same length).
+
 ## I2. Backup and versions (his rule, Dec 7, 2026; every new video)
 - [ ] The finished full lyric video MP4 is pushed to GitHub `full/` the SAME DAY it's made (not just sent in chat, not Drive). Confirm it with `git ls-tree origin/main full/` before saying it's saved, and tell him "it's in GitHub" in the reply.
 - [ ] Its row/note is added to `pipeline/full_videos/STATUS.md` (where it lives, schedule date, Metricool id) and `sched_log.tsv` when scheduled.
