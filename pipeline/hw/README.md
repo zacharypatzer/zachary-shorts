@@ -8,3 +8,4 @@ Zachary noticed his title hides a word: emBRAce eVERY = BRAVERY.
 - Scheduled in Metricool Sat Dec 12, 2026, 1:30 PM PT (YouTube, TikTok, Instagram, Threads), Metricool id 463080517, checked Pending
 - Facebook: he posts by hand (template post + reveal reply "emBRAce eVERY = BRAVERY" a day later)
 - Facebook still (no answer shown): pipeline/out/Embrace_Every_Scar_Hidden_Word_Facebook.jpg
+- Facebook feed still 4:5 (1080x1350, best for feed): pipeline/out/Embrace_Every_Scar_Hidden_Word_Facebook_4x5.jpg
