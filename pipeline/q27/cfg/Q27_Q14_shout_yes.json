@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/shout_yes/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/shout_yes.png",
+ "song_start": 224.41,
+ "song_end": 239.25,
+ "audio_src": "/home/claude/zachary-shorts/shorts/R3_shout_yes.mp4",
+ "audio_off": 4.79,
+ "accent": "#4fe3ff",
+ "hook": [
+  "Can't get out",
+  "OF BED TODAY?"
+ ],
+ "payoff": [
+  "That was 4 years ago.",
+  "STILL HERE."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_Q14_shout_yes.mp4",
+ "crop_cx": 1592.0,
+ "crop_cy": 1592.0,
+ "crop_h": 3184,
+ "hide_top": 780
+}

@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/beautiful_anyway/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/qh/covers4x/beautiful_anyway.png",
+ "song_start": 207.21,
+ "song_end": 218.61,
+ "audio_src": "/home/claude/zachary-shorts/shorts/R3_beautiful_anyway.mp4",
+ "audio_off": 0.35,
+ "accent": "#e5884f",
+ "hook": [
+  "Tomorrow is a promise",
+  "NOBODY CAN KEEP."
+ ],
+ "payoff": [
+  "Stage 4 Hodgkin's.",
+  "3 BELLS RUNG."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/qx/raw/QX_X22_beautiful_anyway.mp4",
+ "crop_cx": 1592.0,
+ "crop_cy": 1592.0,
+ "crop_h": 3184,
+ "hide_top": 780
+}

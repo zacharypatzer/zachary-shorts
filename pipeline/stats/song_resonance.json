@@ -1,0 +1,533 @@
+{
+ "weeks": [
+  {
+   "week": "2026-11-23",
+   "included_posts": "music Shorts posted Nov 23-26 PT (>=3 days old on Nov 30)",
+   "posts": [
+    {
+     "song": "Beautiful Anyway",
+     "slot": "Mon Nov 23, 3 PM",
+     "hook": "Say \"I love you\" every chance.",
+     "tiktok": 10,
+     "instagram": 45,
+     "youtube": 12,
+     "threads": 18,
+     "total": 85,
+     "interactions": 10,
+     "one_off": false
+    },
+    {
+     "song": "Take a Number",
+     "slot": "Mon Nov 23, 5:30 PM",
+     "hook": "Every time death knocked, I held on longer.",
+     "tiktok": 21,
+     "instagram": 133,
+     "youtube": 7,
+     "threads": 13,
+     "total": 174,
+     "interactions": 7,
+     "one_off": false
+    },
+    {
+     "song": "Take a Number",
+     "slot": "Tue Nov 24, 3 PM",
+     "hook": "Death started bringing me coffee.",
+     "tiktok": 13,
+     "instagram": 175,
+     "youtube": 10,
+     "threads": 9,
+     "total": 207,
+     "interactions": 12,
+     "one_off": false
+    },
+    {
+     "song": "How You Come Back",
+     "slot": "Tue Nov 24, 5:30 PM",
+     "hook": "Nobody waits until they're brave.",
+     "tiktok": 42,
+     "instagram": 31,
+     "youtube": 47,
+     "threads": 9,
+     "total": 129,
+     "interactions": 11,
+     "one_off": false
+    },
+    {
+     "song": "The Audacity",
+     "slot": "Wed Nov 25, 10:30 AM",
+     "hook": "Ladies, hands on your hips (dance challenge)",
+     "tiktok": 32,
+     "instagram": 50,
+     "youtube": 121,
+     "threads": 4,
+     "total": 207,
+     "interactions": 5,
+     "one_off": true
+    },
+    {
+     "song": "Living in the Echo",
+     "slot": "Wed Nov 25, 3 PM",
+     "hook": "For the survivors everybody thinks are fine.",
+     "tiktok": 10,
+     "instagram": 116,
+     "youtube": 20,
+     "threads": 5,
+     "total": 151,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "Remember Me When I'm Gone",
+     "slot": "Wed Nov 25, 5:30 PM",
+     "hook": "A voice you'd give anything to hear.",
+     "tiktok": 7,
+     "instagram": 217,
+     "youtube": 84,
+     "threads": 5,
+     "total": 313,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "Light One, Let It Go",
+     "slot": "Thu Nov 26, 3 PM",
+     "hook": "Write the words you needed to hear.",
+     "tiktok": 2,
+     "instagram": 51,
+     "youtube": 27,
+     "threads": 5,
+     "total": 85,
+     "interactions": 7,
+     "one_off": false
+    },
+    {
+     "song": "Dying to Live",
+     "slot": "Thu Nov 26, 5:30 PM",
+     "hook": "You told me the odds were unbeatable...",
+     "tiktok": 6,
+     "instagram": 50,
+     "youtube": 9,
+     "threads": 4,
+     "total": 69,
+     "interactions": 9,
+     "one_off": false
+    }
+   ],
+   "account_views_wow": {
+    "tiktok": {
+     "this": 735,
+     "last": 726,
+     "days": "Mon-Sat"
+    },
+    "instagram": {
+     "this": 1980,
+     "last": 1006,
+     "days": "Mon-Sat"
+    },
+    "threads": {
+     "this": 184,
+     "last": 200,
+     "days": "Mon-Sun"
+    },
+    "youtube": {
+     "this": 94,
+     "last": 494,
+     "days": "Mon-Tue"
+    }
+   },
+   "slot_avg_views": {
+    "3PM": {
+     "tiktok": 8.75,
+     "instagram": 96.75,
+     "youtube": 17.25,
+     "threads": 9.25
+    },
+    "5:30PM": {
+     "tiktok": 19.0,
+     "instagram": 107.75,
+     "youtube": 36.75,
+     "threads": 7.75
+    }
+   }
+  },
+  {
+   "week": "2026-11-30",
+   "included_posts": "music Shorts posted Nov 27 - Dec 3 PT (>=3 days old on Dec 7; Nov 27-29 rolled over from last week). Dec 3 Shorts went to TikTok+YouTube only (null = not posted there).",
+   "posts": [
+    {
+     "song": "Remember Me When I'm Gone",
+     "slot": "Fri Nov 27, 3 PM",
+     "hook": "For anyone missing someone tonight.",
+     "tiktok": 7,
+     "instagram": 217,
+     "youtube": 53,
+     "threads": 32,
+     "total": 309,
+     "interactions": 19,
+     "one_off": false
+    },
+    {
+     "song": "Floor of Shadows",
+     "slot": "Fri Nov 27, 5:30 PM",
+     "hook": "For the stranger in the next chair.",
+     "tiktok": 18,
+     "instagram": 210,
+     "youtube": 182,
+     "threads": 6,
+     "total": 416,
+     "interactions": 14,
+     "one_off": false
+    },
+    {
+     "song": "Floor of Shadows",
+     "slot": "Sat Nov 28, 3 PM",
+     "hook": "To every oncology nurse: I saw you.",
+     "tiktok": 7,
+     "instagram": 68,
+     "youtube": 579,
+     "threads": 13,
+     "total": 667,
+     "interactions": 10,
+     "one_off": false
+    },
+    {
+     "song": "Accidental Motivation",
+     "slot": "Sat Nov 28, 5:30 PM",
+     "hook": "A nurse. A kid. A dad. Same night. Same screen.",
+     "tiktok": 9,
+     "instagram": 46,
+     "youtube": 43,
+     "threads": 9,
+     "total": 107,
+     "interactions": 3,
+     "one_off": false
+    },
+    {
+     "song": "That's Up",
+     "slot": "Sun Nov 29, 3 PM",
+     "hook": "If it took your all, that's enough.",
+     "tiktok": 14,
+     "instagram": 159,
+     "youtube": 31,
+     "threads": 12,
+     "total": 216,
+     "interactions": 10,
+     "one_off": false
+    },
+    {
+     "song": "Light One, Let It Go",
+     "slot": "Sun Nov 29, 5:30 PM",
+     "hook": "The light keeps going after the flame.",
+     "tiktok": 9,
+     "instagram": 75,
+     "youtube": 9,
+     "threads": 10,
+     "total": 103,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "Accidental Motivation",
+     "slot": "Mon Nov 30, 3 PM",
+     "hook": "Stop counting what's left. Count what's behind you.",
+     "tiktok": 48,
+     "instagram": 95,
+     "youtube": 16,
+     "threads": 13,
+     "total": 172,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "Embrace Every Scar",
+     "slot": "Mon Nov 30, 5:30 PM",
+     "hook": "My bicep tore and rolled up like a window shade.",
+     "tiktok": 7,
+     "instagram": 159,
+     "youtube": 9,
+     "threads": 6,
+     "total": 181,
+     "interactions": 6,
+     "one_off": false
+    },
+    {
+     "song": "My Word Won't Die",
+     "slot": "Tue Dec 1, 3 PM",
+     "hook": "Chemo took my feet. Not my word.",
+     "tiktok": 16,
+     "instagram": 246,
+     "youtube": 53,
+     "threads": 7,
+     "total": 322,
+     "interactions": 13,
+     "one_off": false
+    },
+    {
+     "song": "Make Your Time Count",
+     "slot": "Tue Dec 1, 5:30 PM",
+     "hook": "What I'd tell my younger self.",
+     "tiktok": 8,
+     "instagram": 168,
+     "youtube": 171,
+     "threads": 2,
+     "total": 349,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "Island Time",
+     "slot": "Wed Dec 2, 3 PM",
+     "hook": "No glass. No screen. Just my arms.",
+     "tiktok": 19,
+     "instagram": 218,
+     "youtube": 63,
+     "threads": 4,
+     "total": 304,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "That's Up",
+     "slot": "Wed Dec 2, 5:30 PM",
+     "hook": "Nobody hands out medals for the mornings you got through.",
+     "tiktok": 10,
+     "instagram": 47,
+     "youtube": 21,
+     "threads": 5,
+     "total": 83,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "Remember Me When I'm Gone",
+     "slot": "Thu Dec 3, 11 AM (boost)",
+     "hook": "I didn't leave early. I finished my race.",
+     "tiktok": 8,
+     "instagram": null,
+     "youtube": 579,
+     "threads": null,
+     "total": 587,
+     "interactions": 1,
+     "one_off": false
+    },
+    {
+     "song": "Hold It Lightly, Love It Hard",
+     "slot": "Thu Dec 3, 3 PM",
+     "hook": "Carrying tomorrow on a back built for today.",
+     "tiktok": 101,
+     "instagram": null,
+     "youtube": 29,
+     "threads": null,
+     "total": 130,
+     "interactions": 3,
+     "one_off": false
+    },
+    {
+     "song": "Lion's Heart",
+     "slot": "Thu Dec 3, 5:30 PM",
+     "hook": "To everyone we lost: your song goes on.",
+     "tiktok": 14,
+     "instagram": null,
+     "youtube": 7,
+     "threads": null,
+     "total": 21,
+     "interactions": 1,
+     "one_off": false
+    }
+   ],
+   "account_views_wow": {
+    "tiktok": {
+     "this": 1045,
+     "last": 735,
+     "days": "Mon-Sat"
+    },
+    "instagram": {
+     "this": 2378,
+     "last": 1980,
+     "days": "Mon-Sat"
+    },
+    "threads": {
+     "this": 178,
+     "last": 189,
+     "days": "Mon-Sun"
+    },
+    "youtube": {
+     "this": 2217,
+     "last": 710,
+     "days": "Mon-Fri"
+    }
+   },
+   "slot_avg_views_this_week_posts": {
+    "11AM_boost": {
+     "n": 1,
+     "tiktok": 8,
+     "youtube": 579,
+     "combined": 587
+    },
+    "3PM": {
+     "n": 4,
+     "tiktok": 46.0,
+     "instagram": 186.3,
+     "youtube": 40.25,
+     "threads": 8.0,
+     "combined": 232.0
+    },
+    "5:30PM": {
+     "n": 4,
+     "tiktok": 9.75,
+     "instagram": 124.7,
+     "youtube": 52.0,
+     "threads": 4.3,
+     "combined": 158.5
+    }
+   },
+   "failed_not_reposted": [
+    "Dec 3 10 AM carousel 'Say It Like a Kid Would': Instagram + Threads ERROR, no repost (TikTok published)"
+   ],
+   "repost_ok": [
+    "Dec 5 3 PM Dying to Live TikTok ERROR -> Dec 6 8:30 AM TikTok repost PUBLISHED"
+   ],
+   "boost_check": "too early to tell: 1 boost Short 3+ days old (Dec 3 Remember Me, 587 views, 579 YouTube)",
+   "queue": "non-draft 5:30 PM Shorts through Jan 31, 2027; no empty days Dec 7-20",
+   "doc_updated": false
+  }
+ ],
+ "all_time": [
+  {
+   "rank": 1,
+   "song": "Floor of Shadows",
+   "avg": 541.5,
+   "posts": 2,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 2,
+   "song": "Remember Me When I'm Gone",
+   "avg": 403.0,
+   "posts": 3,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 3,
+   "song": "Make Your Time Count",
+   "avg": 349.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 4,
+   "song": "My Word Won't Die",
+   "avg": 322.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 5,
+   "song": "Island Time",
+   "avg": 304.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 6,
+   "song": "The Audacity",
+   "avg": 207.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": true
+  },
+  {
+   "rank": 7,
+   "song": "Take a Number",
+   "avg": 190.5,
+   "posts": 2,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 8,
+   "song": "Embrace Every Scar",
+   "avg": 181.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 9,
+   "song": "Living in the Echo",
+   "avg": 151.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 10,
+   "song": "That's Up",
+   "avg": 149.5,
+   "posts": 2,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 11,
+   "song": "Accidental Motivation",
+   "avg": 139.5,
+   "posts": 2,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 12,
+   "song": "Hold It Lightly, Love It Hard",
+   "avg": 130.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 13,
+   "song": "How You Come Back",
+   "avg": 129.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 14,
+   "song": "Light One, Let It Go",
+   "avg": 94.0,
+   "posts": 2,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 15,
+   "song": "Beautiful Anyway",
+   "avg": 85.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 16,
+   "song": "Dying to Live",
+   "avg": 69.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 17,
+   "song": "Lion's Heart",
+   "avg": 21.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  }
+ ]
+}
