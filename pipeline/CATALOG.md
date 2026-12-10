@@ -7,6 +7,7 @@ Updated Nov 16, 2026. Paths are inside this repo (`pipeline/`). Drive = private 
 - **Artwork**: released/new songs `out/<Title>_Cover.jpg`, `_Thumbnail.jpg`, `_Facebook_Vertical.jpg`; square covers `qh/covers/<slug>.jpg`; Drive-take covers are rebuilt from `drive_versions/scenes/<slug>.jpg` + `scripts/cover_generic.py` (config `covers_cfg/`); early-take covers = `qh/covers/<slug>.jpg` + `scripts/take_cover.py` badge.
 - **MP4 lyric videos**: released songs are on YouTube @zacharypatzer. Drive/early-take videos were sent in chat on Nov 16, 2026 (Drive folder "Lyric Videos" id `1vM0ChQnyB8X59E226k0lO7mpNmx4GRkD`, if saved there). Any video can be rebuilt in ~5 min: restore.sh, download the MP3, then `scripts/drive_build.sh <slug> "<palette>"` (palette in `scripts/prep_song.py` PAL).
 - Lines still to check by ear: `drive_versions/REVIEW.md`.
+- **Audio check (whine/static) and cleaned copies**: `AUDIO_CHECK.md` (Dec 9, 2026); scripts in `scripts/audio_check/`.
 
 ## Released and new songs (final versions) (52)
 
