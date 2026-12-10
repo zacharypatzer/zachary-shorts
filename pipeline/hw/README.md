@@ -7,3 +7,4 @@ Zachary noticed his title hides a word: emBRAce eVERY = BRAVERY.
   `python3 pipeline/hw/render_hw.py clean.mp3 raw.mp4`, then `norm_short.sh`, then final_check.py (PASS)
 - Scheduled in Metricool Sat Dec 12, 2026, 1:30 PM PT (YouTube, TikTok, Instagram, Threads), Metricool id 463080517, checked Pending
 - Facebook: he posts by hand (template post + reveal reply "emBRAce eVERY = BRAVERY" a day later)
+- Facebook still (no answer shown): pipeline/out/Embrace_Every_Scar_Hidden_Word_Facebook.jpg
