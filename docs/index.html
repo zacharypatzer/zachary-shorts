@@ -69,7 +69,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(img/bg.
 .lead{font-size:clamp(18px,2vw,21px);color:var(--ink);max-width:34ch;margin:20px 0 8px}
 .sub{color:#ddd8cd;font-size:18px;max-width:46ch;margin:0 0 28px}.sub p{margin:0 0 14px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.yt{background:#e62117;color:#fff}.sp{background:#1ed760;color:#08140c}.am{background:var(--gold);color:#1a1205}.pl{background:#f3efe6;color:#141b26}
+.yt{background:#e62117;color:#fff}.sp{background:#1ed760;color:#08140c}.am{background:var(--gold);color:#1a1205}.pl{background:#f3efe6;color:#141b26}.sh{background:transparent;color:var(--gold);border:2px solid var(--gold);font:inherit;font-weight:600;cursor:pointer}
 .photo{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.06);aspect-ratio:1}
 .photo img{width:100%;height:100%;object-fit:cover}
 .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(15,20,27,.55))}
@@ -89,6 +89,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(img/bg.
     <div class="cta">
       <a class="btn yt" href="#books">See the books</a>
       <a class="btn pl" href="#music">Hear the songs</a>
+      <button type="button" class="btn sh" id="shareBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span id="shareTxt">Share this page</span></button>
     </div>
   </div>
   <div class="photo"><img src="img/zachary_smile.jpg" alt="Zachary Patzer smiling" width="900" height="900" fetchpriority="high"><span class="tag">Survivor. Songwriter. Author.</span></div>
@@ -225,6 +226,16 @@ const books=[
 document.getElementById('shelf').innerHTML=books.map(([t,img,d,u],i)=>
  `<a class="book" href="${u}" rel="sponsored"><img src="img/${img}.jpg" alt="${esc(t)} book cover" loading="lazy" width="560" height="840"><h3>${esc(t)}</h3><p>Book ${i+1}. ${esc(d)}</p></a>`).join('');
 }
+</script>
+<script>
+// Share button: opens the phone's share menu; falls back to copying the link
+document.getElementById('shareBtn').addEventListener('click',async()=>{
+ const url='https://zacharypatzer.com/', t=document.getElementById('shareTxt');
+ const gc=w=>{try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'share: '+w,title:'Share button',event:true})}catch(e){}};
+ if(navigator.share){try{await navigator.share({title:'Zachary Patzer',text:'Songs and books by a stage 4 cancer survivor. You\'re not alone.',url});gc('shared')}catch(e){}return}
+ try{await navigator.clipboard.writeText(url);t.textContent='Link copied!';gc('copied')}catch(e){t.textContent='zacharypatzer.com'}
+ setTimeout(()=>t.textContent='Share this page',2500);
+});
 </script>
 <script>
 // GoatCounter: count taps on songs, books, follow buttons and links (shows as events in the stats)
