@@ -77,6 +77,7 @@ Read it as someone who has never heard of Zachary.
 - [ ] Cover title font and color are different from every song still in the lineup. Fonts from songs taken down (replaced or removed) are free to reuse, with a new color.
 - [ ] Full pre-release check: audio level, lyric video sync, thumbnail (readable at phone size, bold high-contrast font, different from recent ones), title/tags/description, Facebook post (template, under 400 chars), Metricool post.
 - [ ] Sounds like Zachary, not AI (his rule, Dec 12, 2026): every post, caption and description gets checked for AI-sounding words and clichés ("journey," "testament," fancy wording) and rewritten short, plain and real, like him talking.
+- [ ] No repeat lines (his rule, Dec 12, 2026): don't reuse the same caption line or payoff across posts ("Send this to someone who needs it.", "That was 4 years ago. Still here.", "Stage 4 Hodgkin's. 3 bells rung."). Write a fresh one each time.
 
 ## I1. Automatic quality checks (his rule, Dec 10, 2026; run all, fix what they flag)
 - [ ] Clean audio: `scripts/audio_check/scan.py` → `fix.py` → `verify.py` before anything is built (Suno whine at 12.8 kHz).
