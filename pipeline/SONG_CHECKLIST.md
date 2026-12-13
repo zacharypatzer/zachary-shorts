@@ -76,6 +76,7 @@ Read it as someone who has never heard of Zachary.
 - [ ] The intro of the take hooks (make-or-break). Generate 2-3 takes; keep the one with the best intro and the one that still moves you with vocals down.
 - [ ] Cover title font and color are different from every song still in the lineup. Fonts from songs taken down (replaced or removed) are free to reuse, with a new color.
 - [ ] Full pre-release check: audio level, lyric video sync, thumbnail (readable at phone size, bold high-contrast font, different from recent ones), title/tags/description, Facebook post (template, under 400 chars), Metricool post.
+- [ ] Sounds like Zachary, not AI (his rule, Dec 12, 2026): every post, caption and description gets checked for AI-sounding words and clichés ("journey," "testament," fancy wording) and rewritten short, plain and real, like him talking.
 
 ## I1. Automatic quality checks (his rule, Dec 10, 2026; run all, fix what they flag)
 - [ ] Clean audio: `scripts/audio_check/scan.py` → `fix.py` → `verify.py` before anything is built (Suno whine at 12.8 kHz).
