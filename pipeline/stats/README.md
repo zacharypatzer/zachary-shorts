@@ -3,13 +3,48 @@
 Written by the "Weekly music stats report" scheduled task every Monday. Use this when planning 2027 Shorts.
 
 - `song_resonance.json`: per-week, per-post numbers (combined TikTok + Instagram + YouTube + Threads views, interactions), account-level week-over-week views, and average views per slot. Append a new entry to `weeks` each Monday; never delete old weeks.
-- Google Doc "Song Resonance Tracker – Zachary Patzer" (Drive id `1RxKPWHBd2-SDCghN_bWaqHjrpT2dq0l6ePsgPqZGmQM`) shows the same data for him. The Google Drive connector can't edit a doc in place; with the Google Docs connector on, edit that same doc so the link stays the same.
+- This README is the tracker he reads (link sent in each Monday report). The old Google Doc "Song Resonance Tracker – Zachary Patzer" (Drive id `1RxKPWHBd2-SDCghN_bWaqHjrpT2dq0l6ePsgPqZGmQM`) is frozen at Nov 30, 2026: the Drive connector can't edit a doc in place. Don't edit it or make new docs (changed Dec 14, 2026).
 
 ## Counting rules
 - Music Shorts only in Shorts rankings and slot averages. Book posts are found by caption ("Paperback", "Kindle", "Real Life Series"), not by time, because 7 PM now also has full lyric videos (YouTube type `video`, title "... - Official Lyric Video", from Nov 30, 2026). Track full lyric videos separately.
 - One-off songs (The Audacity, etc.) are his songs: they count, marked "one-off".
 - Every song can be used now (Nov 30, 2026), except Raise One for Jim.
 - Posts count once they're at least 3 days old. Pacific time.
+
+## All-time ranking (avg combined views per Short)
+
+Updated each Monday. Last update: Dec 14, 2026 (3 weeks logged). Songs with only 1 week of data are leads, not patterns.
+
+1. Only The Strong Survive — 591 (1 posts, 1 week)
+2. Remember Me When I'm Gone — 403 (3 posts, 2 weeks)
+3. Floor of Shadows — 385.7 (3 posts, 2 weeks)
+4. Live Now, Die Later — 306 (1 posts, 1 week)
+5. Island Time — 304 (1 posts, 1 week)
+6. My Word Won't Die — 286 (2 posts, 2 weeks)
+7. Take a Number — 264 (4 posts, 2 weeks)
+8. Make Your Time Count — 234 (2 posts, 2 weeks)
+9. I Live On Through You — 216 (1 posts, 1 week)
+10. The Audacity — 207 (1 posts, 1 week, one-off)
+11. I'm Fine — 190 (1 posts, 1 week)
+12. Living in the Echo — 178 (2 posts, 2 weeks)
+13. Say It Like a Kid Would — 169 (1 posts, 1 week)
+14. Hold It Lightly, Love It Hard — 168 (2 posts, 2 weeks)
+15. Embrace Every Scar — 153 (2 posts, 2 weeks)
+16. That's Up — 149.5 (2 posts, 1 week)
+17. Dying to Live — 146 (3 posts, 2 weeks)
+18. Footprints of Gold — 142 (1 posts, 1 week)
+19. Accidental Motivation — 139.5 (2 posts, 1 week)
+20. We Die Before We Quit — 138 (1 posts, 1 week)
+21. How You Come Back — 129 (1 posts, 1 week)
+22. A Mile An Hour — 111.5 (2 posts, 1 week)
+23. Light One, Let It Go — 94 (2 posts, 2 weeks)
+24. Patient — 89 (2 posts, 1 week)
+25. Beautiful Anyway — 88.5 (2 posts, 2 weeks)
+26. Lion's Heart — 78 (2 posts, 2 weeks)
+
+## Playbook lessons
+
+- Dec 14, 2026: quick-hook Shorts (face + big hook) averaged ~241 combined views vs ~122 for 5:30 PM lyric Shorts. The same song swings hugely by hook (Take a Number 79 vs 596), so the hook matters more than the song.
 
 ## Week of Nov 23–29, 2026 (first week logged)
 - Account views vs last week: Instagram 1,980 vs 1,006 (Mon–Sat), TikTok 735 vs 726 (Mon–Sat), Threads 184 vs 200, YouTube 94 vs 494 (Mon–Tue only).

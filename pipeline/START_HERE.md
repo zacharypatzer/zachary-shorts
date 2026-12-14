@@ -25,7 +25,7 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 | Finished full lyric videos (MP4) | `full/` in this repo |
 | Shorts (MP4) | `shorts/` (2027 set: `shorts/q27/`, books: `shorts/q27/books/`, `shorts/books/`) |
 | Covers, thumbnails, Facebook verticals | `pipeline/out/`, square covers `pipeline/qh/covers/` |
-| Weekly stats data | `pipeline/stats/` + Google Doc "Song Resonance Tracker - Zachary Patzer" (`1RxKPWHBd2-SDCghN_bWaqHjrpT2dq0l6ePsgPqZGmQM`) |
+| Weekly stats data | `pipeline/stats/` (README.md = the tracker he reads; old Google Doc frozen Nov 30, 2026) |
 | Metricool | blogId 7494992, America/Los_Angeles. Networks: YouTube, TikTok, Instagram, Threads (no Facebook, his choice) |
 
 ## Projects and status
@@ -38,7 +38,7 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 | Dec 2026 boost Shorts (Facebook limited till March) | DONE Dec 2: 40 extra quick-hook Shorts scheduled + checked Pending, 11 AM daily Dec 3-31 and 6:30 PM Dec 21-31, YouTube/TikTok/Instagram/Threads | `pipeline/qx/README.md`, ids `qx/sched_log.tsv` | "check the December boost numbers" |
 | Dec 2026 Shorts (3 PM, 5:30 PM, 12 PM story, 10 AM carousels) | Running through Dec 31 | `pipeline/qh/`, `pipeline/carousels/` | (runs on its own) |
 | Book commercials | Thursdays 10:45 AM: Dec 3, 10, 17, 24, plus Dec 31 "Moving" (animated, People Rebuild instrumental; script pipeline/books_moving/render.py) | `shorts/books/RLS_Commercial_*` | (runs on its own) |
-| Weekly stats report | Scheduled task, Mondays 8:37 AM PT; writes `pipeline/stats/` and the Resonance Tracker doc | `pipeline/stats/README.md` | (runs on its own) |
+| Weekly stats report | Scheduled task, Mondays 8:37 AM PT; writes `pipeline/stats/` (Resonance Tracker) | `pipeline/stats/README.md` | (runs on its own) |
 
 ### Next up
 1. **February/March 2027 Shorts**: pull January's numbers (IGRE*, TKPO*, YTVP*), keep what won, build like January (`q27/README.md` "For February / March"). Include the 3 saved Nobody Wore a Cape Shorts (`q27/README.md`, "Saved for February/March 2027").
