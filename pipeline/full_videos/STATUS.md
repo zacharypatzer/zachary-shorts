@@ -146,3 +146,5 @@ Dec 8, 2026 (his ask): Bloodline Endures (Dec 30), Bleeding the Same (Jan 1), Tr
 are on the DO NOT SHARE list (`pipeline/DO_NOT_SHARE.md`). Their Metricool posts are drafts now and their website cards are gone. Open 7 PM slots now: Dec 30, Dec 31, Jan 1, Jan 6, Jan 7, Jan 8, Jan 19 onward (except Mar 20-21).
 RULE: check DO_NOT_SHARE.md before scheduling anything.
 Dec 8, 2026 (his ask, later): Beacon of Hope (Dec 27), The Patzer Pro-Files (Dec 28) and Maze Made the Man (Jan 5) also on DO NOT SHARE (drafts, cards removed). Open 7 PM slots now: Dec 27, 28, 30, 31, Jan 1, 5, 6, 7, 8, Jan 19 onward (except Mar 20-21).
+
+Dec 13, 2026: Plot Twist went up with the old square-cover thumbnail. Swapped the next 15 old-style thumbnails (Tough On Me Dec 14 through Intertwined Motivational Minds Jan 4) to the series-style ones in out/site/ (badge, title left, face right) via Metricool update; their Metricool ids changed (new ids in sched_log.tsv, uuids unchanged). Plot Twist's new thumbnail: out/Plot_Twist_Thumbnail.jpg (he sets it in YouTube Studio). RULE: every full-video thumbnail must be the series style before scheduling.
