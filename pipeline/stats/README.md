@@ -34,3 +34,16 @@ Written by the "Weekly music stats report" scheduled task every Monday. Use this
 - December boost: only 1 boost Short 3+ days old (Dec 3, 587 views, 579 on YouTube) → too early to tell.
 - Failures: Dec 3 carousel "Say It Like a Kid Would" failed on Instagram + Threads, not reposted. Dec 5 3 PM TikTok failure was reposted Dec 6 8:30 AM (published).
 - Queue: non-draft 5:30 PM Shorts through Jan 31, 2027; Feb 2027 empty so far. 12 PM story Shorts are drafts most days (non-draft only Dec 8, 10, 12).
+
+## Week of Dec 7–13, 2026 (logged Dec 14)
+- Doc NOT updated again: the scheduled session still has only the Drive connector (no in-place Google Docs editing). `weeks[2]` and `all_time` in `song_resonance.json` hold this week's section and the updated ranking; copy into the doc when a Docs editor is available.
+- Included: music Shorts posted Dec 4–10 PT (Dec 4–6 rolled over).
+- Account views vs last week: TikTok 901 vs 1,045 (Mon–Sat), Instagram 1,475 vs 2,378 (Mon–Sat), YouTube 1,252 vs 2,217 (Mon–Fri), Threads 228 vs 185 (Mon–Sun).
+- Top Shorts: Take a Number 11 AM Dec 4 "Death checked his watch. Mama walked in." 596; Only The Strong Survive 3 PM Dec 4 "My body can't do a stage. So I wrote it." 591; Live Now, Die Later 3 PM Dec 8 "Nobody gets to tell you how to feel." 306. Most of their views came from YouTube.
+- Bottom: Patient 12 PM Dec 10 (53), A Mile An Hour 5:30 PM Dec 8 (61), Floor of Shadows 11 AM Dec 7 (74).
+- Slots (combined avg): 3 PM 258 (n=7), 11 AM boost 223 (n=7), 5:30 PM 122 (n=7), 12 PM 89 (n=2). 5:30 PM below 3 PM for the 2nd week running.
+- Boost: keep (223 avg, beats 5:30 PM, near 3 PM; same-day account views +7% vs pre-boost Nov 23–29).
+- All-time top 3: Only The Strong Survive 591 (1 post), Remember Me When I'm Gone 403 (2 weeks), Floor of Shadows 386 (2 weeks).
+- Patterns (2+ weeks): Remember Me and My Word Won't Die high both weeks; Beautiful Anyway (85, 92) and Light One, Let It Go (85, 103) low both weeks. Same song swings hugely by hook (Take a Number 79 vs 596; Floor of Shadows 74 vs 667), so the hook matters more than the song.
+- Playbook lesson: quick-hook Shorts (face + big hook) averaged ~241 vs 122 for 5:30 PM lyric Shorts.
+- No failed posts (Dec 10 5:30 PM YouTube "ERROR" = first comment not added; Short published). Queue: Shorts every day through Jan 31, 2027.

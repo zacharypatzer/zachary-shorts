@@ -390,14 +390,514 @@
    "boost_check": "too early to tell: 1 boost Short 3+ days old (Dec 3 Remember Me, 587 views, 579 YouTube)",
    "queue": "non-draft 5:30 PM Shorts through Jan 31, 2027; no empty days Dec 7-20",
    "doc_updated": false
+  },
+  {
+   "week": "2026-12-07",
+   "included_posts": "music Shorts posted Dec 4-10 PT (>=3 days old on Dec 14; Dec 4-6 rolled over). Dec 5 3 PM TikTok includes its Dec 6 8:31 AM repost (8 views). Carousels and book posts left out.",
+   "account_views_wow": {
+    "tiktok": {
+     "this": 901,
+     "last": 1045,
+     "days": "Mon-Sat"
+    },
+    "instagram": {
+     "this": 1475,
+     "last": 2378,
+     "days": "Mon-Sat"
+    },
+    "threads": {
+     "this": 228,
+     "last": 185,
+     "days": "Mon-Sun"
+    },
+    "youtube": {
+     "this": 1252,
+     "last": 2217,
+     "days": "Mon-Fri"
+    }
+   },
+   "posts": [
+    {
+     "song": "Take a Number",
+     "slot": "Thu Dec 4, 11 AM (boost)",
+     "hook": "Death checked his watch. Mama walked in.",
+     "tiktok": 28,
+     "instagram": 165,
+     "youtube": 396,
+     "threads": 7,
+     "total": 596,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "Only The Strong Survive",
+     "slot": "Thu Dec 4, 3 PM",
+     "hook": "My body can't do a stage. So I wrote it.",
+     "tiktok": 81,
+     "instagram": 180,
+     "youtube": 314,
+     "threads": 16,
+     "total": 591,
+     "interactions": 11,
+     "one_off": false
+    },
+    {
+     "song": "Hold It Lightly, Love It Hard",
+     "slot": "Thu Dec 4, 5:30 PM",
+     "hook": "You're carrying tomorrow on a back built for today.",
+     "tiktok": 5,
+     "instagram": 42,
+     "youtube": 149,
+     "threads": 10,
+     "total": 206,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "Living in the Echo",
+     "slot": "Fri Dec 5, 11 AM (boost)",
+     "hook": "Lab day. Body remembers.",
+     "tiktok": 29,
+     "instagram": 147,
+     "youtube": 20,
+     "threads": 9,
+     "total": 205,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "Dying to Live",
+     "slot": "Fri Dec 5, 3 PM",
+     "hook": "If you're counting down instead of on...",
+     "tiktok": 76,
+     "instagram": 138,
+     "youtube": 36,
+     "threads": 12,
+     "total": 262,
+     "interactions": 10,
+     "one_off": false
+    },
+    {
+     "song": "Dying to Live",
+     "slot": "Fri Dec 5, 5:30 PM",
+     "hook": "I stopped begging for more time.",
+     "tiktok": 17,
+     "instagram": 67,
+     "youtube": 6,
+     "threads": 17,
+     "total": 107,
+     "interactions": 7,
+     "one_off": false
+    },
+    {
+     "song": "We Die Before We Quit",
+     "slot": "Sat Dec 6, 11 AM (boost)",
+     "hook": "The doctors whispered numbers about me.",
+     "tiktok": 12,
+     "instagram": 104,
+     "youtube": 15,
+     "threads": 7,
+     "total": 138,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "I Live On Through You",
+     "slot": "Sat Dec 6, 3 PM",
+     "hook": "The sun is going down, but it's coming up.",
+     "tiktok": 55,
+     "instagram": 66,
+     "youtube": 89,
+     "threads": 6,
+     "total": 216,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "Say It Like a Kid Would",
+     "slot": "Sat Dec 6, 5:30 PM",
+     "hook": "At the wake, a little boy asked, \"You gonna cry?\"",
+     "tiktok": 19,
+     "instagram": 35,
+     "youtube": 104,
+     "threads": 11,
+     "total": 169,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "Floor of Shadows",
+     "slot": "Sun Dec 7, 11 AM (boost)",
+     "hook": "So nervous at chemo, I zapped the railing.",
+     "tiktok": 13,
+     "instagram": 50,
+     "youtube": 4,
+     "threads": 7,
+     "total": 74,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "I'm Fine",
+     "slot": "Sun Dec 7, 3 PM",
+     "hook": "If you said \"I'm fine\" today, you're not the only one.",
+     "tiktok": 27,
+     "instagram": 34,
+     "youtube": 124,
+     "threads": 5,
+     "total": 190,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "Footprints of Gold",
+     "slot": "Sun Dec 7, 5:30 PM",
+     "hook": "When it's all said and done, say this about me.",
+     "tiktok": 37,
+     "instagram": 43,
+     "youtube": 43,
+     "threads": 19,
+     "total": 142,
+     "interactions": 10,
+     "one_off": false
+    },
+    {
+     "song": "Lion's Heart",
+     "slot": "Mon Dec 8, 11 AM (boost)",
+     "hook": "Nobody chose this fight. Look who showed up.",
+     "tiktok": 15,
+     "instagram": 108,
+     "youtube": 4,
+     "threads": 8,
+     "total": 135,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "Patient",
+     "slot": "Mon Dec 8, 12 PM",
+     "hook": "They called me patient before I knew what it meant.",
+     "tiktok": 54,
+     "instagram": 41,
+     "youtube": 23,
+     "threads": 7,
+     "total": 125,
+     "interactions": 10,
+     "one_off": false
+    },
+    {
+     "song": "Live Now, Die Later",
+     "slot": "Mon Dec 8, 3 PM",
+     "hook": "Nobody gets to tell you how to feel.",
+     "tiktok": 26,
+     "instagram": 96,
+     "youtube": 170,
+     "threads": 14,
+     "total": 306,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "A Mile An Hour",
+     "slot": "Mon Dec 8, 5:30 PM",
+     "hook": "Who's worth going through hell for?",
+     "tiktok": 9,
+     "instagram": 33,
+     "youtube": 12,
+     "threads": 7,
+     "total": 61,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "My Word Won't Die",
+     "slot": "Tue Dec 9, 11 AM (boost)",
+     "hook": "I don't make promises. I keep them.",
+     "tiktok": 13,
+     "instagram": 42,
+     "youtube": 184,
+     "threads": 11,
+     "total": 250,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "Embrace Every Scar",
+     "slot": "Tue Dec 9, 3 PM",
+     "hook": "My bicep rolled up like a window shade.",
+     "tiktok": 75,
+     "instagram": 33,
+     "youtube": 7,
+     "threads": 10,
+     "total": 125,
+     "interactions": 6,
+     "one_off": false
+    },
+    {
+     "song": "Beautiful Anyway",
+     "slot": "Tue Dec 9, 5:30 PM",
+     "hook": "If you've got someone, don't wait.",
+     "tiktok": 48,
+     "instagram": 34,
+     "youtube": 1,
+     "threads": 9,
+     "total": 92,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "A Mile An Hour",
+     "slot": "Wed Dec 10, 11 AM (boost)",
+     "hook": "I walk slow now so nobody walks alone.",
+     "tiktok": 2,
+     "instagram": 146,
+     "youtube": 6,
+     "threads": 8,
+     "total": 162,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "Patient",
+     "slot": "Wed Dec 10, 12 PM",
+     "hook": "Remission means \"sent back.\"",
+     "tiktok": 12,
+     "instagram": 31,
+     "youtube": 5,
+     "threads": 5,
+     "total": 53,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "Make Your Time Count",
+     "slot": "Wed Dec 10, 3 PM",
+     "hook": "Watch who shows up when there's work.",
+     "tiktok": 3,
+     "instagram": 45,
+     "youtube": 64,
+     "threads": 7,
+     "total": 119,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "Take a Number",
+     "slot": "Wed Dec 10, 5:30 PM",
+     "hook": "By the second winter, Death started bringing me coffee.",
+     "tiktok": 7,
+     "instagram": 48,
+     "youtube": 19,
+     "threads": 5,
+     "total": 79,
+     "interactions": 7,
+     "one_off": false
+    }
+   ],
+   "songs_this_week": [
+    {
+     "song": "Only The Strong Survive",
+     "posts": 1,
+     "views": 591,
+     "avg": 591.0,
+     "interactions": 11,
+     "eng": 1.9
+    },
+    {
+     "song": "Take a Number",
+     "posts": 2,
+     "views": 675,
+     "avg": 337.5,
+     "interactions": 11,
+     "eng": 1.6
+    },
+    {
+     "song": "Live Now, Die Later",
+     "posts": 1,
+     "views": 306,
+     "avg": 306.0,
+     "interactions": 8,
+     "eng": 2.6
+    },
+    {
+     "song": "My Word Won't Die",
+     "posts": 1,
+     "views": 250,
+     "avg": 250.0,
+     "interactions": 5,
+     "eng": 2.0
+    },
+    {
+     "song": "I Live On Through You",
+     "posts": 1,
+     "views": 216,
+     "avg": 216.0,
+     "interactions": 9,
+     "eng": 4.2
+    },
+    {
+     "song": "Hold It Lightly, Love It Hard",
+     "posts": 1,
+     "views": 206,
+     "avg": 206.0,
+     "interactions": 8,
+     "eng": 3.9
+    },
+    {
+     "song": "Living in the Echo",
+     "posts": 1,
+     "views": 205,
+     "avg": 205.0,
+     "interactions": 5,
+     "eng": 2.4
+    },
+    {
+     "song": "I'm Fine",
+     "posts": 1,
+     "views": 190,
+     "avg": 190.0,
+     "interactions": 5,
+     "eng": 2.6
+    },
+    {
+     "song": "Dying to Live",
+     "posts": 2,
+     "views": 369,
+     "avg": 184.5,
+     "interactions": 17,
+     "eng": 4.6
+    },
+    {
+     "song": "Say It Like a Kid Would",
+     "posts": 1,
+     "views": 169,
+     "avg": 169.0,
+     "interactions": 5,
+     "eng": 3.0
+    },
+    {
+     "song": "Footprints of Gold",
+     "posts": 1,
+     "views": 142,
+     "avg": 142.0,
+     "interactions": 10,
+     "eng": 7.0
+    },
+    {
+     "song": "We Die Before We Quit",
+     "posts": 1,
+     "views": 138,
+     "avg": 138.0,
+     "interactions": 4,
+     "eng": 2.9
+    },
+    {
+     "song": "Lion's Heart",
+     "posts": 1,
+     "views": 135,
+     "avg": 135.0,
+     "interactions": 8,
+     "eng": 5.9
+    },
+    {
+     "song": "Embrace Every Scar",
+     "posts": 1,
+     "views": 125,
+     "avg": 125.0,
+     "interactions": 6,
+     "eng": 4.8
+    },
+    {
+     "song": "Make Your Time Count",
+     "posts": 1,
+     "views": 119,
+     "avg": 119.0,
+     "interactions": 5,
+     "eng": 4.2
+    },
+    {
+     "song": "A Mile An Hour",
+     "posts": 2,
+     "views": 223,
+     "avg": 111.5,
+     "interactions": 9,
+     "eng": 4.0
+    },
+    {
+     "song": "Beautiful Anyway",
+     "posts": 1,
+     "views": 92,
+     "avg": 92.0,
+     "interactions": 4,
+     "eng": 4.3
+    },
+    {
+     "song": "Patient",
+     "posts": 2,
+     "views": 178,
+     "avg": 89.0,
+     "interactions": 15,
+     "eng": 8.4
+    },
+    {
+     "song": "Floor of Shadows",
+     "posts": 1,
+     "views": 74,
+     "avg": 74.0,
+     "interactions": 4,
+     "eng": 5.4
+    }
+   ],
+   "slot_avg_views_this_week_posts": {
+    "11 AM": {
+     "n": 7,
+     "tiktok": 16.0,
+     "instagram": 108.9,
+     "youtube": 89.9,
+     "threads": 8.1,
+     "total": 222.9
+    },
+    "3 PM": {
+     "n": 7,
+     "tiktok": 49.0,
+     "instagram": 84.6,
+     "youtube": 114.9,
+     "threads": 10.0,
+     "total": 258.4
+    },
+    "5:30 PM": {
+     "n": 7,
+     "tiktok": 20.3,
+     "instagram": 43.1,
+     "youtube": 47.7,
+     "threads": 11.1,
+     "total": 122.3
+    },
+    "12 PM": {
+     "n": 2,
+     "tiktok": 33.0,
+     "instagram": 36.0,
+     "youtube": 14.0,
+     "threads": 6.0,
+     "total": 89.0
+    }
+   },
+   "boost_check": "7 boost Shorts (11 AM, Dec 4-10) avg 222.9 combined vs 3 PM 258.4 and 5:30 PM 122.3. Account views same days: this week 3,856 vs pre-boost Nov 23-29 3,615 (+7%); boost week Nov 30-Dec 6 was 5,825. Verdict: keep.",
+   "failed_not_reposted": [],
+   "notes": [
+    "Dec 10 5:30 PM YouTube shows ERROR only because the first comment could not be added; the Short itself published."
+   ],
+   "queue": "non-draft Shorts every day Dec 14-27 (11 AM, 3 PM, 5:30 PM; +6:30 PM from Dec 21). Last non-draft 5:30 PM Short Jan 31, 2027; Feb 2027 onward has no Shorts.",
+   "playbook_lesson": "Quick-hook Shorts (his face, big hook at 11 AM and 3 PM) averaged about 241 combined views vs 122 for the 5:30 PM lyric Shorts (Dec 4-10).",
+   "doc_updated": false
   }
  ],
  "all_time": [
   {
    "rank": 1,
-   "song": "Floor of Shadows",
-   "avg": 541.5,
-   "posts": 2,
+   "song": "Only The Strong Survive",
+   "avg": 591.0,
+   "posts": 1,
    "weeks": 1,
    "one_off": false
   },
@@ -411,16 +911,16 @@
   },
   {
    "rank": 3,
-   "song": "Make Your Time Count",
-   "avg": 349.0,
-   "posts": 1,
-   "weeks": 1,
+   "song": "Floor of Shadows",
+   "avg": 385.7,
+   "posts": 3,
+   "weeks": 2,
    "one_off": false
   },
   {
    "rank": 4,
-   "song": "My Word Won't Die",
-   "avg": 322.0,
+   "song": "Live Now, Die Later",
+   "avg": 306.0,
    "posts": 1,
    "weeks": 1,
    "one_off": false
@@ -435,6 +935,38 @@
   },
   {
    "rank": 6,
+   "song": "My Word Won't Die",
+   "avg": 286.0,
+   "posts": 2,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 7,
+   "song": "Take a Number",
+   "avg": 264.0,
+   "posts": 4,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 8,
+   "song": "Make Your Time Count",
+   "avg": 234.0,
+   "posts": 2,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 9,
+   "song": "I Live On Through You",
+   "avg": 216.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 10,
    "song": "The Audacity",
    "avg": 207.0,
    "posts": 1,
@@ -442,31 +974,47 @@
    "one_off": true
   },
   {
-   "rank": 7,
-   "song": "Take a Number",
-   "avg": 190.5,
-   "posts": 2,
-   "weeks": 1,
-   "one_off": false
-  },
-  {
-   "rank": 8,
-   "song": "Embrace Every Scar",
-   "avg": 181.0,
+   "rank": 11,
+   "song": "I'm Fine",
+   "avg": 190.0,
    "posts": 1,
    "weeks": 1,
    "one_off": false
   },
   {
-   "rank": 9,
+   "rank": 12,
    "song": "Living in the Echo",
-   "avg": 151.0,
+   "avg": 178.0,
+   "posts": 2,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 13,
+   "song": "Say It Like a Kid Would",
+   "avg": 169.0,
    "posts": 1,
    "weeks": 1,
    "one_off": false
   },
   {
-   "rank": 10,
+   "rank": 14,
+   "song": "Hold It Lightly, Love It Hard",
+   "avg": 168.0,
+   "posts": 2,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 15,
+   "song": "Embrace Every Scar",
+   "avg": 153.0,
+   "posts": 2,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 16,
    "song": "That's Up",
    "avg": 149.5,
    "posts": 2,
@@ -474,7 +1022,23 @@
    "one_off": false
   },
   {
-   "rank": 11,
+   "rank": 17,
+   "song": "Dying to Live",
+   "avg": 146.0,
+   "posts": 3,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 18,
+   "song": "Footprints of Gold",
+   "avg": 142.0,
+   "posts": 1,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 19,
    "song": "Accidental Motivation",
    "avg": 139.5,
    "posts": 2,
@@ -482,15 +1046,15 @@
    "one_off": false
   },
   {
-   "rank": 12,
-   "song": "Hold It Lightly, Love It Hard",
-   "avg": 130.0,
+   "rank": 20,
+   "song": "We Die Before We Quit",
+   "avg": 138.0,
    "posts": 1,
    "weeks": 1,
    "one_off": false
   },
   {
-   "rank": 13,
+   "rank": 21,
    "song": "How You Come Back",
    "avg": 129.0,
    "posts": 1,
@@ -498,7 +1062,15 @@
    "one_off": false
   },
   {
-   "rank": 14,
+   "rank": 22,
+   "song": "A Mile An Hour",
+   "avg": 111.5,
+   "posts": 2,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 23,
    "song": "Light One, Let It Go",
    "avg": 94.0,
    "posts": 2,
@@ -506,27 +1078,27 @@
    "one_off": false
   },
   {
-   "rank": 15,
+   "rank": 24,
+   "song": "Patient",
+   "avg": 89.0,
+   "posts": 2,
+   "weeks": 1,
+   "one_off": false
+  },
+  {
+   "rank": 25,
    "song": "Beautiful Anyway",
-   "avg": 85.0,
-   "posts": 1,
-   "weeks": 1,
+   "avg": 88.5,
+   "posts": 2,
+   "weeks": 2,
    "one_off": false
   },
   {
-   "rank": 16,
-   "song": "Dying to Live",
-   "avg": 69.0,
-   "posts": 1,
-   "weeks": 1,
-   "one_off": false
-  },
-  {
-   "rank": 17,
+   "rank": 26,
    "song": "Lion's Heart",
-   "avg": 21.0,
-   "posts": 1,
-   "weeks": 1,
+   "avg": 78.0,
+   "posts": 2,
+   "weeks": 2,
    "one_off": false
   }
  ]
