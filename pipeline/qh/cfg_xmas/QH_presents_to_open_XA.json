@@ -1,0 +1,37 @@
+{
+ "lyrics": "/home/claude/songs/presents_to_open/lyrics_final.json",
+ "cover": "/home/claude/covers/x4_presents_to_open.png",
+ "song_start": 5.9,
+ "song_end": 17.4,
+ "audio_src": "/home/claude/songs/presents_to_open/song_14.m4a",
+ "audio_off": 5.9,
+ "accent": "#ffc23a",
+ "hook": [
+  "My best gift",
+  "WASN'T UNDER THE TREE"
+ ],
+ "payoff": [
+  "Cancer-free for",
+  "4 CHRISTMASES NOW."
+ ],
+ "punch_words": [
+  "rapper",
+  "wrappin'",
+  "packin'",
+  "Grammy",
+  "favorite",
+  "wrappin',",
+  "open",
+  "free",
+  "tree",
+  "bow",
+  "gave",
+  "okay"
+ ],
+ "out": "/home/claude/qhx/QH_presents_to_open_XA.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 483,
+ "payoff_at": 6.9
+}

@@ -1,0 +1,37 @@
+{
+ "lyrics": "/home/claude/songs/presents_to_open/lyrics_final.json",
+ "cover": "/home/claude/covers/x4_presents_to_open.png",
+ "song_start": 169.7,
+ "song_end": 185.6,
+ "audio_src": "/home/claude/songs/presents_to_open/song_14.m4a",
+ "audio_off": 169.7,
+ "accent": "#ffc23a",
+ "hook": [
+  "Hard year?",
+  "THIS ONE'S FOR YOU."
+ ],
+ "payoff": [
+  "What's one gift",
+  "YOU ALREADY HAVE?"
+ ],
+ "punch_words": [
+  "rapper",
+  "wrappin'",
+  "packin'",
+  "Grammy",
+  "favorite",
+  "wrappin',",
+  "open",
+  "free",
+  "tree",
+  "bow",
+  "gave",
+  "okay"
+ ],
+ "out": "/home/claude/qhx/QH_presents_to_open_XB.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 483,
+ "payoff_at": 9.54
+}

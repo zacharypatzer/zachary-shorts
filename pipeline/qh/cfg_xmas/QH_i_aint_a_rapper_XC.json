@@ -1,0 +1,37 @@
+{
+ "lyrics": "/home/claude/songs/i_aint_a_rapper/lyrics_final.json",
+ "cover": "/home/claude/covers/x4_i_aint_a_rapper.png",
+ "song_start": 146.4,
+ "song_end": 159.35,
+ "audio_src": "/home/claude/songs/i_aint_a_rapper/song_14.m4a",
+ "audio_off": 146.4,
+ "accent": "#ff4040",
+ "hook": [
+  "My only award this year:",
+  "GRANDMA'S FAVORITE."
+ ],
+ "payoff": [
+  "Who's your",
+  "BIGGEST FAN?"
+ ],
+ "punch_words": [
+  "rapper",
+  "wrappin'",
+  "packin'",
+  "Grammy",
+  "favorite",
+  "wrappin',",
+  "open",
+  "free",
+  "tree",
+  "bow",
+  "gave",
+  "okay"
+ ],
+ "out": "/home/claude/qhx/QH_i_aint_a_rapper_XC.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 408,
+ "payoff_at": 9.18
+}
