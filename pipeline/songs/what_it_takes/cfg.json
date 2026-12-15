@@ -1,0 +1,29 @@
+{
+ "work": "/home/claude/songs/what_it_takes",
+ "dur": 315.0,
+ "art_path": "/home/claude/songs/what_it_takes/cover.png",
+ "title": "What It Takes",
+ "glow_col": [
+  55.0,
+  82.0,
+  120.0
+ ],
+ "ember_col": [
+  176.0,
+  217.0,
+  255.0
+ ],
+ "sub_tint": [
+  226,
+  241,
+  255
+ ],
+ "ember_speed": 0.5,
+ "ember_gain": 0.8,
+ "bg_tint": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "bg_gain": 0.4
+}

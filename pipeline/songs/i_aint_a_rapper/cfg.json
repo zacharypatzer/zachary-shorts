@@ -1,0 +1,29 @@
+{
+ "work": "/home/claude/songs/i_aint_a_rapper",
+ "dur": 232.438,
+ "art_path": "/home/claude/songs/i_aint_a_rapper/cover.png",
+ "title": "I Ain't a Rapper",
+ "glow_col": [
+  120.0,
+  79.1,
+  34.8
+ ],
+ "ember_col": [
+  255.0,
+  255.0,
+  255.0
+ ],
+ "sub_tint": [
+  255,
+  236,
+  214
+ ],
+ "ember_speed": 0.7,
+ "ember_gain": 1.0,
+ "bg_tint": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "bg_gain": 0.4
+}
