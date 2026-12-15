@@ -16,7 +16,7 @@ INTER_B = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
 
 # slug: (bg image, font file, variation weight, fill, stroke, mode, upper)
 S = {
-    'nobody_watches_a_draw':  ('/home/claude/songs/nobody_watches_a_draw/scene_src.jpg', 'ofl/blackopsone/BlackOpsOne-Regular.ttf', None, '#ff7a3a', '#0b0b0d', 'fire', True),
+    'nobody_watches_a_draw':  ('/home/claude/songs/nobody_watches_a_draw/scene_src.jpg', 'ofl/blackopsone/BlackOpsOne-Regular.ttf', None, None, '#1a0206', 'grad:#ffe3e3:#e0262e', True),
     'island_time':            ('210d3d2e-7890.jpg', 'ofl/pacifico/Pacifico-Regular.ttf', None, '#46e8e4', '#06302f', 'flat', False),
     'im_a_witness':           ('29c93216-7912.webp', 'ofl/playfairdisplaysc/PlayfairDisplaySC-Black.ttf', None, '#ff4fae', '#2a0018', 'flat', True),
     'a_seat_at_the_table':    ('5b8c1aa4-7892.jpg', 'ofl/uncialantiqua/UncialAntiqua-Regular.ttf', None, '#35d47d', '#03200f', 'flat', True),
@@ -46,7 +46,7 @@ S = {
     'glad_youre_here':        ('/home/claude/songs/glad_youre_here/scene_src.png', 'ofl/pacifico/Pacifico-Regular.ttf', None, '#ffd27a', '#5a1a04', 'sunrise', False),
     'say_thank_you_for_me':   ('/home/claude/songs/say_thank_you_for_me/scene_src.png', 'ofl/interdisplay/InterDisplay-BlackItalic.otf', None, '#f4c23c', '#0b1530', 'gold', True),
     'thats_up':               ('/home/claude/songs/thats_up/scene_src.jpg', 'ofl/holtwoodonesc/HoltwoodOneSC-Regular.ttf', None, '#fff4d8', '#2a1406', 'sunrise', False),
-    'patient':                ('/home/claude/songs/patient/scene_src.jpg', 'ofl/cardo/Cardo-Bold.ttf', None, '#fff8ea', '#0b1426', 'gold', True),
+    'patient':                ('/home/claude/songs/patient/scene_src.jpg', 'ofl/cardo/Cardo-Bold.ttf', None, None, '#1a0b2e', 'grad:#fbf3ff:#a970ff', True),
     'presents_to_open':       ('/home/claude/songs/presents_to_open/scene_src.jpg', 'ofl/crimsontext/CrimsonText-BoldItalic.ttf', None, None, '#4a0a0a', 'gold', False),
     'what_it_takes':          ('/home/claude/songs/what_it_takes/scene_src.jpg', 'ofl/gelasio/Gelasio[wght].ttf', 700, None, '#2a1206', 'grad:#fffaf0:#f0a46e', True),
     'i_aint_a_rapper':        ('/home/claude/songs/i_aint_a_rapper/scene_src.jpg', 'ofl/montserrat/Montserrat-Italic[wght].ttf', 900, None, '#06122a', 'grad:#ffffff:#8fd3ff', True),
@@ -61,7 +61,7 @@ S = {
     'we_die_v2':              ('/home/claude/zachary-shorts/pipeline/songs/we_die_before_we_quit/scene_v2.jpg', 'ofl/alfaslabone/AlfaSlabOne-Regular.ttf', None, '#fff2cc', '#3a0606', 'gold', True),
     'i_see_you':              ('/home/claude/songs/i_see_you/scene_src.jpg', 'ofl/righteous/Righteous-Regular.ttf', None, None, '#06141f', 'teal', False),
     'say_it_like_a_kid_would': ('/home/claude/songs/say_it_like_a_kid_would/scene_src.jpg', 'ofl/amaticsc/AmaticSC-Bold.ttf', None, '#d6efff', '#0b1a33', 'flat', False),
-    'who_you_stay_for':       ('/home/claude/songs/who_you_stay_for/scene_src.jpg', 'ofl/alfaslabone/AlfaSlabOne-Regular.ttf', None, '#ffd6d0', '#2a0f0c', 'flat', True),
+    'who_you_stay_for':       ('/home/claude/songs/who_you_stay_for/scene_src.jpg', 'ofl/alfaslabone/AlfaSlabOne-Regular.ttf', None, None, '#0c2410', 'grad:#f2ffe8:#5fcf6a', True),
     'pray_for_somebody_else': ('/home/claude/songs/pray_for_somebody_else/scene_src.jpg', 'ofl/abrilfatface/AbrilFatface-Regular.ttf', None, '#ffffff', '#1a1206', 'flat', True),
     'if_we_can_we_do': ('/home/claude/songs/if_we_can_we_do/scene_src.jpg', 'ofl/arvo/Arvo-Bold.ttf', None, '#fff6dc', '#2a1a06', 'flat', True),
     'just_a_nod': ('/home/claude/songs/just_a_nod/scene_src.jpg', 'apache/permanentmarker/PermanentMarker-Regular.ttf', None, '#ffffff', '#111111', 'flat', False),
