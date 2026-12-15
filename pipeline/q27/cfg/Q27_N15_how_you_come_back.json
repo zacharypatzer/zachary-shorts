@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/how_you_come_back/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/How_You_Come_Back_Cover.jpg",
+ "song_start": 49.05,
+ "song_end": 63.89,
+ "audio_src": "/home/claude/q27/audio/how_you_come_back.m4a",
+ "audio_off": 49.05,
+ "accent": "#ffcc32",
+ "hook": [
+  "The call came.",
+  "I COULDN'T MOVE."
+ ],
+ "payoff": [
+  "Stage 4 Hodgkin's.",
+  "3 BELLS RUNG."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_N15_how_you_come_back.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 483
+}

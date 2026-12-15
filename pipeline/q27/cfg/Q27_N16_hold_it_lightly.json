@@ -1,0 +1,52 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/hold_it_lightly/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/Hold_It_Lightly_Love_It_Hard_Cover.jpg",
+ "song_start": 58.97,
+ "song_end": 71.21,
+ "audio_src": "/home/claude/q27/audio/hold_it_lightly.m4a",
+ "audio_off": 58.97,
+ "accent": "#ff3874",
+ "hook": [
+  "They read my chart",
+  "IN A QUIET VOICE."
+ ],
+ "payoff": [
+  "Stage 4 Hodgkin's.",
+  "3 BELLS RUNG."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_N16_hold_it_lightly.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 667,
+ "hide_mode": "blur"
+}

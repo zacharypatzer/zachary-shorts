@@ -1,0 +1,52 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/nobody_watches_a_draw/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/Nobody_Watches_a_Draw_Cover.png",
+ "song_start": 84.57,
+ "song_end": 97.54,
+ "audio_src": "/home/claude/zachary-shorts/full/Nobody_Watches_a_Draw_Lyric_Video.mp4",
+ "audio_off": 84.57,
+ "accent": "#ff4d4d",
+ "hook": [
+  "Peace has never",
+  "TRENDED ONCE."
+ ],
+ "payoff": [
+  "Nobody watches",
+  "A DRAW."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_N20_nobody_watches_a_draw.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 667,
+ "hide_mode": "blur"
+}

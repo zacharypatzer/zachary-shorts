@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/rearrange/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/rearrange_cover.png",
+ "song_start": 105.37,
+ "song_end": 117.65,
+ "audio_src": "/home/claude/zachary-shorts/full/Rearrange_Lyric_Video.mp4",
+ "audio_off": 105.37,
+ "accent": "#9838ff",
+ "hook": [
+  "One letter turns",
+  "PAIN INTO GAIN."
+ ],
+ "payoff": [
+  "Stage 4 Hodgkin's.",
+  "3 BELLS RUNG."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_Q30_rearrange.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 483
+}

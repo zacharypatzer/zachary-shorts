@@ -1,0 +1,29 @@
+{
+ "work": "/home/claude/songs/critic_eyes",
+ "dur": 309.6,
+ "art_path": "/home/claude/songs/critic_eyes/cover.png",
+ "title": "Critic Eyes",
+ "glow_col": [
+  14.6,
+  42.4,
+  120.0
+ ],
+ "ember_col": [
+  106.0,
+  196.0,
+  255.0
+ ],
+ "sub_tint": [
+  168,
+  217,
+  255
+ ],
+ "ember_speed": 1.0,
+ "ember_gain": 1.0,
+ "bg_tint": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "bg_gain": 0.4
+}

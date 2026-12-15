@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/how_you_come_back/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/How_You_Come_Back_Cover.jpg",
+ "song_start": 98.25,
+ "song_end": 111.59,
+ "audio_src": "/home/claude/q27/audio/how_you_come_back.m4a",
+ "audio_off": 98.25,
+ "accent": "#ffcc32",
+ "hook": [
+  "Scared? Move",
+  "ANYWAY."
+ ],
+ "payoff": [
+  "That was 4 years ago.",
+  "STILL HERE."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_Q26_how_you_come_back.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 483
+}

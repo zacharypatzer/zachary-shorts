@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/im_fine/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/Im_Fine_Cover.jpg",
+ "song_start": 76.65,
+ "song_end": 90.97,
+ "audio_src": "/home/claude/q27/audio/im_fine.m4a",
+ "audio_off": 76.65,
+ "accent": "#7fd3ff",
+ "hook": [
+  "4 years cancer-free.",
+  "STILL NOT \"FINE.\""
+ ],
+ "payoff": [
+  "How are you",
+  "REALLY DOING?"
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_Q31_im_fine.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 483
+}

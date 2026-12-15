@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/glad_youre_here/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/Glad_Youre_Here_Cover.jpg",
+ "song_start": 73.13,
+ "song_end": 85.13,
+ "audio_src": "/home/claude/zachary-shorts/shorts/glad_youre_here_full_lyric_video.mp4",
+ "audio_off": 73.13,
+ "accent": "#ffb347",
+ "hook": [
+  "I rang that bell",
+  "MORE THAN ONCE."
+ ],
+ "payoff": [
+  "Glad you're",
+  "STILL HERE."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_N25_glad_youre_here.mp4",
+ "crop_cx": 834.0,
+ "crop_cy": 834.0,
+ "crop_h": 1668,
+ "hide_top": 483
+}

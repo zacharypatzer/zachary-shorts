@@ -1,0 +1,51 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/plot_twist/lyrics_final.json",
+ "cover": "/home/claude/zachary-shorts/pipeline/out/Plot_Twist_Cover.jpg",
+ "song_start": 142.09,
+ "song_end": 153.45,
+ "audio_src": "/home/claude/zachary-shorts/full/Plot_Twist_Lyric_Video.mp4",
+ "audio_off": 142.09,
+ "accent": "#ffc94d",
+ "hook": [
+  "The doctor wrote my",
+  "FINAL PAGE."
+ ],
+ "payoff": [
+  "That was 4 years ago.",
+  "STILL HERE."
+ ],
+ "punch_words": [
+  "alive",
+  "bell",
+  "cancer",
+  "chemo",
+  "death",
+  "fight",
+  "fine",
+  "fire",
+  "four",
+  "gold",
+  "lion",
+  "live",
+  "love",
+  "never",
+  "nod",
+  "paperwork",
+  "percent",
+  "pray",
+  "quit",
+  "rebuild",
+  "scar",
+  "scars",
+  "stage",
+  "strong",
+  "sunrise",
+  "up",
+  "yes"
+ ],
+ "out": "/home/claude/q27/raw/Q27_N21_plot_twist.mp4",
+ "crop_cx": 1096.0,
+ "crop_cy": 1096.0,
+ "crop_h": 2192,
+ "hide_top": 635
+}
