@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cover for Straight From My Page: series portrait in front of a lamp-lit desk at night (turntable, notebook, glowing phone), Bebas Neue title, cream to lamp amber.
+"""Cover for Straight From My Page: series portrait in front of a lamp-lit desk at night (turntable, notebook, glowing phone), Bebas Neue title, blush to hot magenta (amber/gold is crowded in the lineup).
 Scene top is extended from the dark brick wall (source was 3:2).
 usage: cover_straight_from_my_page.py out.png [clean]"""
 import sys
@@ -100,7 +100,7 @@ l, t, r, b = d0.textbbox((0, 0), title, font=f, anchor='ls')
 base = 360
 tx = (S - (r - l)) / 2 - l
 A = mask(lambda d: d.text((tx, base), title, font=f, fill=255, anchor='ls'))
-img = styled(img, A, '#fff4e0', '#f2a33a', '#0a0f1f', 8, base + t, base + 10, 0.75)
+img = styled(img, A, '#ffe8f6', '#ff47c2', '#0a0f1f', 8, base + t, base + 10, 0.75)
 # ---- artist line
 fa = ImageFont.truetype(INTER_SB, 54)
 art, sp = 'ZACHARY PATZER', 20
