@@ -53,6 +53,7 @@ S = {
     'critic_eyes':            ('/home/claude/songs/critic_eyes/scene_src.jpg', 'ofl/firasans/FiraSans-BlackItalic.ttf', None, '#ffe9a8', '#120604', 'fire', True),
     'two_percent':            ('/home/claude/songs/two_percent/scene_src.jpg', 'ofl/archivoblack/ArchivoBlack-Regular.ttf', None, '#fff3df', '#0a0f1f', 'fire', True),
     'straight_from_my_page':  ('/home/claude/songs/straight_from_my_page/scene_src.jpg', 'ofl/bebasneue/BebasNeue-Regular.ttf', None, None, '#0a0f1f', 'grad:#ffe8f6:#ff47c2', True),
+    'somebody_should_say_it': ('/home/claude/songs/somebody_should_say_it/scene_src.jpg', 'ofl/arvo/Arvo-Bold.ttf', None, None, '#0a0f1f', 'grad:#f2f7ff:#86aee6', False),
     'rearrange':              ('/home/claude/songs/rearrange/scene_src.jpg', 'ofl/shrikhand/Shrikhand-Regular.ttf', None, '#fff6dc', '#0e2a33', 'sunrise', True),
     'thatd_be_easy':          ('/home/claude/songs/thatd_be_easy/scene_src.jpg', 'ofl/bevan/Bevan-Regular.ttf', None, '#eaf4ff', '#06101f', 'flat', True),
     'accidental_motivation':  ('/home/claude/songs/accidental_motivation/scene_src.webp', 'ofl/abrilfatface/AbrilFatface-Regular.ttf', None, '#d9e6ff', '#070c1f', 'flat', True),

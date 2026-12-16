@@ -11,6 +11,7 @@ Light the Way, scrapped That'd Be Easy), skip songs under 3 minutes, give same-t
 like "(Early Take)" so DistroKid doesn't block them, no paid add-ons.
 
 ## Newer songs (Nov-Dec 2026)
+- Somebody Should Say It
 - Two Percent
 - Plot Twist
 - Nobody Wore a Cape

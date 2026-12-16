@@ -1,0 +1,29 @@
+{
+ "work": "/home/claude/songs/somebody_should_say_it",
+ "dur": 339.958,
+ "art_path": "/home/claude/songs/somebody_should_say_it/cover.png",
+ "title": "Somebody Should Say It",
+ "glow_col": [
+  120.0,
+  79.4,
+  52.8
+ ],
+ "ember_col": [
+  255.0,
+  239.0,
+  230.0
+ ],
+ "sub_tint": [
+  255,
+  230,
+  214
+ ],
+ "ember_speed": 0.7,
+ "ember_gain": 1.0,
+ "bg_tint": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "bg_gain": 0.4
+}
