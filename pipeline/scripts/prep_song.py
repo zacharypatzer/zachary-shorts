@@ -120,6 +120,7 @@ PAL = {
     'tough_on_me': ('#c8904a', '#ffe0b0', '#f6ead8', 0.35, 0.8),
     'two_percent': ('#e2452b', '#f4ff9a', '#ffe8d6', 0.35, 0.8),
     'nobody_wore_a_cape': ('#f0b545', '#fff1c8', '#e0f2f4', 0.5, 0.9),
+    'straight_from_my_page': ('#f2a33a', '#ffe2b0', '#a8ccff', 0.4, 0.8),
 }
 
 
