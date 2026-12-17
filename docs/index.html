@@ -135,6 +135,30 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(img/bg.
 </div></section>
 
 <style>
+.quotes{background:transparent}
+.qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,22px)}
+.quote{margin:0;background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:22px 22px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.quote blockquote{margin:0;font-size:19px;line-height:1.5;color:var(--ink)}
+.quote figcaption{display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--soft)}
+.quote figcaption span::before{content:"— "}
+.quote a{color:var(--gold);font-weight:600;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.quote a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:960px){.qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.qgrid{grid-template-columns:1fr}.quote blockquote{font-size:18px}}
+</style>
+<section class="quotes band" id="quotes"><div class="wrap">
+  <div class="head"><div><h2>A few lines to keep</h2><p>From my books and songs.</p></div></div>
+  <div class="qgrid">
+    <figure class="quote"><blockquote>“‘I can’t do this alone’ isn’t the same sentence as ‘I’m not capable.’<br>Sometimes it just means the job’s bigger than one person.”</blockquote><figcaption><span>Real Life Happens. Real People Don’t.</span><a href="https://www.amazon.com/dp/B0HKTL5MJM/ref=cm_sw_r_as_gl_apa_gl_i_70VAQY4KK90E5NW69ZZS?linkCode=ml1&amp;tag=zacharypatzer-20&amp;linkId=2b32105696652db159b6abc6c0456e89">Read the book →</a></figcaption></figure>
+    <figure class="quote"><blockquote>“The new trees didn’t wait for the fire to be forgotten.<br>They grew up through it.”</blockquote><figcaption><span>Things Break. People Rebuild.</span><a href="https://www.amazon.com/dp/B0HL5V1YR5/ref=cm_sw_r_as_gl_apa_gl_i_M3T8NRW1RJKVKCF9MPJ6?linkCode=ml1&amp;tag=zacharypatzer-20&amp;linkId=bb76edd3d06e12444c99864728a949f6">Read the book →</a></figcaption></figure>
+    <figure class="quote"><blockquote>“Most people figure that’s the end of the story…<br>It’s not the end. It’s just a different middle.”</blockquote><figcaption><span>Figuring Things Out. Walk With Me.</span><a href="https://www.amazon.com/dp/B0HLC5RFVN/ref=cm_sw_r_as_gl_apa_gl_i_J1NSH0DTH2WMPBA88JW7?linkCode=ml1&amp;tag=zacharypatzer-20&amp;linkId=fe52f08d5c0d5027e9e2508aab174ce4">Read the book →</a></figcaption></figure>
+    <figure class="quote"><blockquote>“Slow ain’t stoppin’, no, slow ain’t gone.<br>I woke up this mornin’, so I’m movin’ on.”</blockquote><figcaption><span>A Mile An Hour</span><a href="https://www.youtube.com/watch?v=DC7WkD50lno">Listen →</a></figcaption></figure>
+    <figure class="quote"><blockquote>“When you can’t pray for yourself,<br>pray for somebody else.”</blockquote><figcaption><span>Pray for Somebody Else</span><a href="https://www.youtube.com/watch?v=59LpQylpnH8">Listen →</a></figcaption></figure>
+    <figure class="quote"><blockquote>“I stopped beggin’ for more time.<br>Started givin’ time more life.”</blockquote><figcaption><span>Giving Time More Life</span><a href="https://www.youtube.com/watch?v=zjAuvtqTlSs">Listen →</a></figcaption></figure>
+  </div>
+</div></section>
+
+<style>
 .music{background:transparent}
 .head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin-bottom:24px}
 .head h2{font-size:clamp(34px,4.5vw,48px)}
