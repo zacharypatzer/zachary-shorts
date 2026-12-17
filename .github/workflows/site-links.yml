@@ -1,14 +1,9 @@
 name: Website song links
 # After the 7 PM PT uploads, add new songs' exact YouTube links to ZacharyPatzer.com.
-# GitHub often starts scheduled runs hours late, so there are several tries; each only adds missing links.
+# GitHub often starts scheduled runs hours late or skips them, so it tries every hour; each run only adds missing links.
 on:
   schedule:
-    - cron: '20 3 * * *'   # 7:20 PM PT
-    - cron: '50 3 * * *'   # 7:50 PM PT
-    - cron: '20 4 * * *'   # 8:20 PM PT
-    - cron: '20 5 * * *'   # 9:20 PM PT
-    - cron: '20 7 * * *'   # 11:20 PM PT
-    - cron: '20 16 * * *'  # 8:20 AM PT
+    - cron: '37 * * * *'   # every hour at :37 (GitHub often skips or delays runs; each only adds missing links)
   workflow_dispatch:
 permissions:
   contents: write
