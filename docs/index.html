@@ -186,17 +186,32 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(img/bg.
 @media(max-width:960px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card h3{font-size:15px}.play{width:28px;height:28px}.card div{padding:8px 10px 10px}}
 </style>
+<style>
+.pick{max-width:860px;margin:0 auto 18px;text-align:center}
+.pick p{margin:14px 0 8px;font-weight:600;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.chip:hover{border-color:#3b4a60}
+.chip[aria-pressed="true"]{background:var(--gold);color:#1a1205;border-color:var(--gold)}
+.chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
 <section class="music band" id="music"><div class="wrap">
   <div class="head">
     <div><h2>Every song</h2><p>Tap any song to watch its full lyric video on YouTube. New songs show up here on their release day.</p></div>
     <a class="more" href="https://www.youtube.com/playlist?list=PLDYz544Fjmeg">Play the full playlist &rarr;</a>
+  </div>
+  <div class="pick">
+    <p id="feelL">How are you feeling?</p>
+    <div class="chips" id="feelC" role="group" aria-labelledby="feelL"></div>
+    <p id="styleL">What do you like to hear?</p>
+    <div class="chips" id="styleC" role="group" aria-labelledby="styleL"></div>
   </div>
   <div class="tools"><input id="q" type="search" placeholder="Search songs" aria-label="Search songs" autocomplete="off"><span class="count" id="count"></span></div>
   <h3 class="sub2" id="coreH">Full songs <small>most played first</small></h3>
   <div class="grid" id="core"></div>
   <h3 class="sub2 quickh" id="quickH">Quick Listens <small>short songs, under 3 minutes</small></h3>
   <div class="grid" id="quickG"></div>
-  <p class="empty" id="none" hidden>No songs match that search.</p>
+  <p class="empty" id="none" hidden>No songs match. Try another button or tap All.</p>
 </div></section>
 
 <style>
@@ -232,15 +247,25 @@ const coreL=live.filter(x=>x[3]==='pop').sort((a,b)=>a[4]-b[4]);
 const byNew=(a,b)=>(b[2]||'0').localeCompare(a[2]||'0');
 const moreL=live.filter(x=>x[3]==='more').sort(byNew);
 const quickL=live.filter(x=>x[3]==='quick').sort(byNew);
-const card=([t,s,d,g,r])=>`<a class="card" href="${yt(t)}" data-t="${esc(t.toLowerCase())}"><img src="s/${s}.jpg?v=2" alt="" loading="lazy" width="480" height="270">${r&&r<=3?`<span class="badge">#${r} most played</span>`:''}<div><h3>${esc(t)}</h3>${play}</div></a>`;
+const TAGS={"Shout Yes": "kg|rk", "Take a Number": "kg|cf", "Light One, Let It Go": "lu su|cf", "Dying to Live": "kg|cf", "Live Now, Die Later": "hd|cf", "That's Up": "lu|cf", "Say It Like a Kid Would": "lu|cf", "If We Can, We Do": "su|cf", "Living 2 Die or Dying 2 Live": "kg|cf", "Nobody Wore a Cape": "su|cf", "What It Takes": "hd|cf bl", "Embrace Every Scar": "hd kg|rk", "Only The Strong Survive": "kg hd|rk", "I Live On Through You": "ms|rk", "Remember Me When I'm Gone": "ms|rk", "I See You": "hd|rk", "How You Come Back": "kg|rk", "Put It Together": "kg|rk", "Just a Nod": "kg|rk", "Who You Stay For": "su|rk", "Glad You're Here": "lu|rk", "Follow Along": "lu|rk", "I'm Fine": "hd|bl", "Beautiful Anyway": "ms|bl", "Keep On Breathing": "hd kg|bl", "Footprints of Gold": "lu su|sg", "Hold It Lightly, Love It Hard": "ms|sg", "My Word Won't Die": "kg su|sg", "Accidental Motivation": "lu|sg", "People Rebuild": "ms kg|sg", "Pray for Somebody Else": "hd|sg", "Tough On Me": "ms|sg", "Somebody Should Say It": "su|sg", "Presents to Open": "lu|sg", "Just Remember My Name": "kg|sg", "A Mile An Hour": "kg hd|bu", "Floor of Shadows": "hd su|bu", "Two Percent": "hd su|bu", "Good for It": "su|bu", "Lion's Heart": "su kg|rg", "Island Time": "lu|rg", "Lost It in the Paperwork": "kg lu|rg", "Make Your Time Count": "lu|ol", "The Sunrise Kind": "su|ol", "Giving Time More Life": "lu|ol", "Quality Over Quantity": "lu|ol", "We Die Before We Quit": "kg|hh", "Plot Twist": "kg|hh", "Straight From My Page": "kg|hh", "Critic Eyes": "kg|hh", "Cancer Fighters Blueprint": "kg|hh", "Patient": "hd|hh", "Say Thank You For Me": "su|hh", "I Ain't a Rapper": "lu|hh", "It's Your Birthday": "lu|hh", "Living in the Echo": "hd|hh", "Rearrange": "kg|hh rk", "Nobody Watches a Draw": "kg|hh rk", "Monsters Out of Shadows": "hd kg|hh rk", "Time Is the Currency": "hd|hh rk", "Cancer Fighter": "kg|hh rk", "Words Unspoken Remain Thoughts": "kg|hh rk", "Empty Out the Cup": "kg|hh rk", "The Man Behind the Scenes": "kg|hh rk", "Stranger's Anchor": "kg|hh rk", "The Ink Is Setting": "kg|hh rk", "Intertwined Motivational Minds": "kg|hh rk"};
+const FEEL={"hd": "Hard Days", "kg": "Keep Going", "lu": "Lift Me Up", "ms": "Missing Someone", "su": "For the Ones Who Show Up"},STYLE={"cf": "Country & Folk", "rk": "Rock", "bl": "Ballads", "sg": "Soul & Gospel", "bu": "Blues", "rg": "Reggae", "ol": "Oldies", "hh": "Hip-Hop"};
+const tg=t=>(TAGS[t]||(TAGS[t.replace(/ \(Early Take.*\)$/,'')]||'').split('|')[0]+'|'||'|').split('|');
+const card=([t,s,d,g,r])=>`<a class="card" href="${yt(t)}" data-t="${esc(t.toLowerCase())}" data-f="${tg(t)[0]}" data-s="${tg(t)[1]||''}"><img src="s/${s}.jpg?v=2" alt="" loading="lazy" width="480" height="270">${r&&r<=3?`<span class="badge">#${r} most played</span>`:''}<div><h3>${esc(t)}</h3>${play}</div></a>`;
 const $=id=>document.getElementById(id);
 $('core').innerHTML=coreL.concat(moreL).map(card).join('');
 $('quickG').innerHTML=quickL.map(card).join('');
+let fSel='',sSel='';
+const chips=(el,obj,get,set)=>{const all=[['','All']].concat(Object.entries(obj));
+ el.innerHTML=all.map(([k,l])=>`<button type="button" class="chip" data-k="${k}" aria-pressed="${k===get()}">${esc(l)}</button>`).join('');
+ el.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k===get()?'':b.dataset.k;set(k);
+  for(const x of el.children)x.setAttribute('aria-pressed',x.dataset.k===k);filt();});};
+const has=(v,k)=>!k||(' '+v+' ').includes(' '+k+' ');
 const filt=()=>{const q=$('q').value.trim().toLowerCase();let n=0;
- for(const c of document.querySelectorAll('.music .card')){const m=!q||c.dataset.t.includes(q);c.hidden=!m;if(m)n++}
+ for(const c of document.querySelectorAll('.music .card')){const m=(!q||c.dataset.t.includes(q))&&has(c.dataset.f,fSel)&&has(c.dataset.s,sSel);c.hidden=!m;if(m)n++}
  $('coreH').hidden=![...$('core').children].some(c=>!c.hidden);
  $('quickH').hidden=![...$('quickG').children].some(c=>!c.hidden);
  $('none').hidden=n>0;$('count').textContent=n+(n===1?' song':' songs');};
+chips($('feelC'),FEEL,()=>fSel,k=>fSel=k);chips($('styleC'),STYLE,()=>sSel,k=>sSel=k);
 $('q').addEventListener('input',filt);filt();
 const books=[
  ['Real Life Happens. Real People Don’t.','book1','How to stay steady when life doesn’t.','https://www.amazon.com/dp/B0HKTL5MJM/ref=cm_sw_r_as_gl_apa_gl_i_70VAQY4KK90E5NW69ZZS?linkCode=ml1&tag=zacharypatzer-20&linkId=2b32105696652db159b6abc6c0456e89'],
