@@ -94,6 +94,10 @@ Read it as someone who has never heard of Zachary.
 - [ ] Before posting ANY version, compare its audio with every other version of that song (and the one on YouTube). Same audio = don't post; same title but different song = needs its own label.
 - [ ] If a needed video only exists in his Drive (private, over the 10 MB connector limit), ask him to attach it in chat once, then push it to GitHub.
 
+## I3. Website card (his rule, Dec 17, 2026; every new song)
+- [ ] The song has its card in the SONGS list in `docs/index.html` (release date set). The link bot only adds the YouTube video id later; it does NOT add the card or the filter buttons.
+- [ ] Add its entry to the TAGS map in `docs/index.html`: feeling (hd Hard Days, kg Keep Going, lu Lift Me Up, ms Missing Someone, su For the Ones Who Show Up) and style (cf Country & Folk, rk Rock, bl Ballads, sg Soul & Gospel, bu Blues, rg Reggae, ol Oldies, hh Hip-Hop), e.g. `"Song Title": "hd kg|rk"`. Style comes from the Suno Style box; if unsure, ask him. Without it the song only shows under All.
+
 ## J. Rating
 - [ ] Give an honest rating three ways: lyrics, stranger view, and what the Suno take adds.
 - [ ] Name the weakest remaining line. Ready only when nothing weak is left.
