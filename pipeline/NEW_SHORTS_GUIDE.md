@@ -46,9 +46,12 @@ Read this before making, changing or scheduling ANY Short. It replaces the old q
 
 ## Look: no cartoon or crayon art (Zachary's note, Dec 21, 2026)
 He said the fake-looking art and crayon work make the book Shorts feel cheap, so people won't take the books seriously.
-- **Books:** no drawings, cartoons or app-style screens. Sample of the serious look: `scripts/scene_page.py` (config `s27/B02_wind_chime_page.json`): a close-up of a printed page in real light, the exact book text, one slow glide, then the real cover on a dark table. Waiting on his OK before it replaces B01, B02 and B03, which are still scheduled.
-- Every sentence on the page is checked word for word against the book file. Each book Short needs its own light or shadow idea, so they don't all look alike.
-- **Songs:** S10 People Rebuild (drawn kitchen) has the same weakness.
+- **Books (approved Dec 21: "Much better. In that style plus can be unique for each"):** `scripts/scene_page.py`. A close-up of a printed page in real light, the exact book text, one slow glide, then the real cover on a table. No drawings, cartoons or app-style screens.
+- **Each book Short gets its own light.** Used so far: wind chime shadow (`light: chime`, wood table), phone glow then morning (`phone`, bed linen), leaf shadows outdoors (`leaves`, stone). Make a new one for the next: rain on a window, a candle, headlights passing, a ceiling fan, blinds, a porch light.
+- Pick lines that sit close together in the book and tell a tiny story. Check every sentence on the page word for word against the book file.
+- **Songs:** same standard. Real materials and light (wall, paper, sun, metal) instead of flat drawings: see `scripts/scene_wall.py` (People Rebuild).
+- Scenes change through black, never with words ghosting over the cover.
+- The first versions of B01, B02, B03 and S10 are still in `shorts/s27/` but are retired. Don't schedule them.
 
 ## Quality list (from his own notes)
 - Starts right away: no quiet gap, no leftover word.

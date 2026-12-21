@@ -1,0 +1,79 @@
+{
+ "dur": 16.4,
+ "audio": "/home/claude/s27/b3.wav",
+ "out": "/home/claude/s27/raw/B03p.mp4",
+ "cover": 3,
+ "size": 92,
+ "lead": 132,
+ "sharp": 380,
+ "light": "leaves",
+ "table": "stone",
+ "head": [
+  "Figuring Things Out. Walk With Me.",
+  "Kids Ask the Real Questions"
+ ],
+ "cont": [
+  0,
+  1
+ ],
+ "pages": [
+  [
+   "She was maybe five, holding her mom’s hand, and she’d been staring at the buggie since they came around the corner by the mailbox. When they got close, she stopped walking, which meant her mom had to stop too.",
+   "{1|“Why do you have a stroller,”} she said, {1|“if you don’t have a baby?”}",
+   "Her mom’s face drained. “Oh my gosh. I’m so sorry. Honey, we don’t…”",
+   "“No, you’re good,” I said. “It’s a great question.” I looked at the little girl. {2|“It’s for me. Some days I’m just learning how to walk,} like a baby taking its first steps.”",
+   "She thought about that very seriously. Then she smiled. {3|“So you’re a big baby?”}",
+   "{4|I laughed so hard I had to hold on to the buggie. “Honestly? That’s pretty accurate some days.”}",
+   "Her mom was laughing now too, the embarrassed kind turning into the real kind, and the little girl looked very proud of herself, like she’d solved a riddle.",
+   "“Why do you have to learn to walk?” she asked."
+  ],
+  [
+   "“I got really, really sick a few years ago."
+  ]
+ ],
+ "read": {
+  "1": [
+   -1.8,
+   0.6
+  ],
+  "2": [
+   3.3,
+   5.0
+  ],
+  "3": [
+   6.5,
+   7.2
+  ],
+  "4": [
+   8.6,
+   11.2
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 12.9,
+ "close": [
+  [
+   300,
+   "Twenty walks",
+   64,
+   "italic",
+   "#fffaf0"
+  ],
+  [
+   384,
+   "with whoever falls into step.",
+   64,
+   "italic",
+   "#fffaf0"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#fffaf0"
+  ]
+ ],
+ "page_h": 6400
+}

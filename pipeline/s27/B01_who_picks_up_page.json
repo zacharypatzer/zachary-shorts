@@ -1,0 +1,82 @@
+{
+ "dur": 14.6,
+ "audio": "/home/claude/s27/bk.wav",
+ "out": "/home/claude/s27/raw/B01p.mp4",
+ "cover": 1,
+ "size": 90,
+ "lead": 130,
+ "sharp": 380,
+ "light": "phone",
+ "table": "linen",
+ "phone_off": 9.4,
+ "buzz": [
+  0.9,
+  6.2
+ ],
+ "head": [
+  "Real Life Happens. Real People Don’t.",
+  "The Midnight Rehearsal"
+ ],
+ "cont": [
+  1,
+  1
+ ],
+ "pages": [
+  [
+   "“Don’t worry about it, buddy. I was up anyway, lying in the dark. Sounds like you’re in a dark room tonight too. What’s running through your head?”",
+   "“Man, I’m frozen. {1|It’s two in the morning.} {2|My body’s wiped out, but my brain is wide awake running these loops.} {3|I’m rehearsing conversations that haven’t happened yet.} I’m doing money math six months down the road. I’m trying to fix stuff I can’t even touch until morning, and my chest is tight. I just want to turn it off so I can sleep.”",
+   "“I know that one. You’re in the middle of what I call the midnight rehearsal.”",
+   "“The what?”",
+   "“The midnight rehearsal. Your brain’s putting on a play in the dark. The house is quiet, nothing’s fighting for your attention, so your mind invents problems to solve."
+  ],
+  [
+   "“Because part of you believes that if you worry hard enough, or run the worst case one more time, you can guarantee a good ending. There’s an old saying I love. Worry doesn’t empty tomorrow of its trouble. It empties today of its strength. {4|You can’t solve a Thursday problem with two a.m. information.”}",
+   "“So what do I do right now? Just lie here and not think?”",
+   "“Nah. Fighting your thoughts lying down usually makes it worse. Change the setting instead. If you’ve been lying there awake more than twenty minutes, get up. Don’t teach your brain that your bed is where you wrestle with your life."
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.8,
+   -0.1
+  ],
+  "2": [
+   1.0,
+   2.9
+  ],
+  "3": [
+   4.0,
+   5.4
+  ],
+  "4": [
+   7.0,
+   8.9
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 11.6,
+ "close": [
+  [
+   300,
+   "Twenty phone calls,",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "for when it’s too loud to sleep.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ]
+}
