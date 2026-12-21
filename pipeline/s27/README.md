@@ -46,7 +46,7 @@ Zachary said the first sample was a strong improvement but needs far more intrig
 - S05, S06, B02, B03 approved and scheduled Dec 21 (B03 Jan 1 3 PM, B02 Jan 4 3 PM, S06 Jan 5 3 PM, S05 Jan 7 9 AM); the old posts are drafts.
 
 ## What's left (update this as you go)
-1. Week 1 still has 5 old-style Shorts to replace: The Sunrise Kind (Jan 2 9 AM), Floor of Shadows (Jan 2 3 PM), Lost It in the Paperwork (Jan 3 9 AM), People Rebuild (Jan 4 9 AM), Only The Strong Survive (Jan 7 3 PM).
+1. Week 1 is done: all 14 Shorts are new style (Dec 21). S07-S11 share `scripts/scene_kit.py`; their configs come from `s27/make_cfg_s07_s11.py`, which pulls word times straight from the song's timed lyrics (copy it for the next batch).
 2. Jan 8-31 is still the old 3-a-day schedule. Change it week by week to 9 AM + 3 PM.
 3. January has 13 book days; 3 new-style book Shorts are made.
 4. Ideas not built yet: hallway lights and a night nurse's rounds (Floor of Shadows); "I'm fine" typed and erased on a phone; the screen dimming like a 2% battery (Two Percent); "I love you, and I'm proud of who you are" (Remember Me When I'm Gone, 201-207 s).

@@ -11,7 +11,7 @@ Read this before making, changing or scheduling ANY Short. It replaces the old q
 | Why the style is the way it is, his notes, ideas already used | `pipeline/s27/README.md` |
 | Finished videos and covers | `shorts/s27/` |
 | Settings for each Short (words, timing, colours) | `pipeline/s27/*.json` |
-| Scene scripts | `pipeline/scripts/scene_*.py`, `make_story_scene.py` |
+| Scene scripts | `pipeline/scripts/scene_*.py`, `make_story_scene.py` (start new ones from `scene_kit.py`; config maker example `s27/make_cfg_s07_s11.py`) |
 | Song word timings | `pipeline/songs/<slug>/lyrics_final.json` |
 | Song MP3s | his private Drive, ids in `pipeline/CATALOG.md` (never put MP3s in this repo, it is public) |
 | Book text (EPUB) | his private "Real Life Series Files" page (zachary-real-life-series skill). Never put book text files in this repo |
@@ -38,7 +38,8 @@ Read this before making, changing or scheduling ANY Short. It replaces the old q
    - `python3 pipeline/scripts/qc_extra/final_check.py final.mp4 --short` says PASS
    - `python3 pipeline/scripts/qc_extra/smooth_check.py final.mp4`: only planned changes stand out
    - look at stills across the whole video, then go through the list below
-9. **Score it honestly.** Under 9: fix it or drop it. It does not go out.
+9. **Score it honestly.** Under 9: fix it or drop it. It does not go out. Something in the picture must change in the first 3 seconds.
+   Zachary said yes (Dec 21, 2026) to scheduling Shorts that pass every check and score 9+ without him watching first. Still send him every video, and tell him you can't hear the audio.
 10. **Save:** copy the video to `shorts/s27/`, make `_cover.jpg` from the first half second, add the config, the ledger row, and the idea to the list in `s27/README.md`. Push with `safe_push.sh`.
 11. **Schedule** in Metricool with the raw GitHub links (same fields as the posts already there), check it shows PENDING, put the old post in that spot to draft, and update `s27/sched_log.tsv`.
 12. `python3 pipeline/scripts/new_short_check.py --audit` must say OK.
