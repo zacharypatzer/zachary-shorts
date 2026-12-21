@@ -21,3 +21,9 @@ Zachary said the first sample was a strong improvement but needs far more intrig
 - **No repeated visual idea (his rule, Dec 21).** Each Short gets its own picture idea taken from its own song, so followers don't tire of it. Before making one, check this list and pick something not used lately:
   - hat shadow behind him: S01b Take a Number only
   - match burning down + countdown: S02 Remember Me When I'm Gone
+
+## Posting plan from Jan 1, 2027 (Zachary's call, Dec 21, 2026)
+- 2 Shorts a day, each for a different audience, 9 AM and 3 PM PT (his windows were 8-9 AM and 2-3 PM; the later hour in each scored higher on YouTube and Instagram in Metricool), plus the full song at 7 PM.
+- Mon / Wed / Fri: 9 AM song Short + 3 PM book Short, so each of the 3 books gets one a week. Tue / Thu / Sat / Sun: 2 song Shorts.
+- Old-style Shorts only hold a spot until a new-style one replaces them; extras go to draft, never deleted.
+- Week 1 set up in Metricool Dec 21 (log: `sched_log.tsv`). **Jan 8-31 still has the old 3-a-day schedule and needs the same change.** 7 PM full songs end Jan 12. Only 9 book Shorts exist for 13 January book days: 4 more needed.
