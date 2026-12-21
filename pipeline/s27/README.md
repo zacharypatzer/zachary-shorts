@@ -24,6 +24,11 @@ Zachary said the first sample was a strong improvement but needs far more intrig
   - roadside speed sign reading 1, leaves pass him: S03 A Mile An Hour (`scene_mile.py`)
   - a night passing in the hospital window with a running clock: S04 Lion's Heart (`scene_window.py`)
   - phone call screen at 2 a.m., lines word for word from Book 1 Ch 3: B01 Real Life Happens (`scene_call.py`)
+  - dark kitchen, the lamp comes on and shows the fridge drawings: S05 Who You Stay For (`scene_kitchen.py`, song 181.0-195.0)
+  - the whole picture nods: S06 Just a Nod (`scene_nod.py`, song 51.42-63.78)
+  - wind chime that goes still on "My wife was", Book 2 Ch 3: B02 Things Break (`scene_chime.py`, music Living in the Echo 0-16.3)
+  - kid's crayon drawing that draws itself, Book 3 Ch 3: B03 Figuring Things Out (`scene_crayon.py`, music Just a Nod 107.6-124.1)
+- **Sound-off check, who is talking:** if the words belong to somebody else (a widower, a caller), don't put Zachary's face next to them, and label the speakers, so nobody thinks it happened to him.
 
 ## Posting plan from Jan 1, 2027 (Zachary's call, Dec 21, 2026)
 - 2 Shorts a day, each for a different audience, 9 AM and 3 PM PT (his windows were 8-9 AM and 2-3 PM; the later hour in each scored higher on YouTube and Instagram in Metricool), plus the full song at 7 PM.
@@ -35,4 +40,5 @@ Zachary said the first sample was a strong improvement but needs far more intrig
 - 7 PM full songs: only new ones when he decides to add one. Nothing gets refilled after Jan 12.
 - Scene Shorts: `scene_cover.py` splits a song's vertical cover into the scene and his cut-out; `story_text.py` = shared text and encoder; `story_audio.py` = one uncut stretch, whine notched. Audio comes from the Drive MP3 (ids in CATALOG.md).
 - Book Shorts: use real lines from the book (EPUBs on his private "Real Life Series Files" page; never put manuscripts in this repo). Music under them is an instrumental stretch, so no sung words fight the text.
-- S03, S04, B01 sent for his approval Dec 21, not scheduled. Planned spots: S03 Jan 5 9 AM, S04 Jan 6 9 AM, B01 Jan 6 3 PM.
+- S03 (Jan 5 9 AM), S04 (Jan 6 9 AM), B01 (Jan 6 3 PM) approved and scheduled Dec 21; the old posts in those spots are drafts.
+- S05, S06, B02, B03 sent for his approval Dec 21, not scheduled. Planned spots: B03 Jan 1 3 PM, B02 Jan 4 3 PM, S06 Jan 5 3 PM, S05 Jan 7 9 AM.
