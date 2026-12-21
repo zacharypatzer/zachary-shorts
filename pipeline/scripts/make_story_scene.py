@@ -8,7 +8,9 @@ import sys, json, subprocess
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 C = json.load(open(sys.argv[1])); W, H, FPS = 1080, 1920, 30; T = C['dur']
-A = C['assets']; rng = np.random.default_rng(7)
+A = C['assets']; GLOW = C.get('figure') == 'light'; ACC = C.get('accent', '#ffb838')
+COLD = np.array(C.get('cold', [1.22, .96, .78]), np.float32); WARM = np.array(C.get('warm', [.92, 1.02, 1.12]), np.float32); LX = C.get('light_side', -1)   # tints are BGR
+rng = np.random.default_rng(7)
 sm = lambda x: (lambda q: q * q * (3 - 2 * q))(min(max(x, 0.), 1.))
 def key(ks, t):                       # [[t, v...], ...] eased between keys; a repeated time = hard cut
     p = [k for k in ks if k[0] <= t]
@@ -46,9 +48,10 @@ def shadow(st):
         return o
     poly(curve([(-62, -150), (0, -172), (62, -150), (78, -80), (62, -10), (30, 34), (-30, 34), (-62, -10), (-78, -80)]))     # head
     poly(curve([(-52, 0), (52, 0), (80, 62), (215, 112), (270, 260), (290, 900), (-290, 900), (-270, 260), (-215, 112), (-80, 62)]))  # collar, coat
-    hat = dict(rot=tilt, piv=(0, -120), off=(0, -lift))
-    poly(curve([(-245, -138), (-190, -122), (-90, -104), (0, -98), (90, -104), (190, -122), (245, -138), (215, -112), (110, -80), (0, -70), (-110, -80), (-215, -112)]), **hat)
-    poly(curve([(-104, -100), (-98, -190), (-80, -262), (-44, -282), (0, -262), (44, -282), (80, -262), (98, -190), (104, -100), (0, -82)]), **hat)
+    if not GLOW:
+        hat = dict(rot=tilt, piv=(0, -120), off=(0, -lift))
+        poly(curve([(-245, -138), (-190, -122), (-90, -104), (0, -98), (90, -104), (190, -122), (245, -138), (215, -112), (110, -80), (0, -70), (-110, -80), (-215, -112)]), **hat)
+        poly(curve([(-104, -100), (-98, -190), (-80, -262), (-44, -282), (0, -262), (44, -282), (80, -262), (98, -190), (104, -100), (0, -82)]), **hat)
     if arm > 0:                        # hand to the brim
         e = np.array([262, 200.]); hnd = np.array([176, -104. - lift]) * arm + np.array([262, 420.]) * (1 - arm)
         for a, b, w0, w1 in ((np.array([190, 160.]), e, 62, 50), (e, hnd, 46, 26)):
@@ -63,8 +66,8 @@ topshade = np.clip(1 - np.arange(H) / 800, 0, 1)[:, None, None].astype(np.float3
 botshade = np.clip((np.arange(H) - 1450) / 470, 0, 1)[:, None, None].astype(np.float32) * .6
 def grade(im, warm):                   # cold blue steel <-> real warm colour
     g = (im @ np.array([.11, .59, .3], np.float32))[..., None]
-    cold = g * np.array([1.22, .96, .78], np.float32) * .85 + im * .15
-    return cold * (1 - warm) + im * np.array([.92, 1.02, 1.12], np.float32) * warm
+    cold = g * COLD * .85 + im * .15
+    return cold * (1 - warm) + im * WARM * warm
 
 def picture(t):
     s, cx, ey = key(C['camera'], t); warm, light = key(C['light'], t)
@@ -77,10 +80,18 @@ def picture(t):
     fog = cv2.warpAffine(smoke, M2, (W, H), borderMode=cv2.BORDER_REFLECT)[..., None]
     b = grade(b * (.55 + .9 * fog), warm)
     st = key(C['shadow'], t)
-    b += blob(st[0] - 30, st[1] - 190 * st[2], 420) * np.array([150, 128, 104] if warm < .5 else [80, 140, 205], np.float32) * (.75 * (.6 + .6 * fog)) * min(1, st[7] + .25)
-    if light > 0: b += blob(-60, 900, 620) * np.array([70, 150, 245], np.float32) * light
+    if not GLOW: b += blob(st[0] - 30, st[1] - 190 * st[2], 420) * np.array([150, 128, 104] if warm < .5 else [80, 140, 205], np.float32) * (.75 * (.6 + .6 * fog)) * min(1, st[7] + .25)
+    if light > 0: b += blob(-60 if LX < 0 else W + 60, 900, 620) * np.array([70, 150, 245], np.float32) * light
     if st[7] > .01:
-        a = shadow(st)[..., None]; b = b * (1 - a) + np.array([13, 9, 7], np.float32) * a
+        a = shadow(st)
+        if GLOW: a = a * np.clip(1.08 - (np.arange(H, dtype=np.float32)[:, None] - (st[1] - 60 * st[2])) / (900 * st[2]), .3, 1)
+        if GLOW:                       # someone made of light: soft body, wide halo, slow shimmer
+            q = cv2.resize(a, (W // 8, H // 8), interpolation=cv2.INTER_AREA)
+            halo = sum(cv2.resize(cv2.GaussianBlur(q, (0, 0), r), (W, H)) * k for r, k in ((5, .45), (16, .55), (38, .5)))[..., None]
+            sh = .94 + .06 * np.sin(t * 2.1); b += halo * np.array([80, 140, 225], np.float32) * .42 * sh
+            mx = b.max(2, keepdims=True); b *= np.where(mx > 95, (95 + 80 * (1 - np.exp(-(mx - 95) / 110))) / np.maximum(mx, 1), 1)   # hold the glow back so the figure always reads
+            k = a[..., None] * (.66 + .3 * fog) * sh; b = b * (1 - k) + np.array([170, 220, 252], np.float32) * k
+        else: b = b * (1 - a[..., None]) + np.array([13, 9, 7], np.float32) * a[..., None]
     for x, y, v, r, ph in emb:         # drifting embers from his portrait's own look
         yy_ = (y - v * t) % H; xx_ = x + 26 * np.sin(t * 1.3 + ph); f_ = .55 + .45 * np.sin(t * 7 + ph)
         cv2.circle(b, (int(xx_ * 8), int(yy_ * 8)), int(r * 8), tuple(float(c * (.75 + .25 * f_)) for c in ((70, 150, 255) if warm < .7 else (150, 215, 255))), -1, cv2.LINE_AA, 3)
@@ -90,7 +101,7 @@ def picture(t):
     dark, eyes = key(C['relight'], t)  # face falls into shadow, eyes stay lit
     lit = np.exp(-(((np.arange(W, dtype=np.float32)[None, :] - cx) / (265 * s)) ** 4 + ((np.arange(H, dtype=np.float32)[:, None] - ey) / (92 * s)) ** 4))[..., None]
     fc *= (1 - dark) + dark * lit * eyes
-    if light > 0: fc *= 1 + light * .55 * np.clip(1 - (np.arange(W, dtype=np.float32)[None, :, None] - cx + 330 * s) / (420 * s), 0, 1) * np.array([.75, 1, 1.25], np.float32)
+    if light > 0: fc *= 1 + light * .55 * np.clip(1 - (LX * -1 * (np.arange(W, dtype=np.float32)[None, :, None] - cx) + 330 * s) / (420 * s), 0, 1) * np.array([.75, 1, 1.25], np.float32)
     im = b * (1 - m) + fc * m
     return im * (1 - topshade) * (1 - botshade)
 
@@ -104,11 +115,15 @@ for c in C['cards']:                    # fit each row to the screen once
 def words(im, t):
     fr = Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)[..., ::-1]); d = ImageDraw.Draw(fr)
     tag = [g for g in C['tags'] if g[0] <= t][-1][1]; f_ = font(36); w_ = d.textlength(tag, font=f_)
-    d.rounded_rectangle([W / 2 - w_ / 2 - 26, 178, W / 2 + w_ / 2 + 26, 240], 31, fill=(0, 0, 0), outline='#ffb838', width=3)
+    d.rounded_rectangle([W / 2 - w_ / 2 - 26, 178, W / 2 + w_ / 2 + 26, 240], 31, fill=(0, 0, 0), outline=ACC, width=3)
     d.text((W / 2, 209), tag, font=f_, fill='#fff', anchor='mm')
     c = [c for c in C['cards'] if c['at'] <= t]
     if not c: return fr
     y = 276
+    if C.get('timer'):                 # a real countdown: starts when they start talking, hits 0:00 on the last word
+        a_, b_, z = C['timer']; left = int(np.ceil(min(b_ - a_, max(0, b_ - t)) - 1e-6))
+        if t >= a_:
+            tx = f"0:{left:02d}"; d.text((W / 2, y + 44), tx, font=font(92), fill=ACC if left > 3 else '#ffffff', anchor='mm', stroke_width=9, stroke_fill=(0, 0, 0)); y += 108
     for r in c[-1]['rows']:
         z = r['z']; f_ = font(z); x = W / 2 - d.textlength(' '.join(q[0] for q in r['w']), font=f_) / 2
         for q, s in r['w']:
