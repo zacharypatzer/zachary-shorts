@@ -1,4 +1,4 @@
-# START HERE: everything Zachary is working on (updated Dec 2, 2026)
+# START HERE: everything Zachary is working on (updated Dec 21, 2026)
 
 One page to find every project, where its files are, and the words to say to pick it up.
 Nothing is ever deleted. Projects that are passed on or on hold stay listed here.
@@ -13,6 +13,8 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 2. Claude attaches GitHub `zacharypatzer/zachary-shorts` with push access, clones it, runs `bash pipeline/restore.sh`.
 3. Claude reads this file, then the file listed for the project below.
 
+**Making Shorts? Read `pipeline/NEW_SHORTS_GUIDE.md` first** (new 2027 style, 9+ only, duplicate check). It overrides older Shorts rules anywhere else, including the old quick-hook style.
+
 ## Where things live
 | What | Where |
 |---|---|
@@ -23,7 +25,8 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 | Song MP3s (never in this repo, it's public) | Private Google Drive folder "Zachary Song Backup" (id `1Wr4SVfgp8hZKFQTFkZcAn-t3Cy9R6JkH`) |
 | Drive-take / early-take lyric videos | Drive folders "Lyric Videos" (`1vM0ChQnyB8X59E226k0lO7mpNmx4GRkD`) and `1ZqK7h2Cv1vwz3PwsKMReAlKCGU6ak2o1` |
 | Finished full lyric videos (MP4) | `full/` in this repo |
-| Shorts (MP4) | `shorts/` (2027 set: `shorts/q27/`, books: `shorts/q27/books/`, `shorts/books/`) |
+| New-style 2027 Shorts (current) | `shorts/s27/`; how-to `pipeline/NEW_SHORTS_GUIDE.md`; what's used `pipeline/s27/LEDGER.tsv`; schedule `pipeline/s27/sched_log.tsv` |
+| Older Shorts (MP4) | `shorts/` (first 2027 set, being replaced: `shorts/q27/`, books: `shorts/q27/books/`, `shorts/books/`) |
 | Covers, thumbnails, Facebook verticals | `pipeline/out/`, square covers `pipeline/qh/covers/` |
 | Weekly stats data | `pipeline/stats/` (README.md = the tracker he reads; old Google Doc frozen Nov 30, 2026) |
 | Metricool | blogId 7494992, America/Los_Angeles. Networks: YouTube, TikTok, Instagram, Threads (no Facebook, his choice) |
@@ -33,16 +36,17 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 ### Scheduled and running
 | Project | Status | File | Say this to continue |
 |---|---|---|---|
-| 2027 Shorts, January | DONE: all 102 posts scheduled and checked Pending (12 PM story, 3 PM quick hook, 5:30 PM, 7 PM books Wed/Sat) | `pipeline/q27/README.md`, ids `q27/sched_log.tsv` | "plan the February 2027 Shorts" |
-| Full lyric videos to YouTube, 7 PM daily | Scheduled Nov 30 → Jan 8 (38 posts). Next: early takes + removed/replaced songs from Jan 9, spaced 30+ days from other versions | `pipeline/full_videos/STATUS.md`, `full_videos/sched_log.tsv` | "continue the full lyric video uploads" |
+| **2027 Shorts, new style** | Running. From Jan 1: 2 a day at 9 AM + 3 PM (books Mon/Wed/Fri 3 PM). Jan 1-7: 9 of 14 are new style. Jan 8-31 still on the old 3-a-day set and must be converted. | `pipeline/NEW_SHORTS_GUIDE.md`, `pipeline/s27/README.md` "What's left" | "keep building the new Shorts" |
+| Old 2027 January set (102 posts) | Being replaced one by one; replaced posts become drafts, never deleted | `pipeline/q27/README.md`, ids `q27/sched_log.tsv` | (don't build more of these) |
+| Full lyric videos to YouTube, 7 PM | Scheduled through Jan 12, 2027. After that, only when Zachary decides to add a new song. Don't refill the slot. | `pipeline/full_videos/STATUS.md`, `full_videos/sched_log.tsv` (Metricool is right if they differ) | "add a full song" |
 | Dec 2026 boost Shorts (Facebook limited till March) | DONE Dec 2: 40 extra quick-hook Shorts scheduled + checked Pending, 11 AM daily Dec 3-31 and 6:30 PM Dec 21-31, YouTube/TikTok/Instagram/Threads | `pipeline/qx/README.md`, ids `qx/sched_log.tsv` | "check the December boost numbers" |
 | Dec 2026 Shorts (3 PM, 5:30 PM, 12 PM story, 10 AM carousels) | Running through Dec 31 | `pipeline/qh/`, `pipeline/carousels/` | (runs on its own) |
 | Book commercials | Thursdays 10:45 AM: Dec 3, 10, 17, 24, plus Dec 31 "Moving" (animated, People Rebuild instrumental; script pipeline/books_moving/render.py) | `shorts/books/RLS_Commercial_*` | (runs on its own) |
 | Weekly stats report | Scheduled task, Mondays 8:37 AM PT; writes `pipeline/stats/` (Resonance Tracker) | `pipeline/stats/README.md` | (runs on its own) |
 
 ### Next up
-1. **February/March 2027 Shorts**: pull January's numbers (IGRE*, TKPO*, YTVP*), keep what won, build like January (`q27/README.md` "For February / March"). Include the 3 saved Nobody Wore a Cape Shorts (`q27/README.md`, "Saved for February/March 2027").
-2. **Full lyric videos after Jan 8**: early takes (`o_*`) and removed songs. Check with him first (reused-content risk).
+1. **Keep building new-style Shorts**: finish week 1, then Jan 8-31, then February on, one week at a time. Check January's numbers around Jan 25 and lean toward what won. Remake the 3 saved Nobody Wore a Cape Shorts in the new style.
+2. **Full lyric videos after Jan 12**: nothing until he decides to add one (his call, Dec 21).
 3. Ask him about reposting the bell-ringing video. It beat everything about 10x, but on Nov 30 he chose not to repost it, so only bring it up again if the numbers call for it.
 
 ### Open notes (from the stats check, Nov 30)

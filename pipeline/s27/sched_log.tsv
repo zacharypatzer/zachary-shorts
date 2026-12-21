@@ -1,16 +1,16 @@
 date	status	post	uuid
 2027-01-01T09:00	new style	S01 Take a Number (one question)	-8131716142819359453
-2027-01-01T15:00	book	BK01 Figuring Things Out	8043908971689362023
+2027-01-01T15:00	new style book	B03 Figuring Things Out (big baby)	-3187230268969760337
 2027-01-02T09:00	old style	N02 The Sunrise Kind	9213316624502966664
 2027-01-02T15:00	old style (not moved)	Q02 Floor of Shadows	3780706044908228034
 2027-01-03T09:00	old style	N03 Lost It in the Paperwork	-134824528086088365
 2027-01-03T15:00	new style	S02 Remember Me (12 more seconds)	8434594304853495110
 2027-01-04T09:00	old style	N04 People Rebuild	5274664262356779367
-2027-01-04T15:00	book	BK03 Things Break	2494598655093982531
+2027-01-04T15:00	new style book	B02 Things Break (wind chime)	-355957161729175620
 2027-01-05T09:00	new style	S03 A Mile An Hour (leaves)	-7201806317573618301
-2027-01-05T15:00	old style	N05 Just a Nod	-889323613399790191
+2027-01-05T15:00	new style	S06 Just a Nod (nod if)	-6598954787315497172
 2027-01-06T09:00	new style	S04 Lions Heart (who stays)	2177709281050182022
 2027-01-06T15:00	new style book	B01 Real Life Happens (who picks up)	-3552046122230725548
-2027-01-07T09:00	old style	N07 Who You Stay For	-6788028234780687336
+2027-01-07T09:00	new style	S05 Who You Stay For (kitchen lamp)	1724246576462448139
 2027-01-07T15:00	old style (not moved)	Q07 Only The Strong Survive	961802807366732477
-draft	drafted Dec 21	N01 Q01 T01 T02 Q03 T03 Q04 T04 T05 N06 Q06 T07 Q05 T06 BK02	uuids in pipeline/q27/sched_log.tsv
+draft	drafted Dec 21	N01 Q01 T01 T02 Q03 T03 Q04 T04 T05 N06 Q06 T07 Q05 T06 BK02 BK01 BK03 N05 N07	uuids in pipeline/q27/sched_log.tsv

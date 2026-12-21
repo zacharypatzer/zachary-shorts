@@ -1,0 +1,61 @@
+# How to make Zachary's new-style Shorts (started Dec 21, 2026)
+
+Read this before making, changing or scheduling ANY Short. It replaces the old quick-hook, story and book-scene styles.
+**Zachary's standard: every one stays at 9+ (honest score), original, no duplicates, no production problems.**
+
+## Where everything is
+| What | Where |
+|---|---|
+| Every new Short made: song part, hook, picture idea, spot, files | `pipeline/s27/LEDGER.tsv` (add a row for each new one, same day) |
+| What's scheduled, with Metricool uuids | `pipeline/s27/sched_log.tsv` |
+| Why the style is the way it is, his notes, ideas already used | `pipeline/s27/README.md` |
+| Finished videos and covers | `shorts/s27/` |
+| Settings for each Short (words, timing, colours) | `pipeline/s27/*.json` |
+| Scene scripts | `pipeline/scripts/scene_*.py`, `make_story_scene.py` |
+| Song word timings | `pipeline/songs/<slug>/lyrics_final.json` |
+| Song MP3s | his private Drive, ids in `pipeline/CATALOG.md` (never put MP3s in this repo, it is public) |
+| Book text (EPUB) | his private "Real Life Series Files" page (zachary-real-life-series skill). Never put book text files in this repo |
+
+## Posting plan (his decision, from Jan 1, 2027)
+- 2 Shorts a day for two different audiences: **9 AM and 3 PM Pacific**. Networks: Instagram, TikTok, YouTube, Threads. Never Facebook.
+- Mon / Wed / Fri: song at 9, **book at 3** (one book each per week). Tue / Thu / Sat / Sun: two songs.
+- 7 PM full song (YouTube only) through Jan 12, then only when he decides to add a new one.
+- Old-style Shorts hold a spot until a new one replaces it. Then the old post goes to draft, never deleted.
+- Don't put two heavy grief ones back to back. Same song no sooner than 7 days apart.
+
+## Steps
+1. **Set up:** clone the whole repo, `bash pipeline/restore.sh`, `mkdir -p /home/claude/s27/raw` (the configs read audio from and write to there).
+2. **Pick the moment.** Read the song's timed lyrics or the book chapter. Look for one true moment with a question in it. 12-16 s (20 at most).
+   - Song: ONE uncut stretch, starting right on a sung word and ending on a finished line. Never join two parts.
+   - Book: real lines only, word for word. Music under it = an instrumental stretch with no singing.
+3. **Write 6-8 hooks, score them, keep the best.** 8 words or fewer. A question or an unfinished moment. It must not give away the ending.
+4. **One new picture idea, taken from that song or chapter.** It should act out the words (a lamp comes on at "kitchen light").
+5. **Run the duplicate check:** `python3 pipeline/scripts/new_short_check.py --song SLUG --start S --end E --hook "..." --idea "..."` (books: `--book N --chapter N`). It must say OK.
+6. **Audio:** download the MP3 from Drive, then `python3 pipeline/scripts/story_audio.py SONG.mp3 START END /home/claude/s27/NAME.wav`. It cuts one stretch and removes the whine. The first 0.25 s steps should already be near full volume.
+7. **Build the scene.** `scene_cover.split()` gives the cover art without him plus his cut-out, so things can move between them. `story_text.words()` draws the words and `story_text.run()` makes the video (`--stills 0 3 6` first, look at them, then render). Books end with `story_book.end()`.
+8. **Check** (all must pass):
+   - `bash pipeline/scripts/norm_short.sh raw.mp4 final.mp4`
+   - `python3 pipeline/scripts/qc_extra/final_check.py final.mp4 --short` says PASS
+   - `python3 pipeline/scripts/qc_extra/smooth_check.py final.mp4`: only planned changes stand out
+   - look at stills across the whole video, then go through the list below
+9. **Score it honestly.** Under 9: fix it or drop it. It does not go out.
+10. **Save:** copy the video to `shorts/s27/`, make `_cover.jpg` from the first half second, add the config, the ledger row, and the idea to the list in `s27/README.md`. Push with `safe_push.sh`.
+11. **Schedule** in Metricool with the raw GitHub links (same fields as the posts already there), check it shows PENDING, put the old post in that spot to draft, and update `s27/sched_log.tsv`.
+12. `python3 pipeline/scripts/new_short_check.py --audit` must say OK.
+
+## Quality list (from his own notes)
+- Starts right away: no quiet gap, no leftover word.
+- No jumps: one uncut stretch of the song, one smooth camera move, no hard cuts.
+- One thing to read at a time. The words on screen are the words being sung, or the book's own words.
+- Something new about every 3 seconds, and each line makes you need the next one.
+- His eyes are clear: no text or objects across them. Words sit up high.
+- Makes sense with the sound off, and nobody could take it as a goodbye or him being sick again.
+- If the words belong to someone else, his face isn't beside them, and the speakers are labelled.
+- No picture idea repeated. The hat shadow belongs to Take a Number only.
+- No b-roll, no AI video, no sound effects. His real portrait, his cover art, and drawn things.
+- "STAGE 4 SURVIVOR · 4 YEARS CLEAR" tag on song Shorts; it changes to the song title near the end.
+- Caption: short, plain, real, like him talking. Ends with an easy question. "Made with AI." About 5 hashtags, #fyp first. Never reuse a caption line.
+- Only true things about his life (facts list in the books skill). Colours differ from the Shorts around it.
+
+## Songs never to use
+Everything in `pipeline/DO_NOT_SHARE.md`, plus Raise One for Jim, Light the Way, That'd Be Easy, Cancer Fighter. The checker stops these.
