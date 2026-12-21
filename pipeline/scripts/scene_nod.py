@@ -18,7 +18,8 @@ def nod(t):                            # down quick, up soft: one natural nod (0
         if 0 <= u < .62: v = max(v, a * (sm(u / .17) if u < .17 else 1 - sm((u - .17) / .45)))
     return v
 def frame(t):
-    q = sm((t - C['warm'][0]) / (C['warm'][1] - C['warm'][0])); cold = lum(bg) * f32([.92, .80, .70]) * .62 + bg * .12; warm = bg * f32([.70, .98, 1.24]) * 1.02 + beam * f32([48, 104, 150]) * .85; im = cold * (1 - q) + warm * q
+    q = min(1, sum(g * sm((t - s_) / .9) for s_, g in C['warm']));      # every nod warms the room a little more
+    cold = lum(bg) * f32([.92, .80, .70]) * .62 + bg * .12; warm = bg * f32([.70, .98, 1.24]) * 1.02 + beam * f32([48, 104, 150]) * .85; im = cold * (1 - q) + warm * q
     for x, y, v, r, ph in dust: cv2.circle(im, (int((x + 20 * np.sin(t * .7 + ph)) * 8), int(((y - v * t) % H) * 8)), int(r * 8), tuple(float(c) for c in (im[int((y - v * t) % H) % H, int(x) % W] * 1.0 + f32([26, 40, 52]) * (.35 + .75 * q))), -1, cv2.LINE_AA, 3)
     z = 1.10 + .05 * t / T; im = cv2.warpAffine(im, f32([[z, 0, 540 - 540 * z - 10], [0, z, H - H * z]]), (W, H), borderMode=cv2.BORDER_REFLECT)
     s = 1.17 + .07 * t / T; cx, ey = 530, 1186; P = f32([[s, 0, cx - 535 * s], [0, s, ey - 446 * s]])
