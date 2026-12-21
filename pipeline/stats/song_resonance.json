@@ -890,6 +890,555 @@
    "queue": "non-draft Shorts every day Dec 14-27 (11 AM, 3 PM, 5:30 PM; +6:30 PM from Dec 21). Last non-draft 5:30 PM Short Jan 31, 2027; Feb 2027 onward has no Shorts.",
    "playbook_lesson": "Quick-hook Shorts (his face, big hook at 11 AM and 3 PM) averaged about 241 combined views vs 122 for the 5:30 PM lyric Shorts (Dec 4-10).",
    "doc_updated": false
+  },
+  {
+   "week": "2026-12-14",
+   "included_posts": "music Shorts posted Dec 11-17 PT (>=3 days old on Dec 21; Dec 11-13 rolled over). Carousels, book posts and full lyric videos left out.",
+   "account_views_wow": {
+    "tiktok": {
+     "this": 1131,
+     "last": 901,
+     "days": "Mon-Sat"
+    },
+    "instagram": {
+     "this": 1420,
+     "last": 1501,
+     "days": "Mon-Sat"
+    },
+    "youtube": {
+     "this": 667,
+     "last": 1252,
+     "days": "Mon-Fri"
+    },
+    "threads": {
+     "this": 212,
+     "last": 230,
+     "days": "Mon-Sun"
+    }
+   },
+   "posts": [
+    {
+     "song": "Beautiful Anyway",
+     "slot": "Fri Dec 11, 11 AM (boost)",
+     "hook": "They saw fading light. I saw the fire.",
+     "tiktok": 14,
+     "instagram": 41,
+     "youtube": 8,
+     "threads": 7,
+     "total": 70,
+     "interactions": 6,
+     "one_off": false
+    },
+    {
+     "song": "Say It Like a Kid Would",
+     "slot": "Fri Dec 11, 3 PM",
+     "hook": "Three little words you keep saving.",
+     "tiktok": 35,
+     "instagram": 30,
+     "youtube": 6,
+     "threads": 6,
+     "total": 77,
+     "interactions": 6,
+     "one_off": false
+    },
+    {
+     "song": "I Live On Through You",
+     "slot": "Fri Dec 11, 5:30 PM",
+     "hook": "Everything I did was to make you great.",
+     "tiktok": 81,
+     "instagram": 32,
+     "youtube": 112,
+     "threads": 10,
+     "total": 235,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "I Live On Through You",
+     "slot": "Sat Dec 12, 11 AM (boost)",
+     "hook": "When I'm gone, listen for laughter.",
+     "tiktok": 13,
+     "instagram": 48,
+     "youtube": 11,
+     "threads": 4,
+     "total": 76,
+     "interactions": 6,
+     "one_off": false
+    },
+    {
+     "song": "Patient",
+     "slot": "Sat Dec 12, 12 PM",
+     "hook": "Say \"I can't\" enough and it becomes a curse.",
+     "tiktok": 90,
+     "instagram": 41,
+     "youtube": 8,
+     "threads": 3,
+     "total": 142,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "Embrace Every Scar",
+     "slot": "Sat Dec 12, 1:30 PM",
+     "hook": "There's a hidden word in my song title.",
+     "tiktok": 64,
+     "instagram": 42,
+     "youtube": 10,
+     "threads": 5,
+     "total": 121,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "How You Come Back",
+     "slot": "Sat Dec 12, 3 PM",
+     "hook": "Endurance counts the days. Resilience comes back.",
+     "tiktok": 18,
+     "instagram": 47,
+     "youtube": 5,
+     "threads": 5,
+     "total": 75,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "Light One, Let It Go",
+     "slot": "Sat Dec 12, 5:30 PM",
+     "hook": "Write the words you wish somebody told you on your hardest night.",
+     "tiktok": 7,
+     "instagram": 36,
+     "youtube": 8,
+     "threads": 6,
+     "total": 57,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "Light One, Let It Go",
+     "slot": "Sun Dec 13, 11 AM (boost)",
+     "hook": "My hand shakes on the coffee cup.",
+     "tiktok": 28,
+     "instagram": 41,
+     "youtube": null,
+     "threads": 5,
+     "total": 74,
+     "interactions": 6,
+     "one_off": false
+    },
+    {
+     "song": "That's Up",
+     "slot": "Sun Dec 13, 3 PM",
+     "hook": "Hurting is not a contest. Yours counts too.",
+     "tiktok": 37,
+     "instagram": 81,
+     "youtube": 48,
+     "threads": 7,
+     "total": 173,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "Island Time",
+     "slot": "Sun Dec 13, 5:30 PM",
+     "hook": "The only kind of rich worth keeping.",
+     "tiktok": 65,
+     "instagram": 28,
+     "youtube": 56,
+     "threads": 7,
+     "total": 156,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "Island Time",
+     "slot": "Mon Dec 14, 11 AM (boost)",
+     "hook": "Can't feel the sand. Still feel the sun.",
+     "tiktok": 5,
+     "instagram": 39,
+     "youtube": 41,
+     "threads": 9,
+     "total": 94,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "Footprints of Gold",
+     "slot": "Mon Dec 14, 3 PM",
+     "hook": "My daddy taught me to hear what you don't say.",
+     "tiktok": 22,
+     "instagram": 40,
+     "youtube": 10,
+     "threads": 9,
+     "total": 81,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "Floor of Shadows",
+     "slot": "Mon Dec 14, 5:30 PM",
+     "hook": "To every oncology nurse: I saw what you carried.",
+     "tiktok": 17,
+     "instagram": 27,
+     "youtube": 8,
+     "threads": 9,
+     "total": 61,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "Dying to Live",
+     "slot": "Tue Dec 15, 11 AM (boost)",
+     "hook": "I quit staring at the clock.",
+     "tiktok": 30,
+     "instagram": 31,
+     "youtube": 55,
+     "threads": 8,
+     "total": 124,
+     "interactions": 3,
+     "one_off": false
+    },
+    {
+     "song": "Say It Like a Kid Would",
+     "slot": "Tue Dec 15, 3 PM",
+     "hook": "At the wake, a kid asked one question.",
+     "tiktok": 15,
+     "instagram": 29,
+     "youtube": 12,
+     "threads": 15,
+     "total": 71,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "Remember Me When I'm Gone",
+     "slot": "Tue Dec 15, 5:30 PM",
+     "hook": "What they'd tell you if they could.",
+     "tiktok": 31,
+     "instagram": 37,
+     "youtube": 117,
+     "threads": 13,
+     "total": 198,
+     "interactions": 8,
+     "one_off": false
+    },
+    {
+     "song": "I Ain't a Rapper",
+     "slot": "Wed Dec 16, 9 AM",
+     "hook": "Door locked, music on, tape gun in hand.",
+     "tiktok": 68,
+     "instagram": 48,
+     "youtube": 11,
+     "threads": 3,
+     "total": 130,
+     "interactions": 6,
+     "one_off": false
+    },
+    {
+     "song": "Embrace Every Scar",
+     "slot": "Wed Dec 16, 11 AM (boost)",
+     "hook": "My most stubborn scar taught me the most.",
+     "tiktok": 32,
+     "instagram": 178,
+     "youtube": 25,
+     "threads": 3,
+     "total": 238,
+     "interactions": 4,
+     "one_off": false
+    },
+    {
+     "song": "Lion's Heart",
+     "slot": "Wed Dec 16, 3 PM",
+     "hook": "Nobody chose this fight.",
+     "tiktok": 62,
+     "instagram": 23,
+     "youtube": 21,
+     "threads": 8,
+     "total": 114,
+     "interactions": 3,
+     "one_off": false
+    },
+    {
+     "song": "How You Come Back",
+     "slot": "Wed Dec 16, 5:30 PM",
+     "hook": "A stranger shaking in the waiting room chair.",
+     "tiktok": 42,
+     "instagram": 24,
+     "youtube": 3,
+     "threads": 7,
+     "total": 76,
+     "interactions": 3,
+     "one_off": false
+    },
+    {
+     "song": "Presents to Open",
+     "slot": "Thu Dec 17, 9 AM",
+     "hook": "My best gift wasn't under the tree. It was waking up.",
+     "tiktok": 7,
+     "instagram": 32,
+     "youtube": 12,
+     "threads": 3,
+     "total": 54,
+     "interactions": 9,
+     "one_off": false
+    },
+    {
+     "song": "Remember Me When I'm Gone",
+     "slot": "Thu Dec 17, 11 AM (boost)",
+     "hook": "Lost someone? They're close.",
+     "tiktok": 6,
+     "instagram": 43,
+     "youtube": 21,
+     "threads": 5,
+     "total": 75,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "A Mile An Hour",
+     "slot": "Thu Dec 17, 3 PM",
+     "hook": "Who's worth going through hell for?",
+     "tiktok": 6,
+     "instagram": 30,
+     "youtube": 13,
+     "threads": 10,
+     "total": 59,
+     "interactions": 5,
+     "one_off": false
+    },
+    {
+     "song": "My Word Won't Die",
+     "slot": "Thu Dec 17, 5:30 PM",
+     "hook": "Chemo took the feeling in my feet. Not my word.",
+     "tiktok": 11,
+     "instagram": 30,
+     "youtube": 2,
+     "threads": 6,
+     "total": 49,
+     "interactions": 7,
+     "one_off": false
+    }
+   ],
+   "songs_this_week": [
+    {
+     "song": "Embrace Every Scar",
+     "posts": 2,
+     "views": 359,
+     "avg": 179.5,
+     "interactions": 8,
+     "eng": 2.2
+    },
+    {
+     "song": "That's Up",
+     "posts": 1,
+     "views": 173,
+     "avg": 173.0,
+     "interactions": 8,
+     "eng": 4.6
+    },
+    {
+     "song": "I Live On Through You",
+     "posts": 2,
+     "views": 311,
+     "avg": 155.5,
+     "interactions": 15,
+     "eng": 4.8
+    },
+    {
+     "song": "Patient",
+     "posts": 1,
+     "views": 142,
+     "avg": 142.0,
+     "interactions": 9,
+     "eng": 6.3
+    },
+    {
+     "song": "Remember Me When I'm Gone",
+     "posts": 2,
+     "views": 273,
+     "avg": 136.5,
+     "interactions": 13,
+     "eng": 4.8
+    },
+    {
+     "song": "I Ain't a Rapper",
+     "posts": 1,
+     "views": 130,
+     "avg": 130.0,
+     "interactions": 6,
+     "eng": 4.6
+    },
+    {
+     "song": "Island Time",
+     "posts": 2,
+     "views": 250,
+     "avg": 125.0,
+     "interactions": 13,
+     "eng": 5.2
+    },
+    {
+     "song": "Dying to Live",
+     "posts": 1,
+     "views": 124,
+     "avg": 124.0,
+     "interactions": 3,
+     "eng": 2.4
+    },
+    {
+     "song": "Lion's Heart",
+     "posts": 1,
+     "views": 114,
+     "avg": 114.0,
+     "interactions": 3,
+     "eng": 2.6
+    },
+    {
+     "song": "Footprints of Gold",
+     "posts": 1,
+     "views": 81,
+     "avg": 81.0,
+     "interactions": 4,
+     "eng": 4.9
+    },
+    {
+     "song": "How You Come Back",
+     "posts": 2,
+     "views": 151,
+     "avg": 75.5,
+     "interactions": 7,
+     "eng": 4.6
+    },
+    {
+     "song": "Say It Like a Kid Would",
+     "posts": 2,
+     "views": 148,
+     "avg": 74.0,
+     "interactions": 11,
+     "eng": 7.4
+    },
+    {
+     "song": "Beautiful Anyway",
+     "posts": 1,
+     "views": 70,
+     "avg": 70.0,
+     "interactions": 6,
+     "eng": 8.6
+    },
+    {
+     "song": "Light One, Let It Go",
+     "posts": 2,
+     "views": 131,
+     "avg": 65.5,
+     "interactions": 14,
+     "eng": 10.7
+    },
+    {
+     "song": "Floor of Shadows",
+     "posts": 1,
+     "views": 61,
+     "avg": 61.0,
+     "interactions": 8,
+     "eng": 13.1
+    },
+    {
+     "song": "A Mile An Hour",
+     "posts": 1,
+     "views": 59,
+     "avg": 59.0,
+     "interactions": 5,
+     "eng": 8.5
+    },
+    {
+     "song": "Presents to Open",
+     "posts": 1,
+     "views": 54,
+     "avg": 54.0,
+     "interactions": 9,
+     "eng": 16.7
+    },
+    {
+     "song": "My Word Won't Die",
+     "posts": 1,
+     "views": 49,
+     "avg": 49.0,
+     "interactions": 7,
+     "eng": 14.3
+    }
+   ],
+   "slot_avg_views_this_week_posts": {
+    "9 AM": {
+     "n": 2,
+     "tiktok": 37.5,
+     "instagram": 40.0,
+     "youtube": 11.5,
+     "threads": 3.0,
+     "total": 92.0,
+     "median_total": 130
+    },
+    "11 AM": {
+     "n": 7,
+     "tiktok": 18.3,
+     "instagram": 60.1,
+     "youtube": 26.8,
+     "threads": 5.9,
+     "total": 107.3,
+     "median_total": 76
+    },
+    "12 PM": {
+     "n": 1,
+     "tiktok": 90.0,
+     "instagram": 41.0,
+     "youtube": 8.0,
+     "threads": 3.0,
+     "total": 142.0,
+     "median_total": 142
+    },
+    "1:30 PM": {
+     "n": 1,
+     "tiktok": 64.0,
+     "instagram": 42.0,
+     "youtube": 10.0,
+     "threads": 5.0,
+     "total": 121.0,
+     "median_total": 121
+    },
+    "3 PM": {
+     "n": 7,
+     "tiktok": 27.9,
+     "instagram": 40.0,
+     "youtube": 16.4,
+     "threads": 8.6,
+     "total": 92.9,
+     "median_total": 77
+    },
+    "5:30 PM": {
+     "n": 7,
+     "tiktok": 36.3,
+     "instagram": 30.6,
+     "youtube": 43.7,
+     "threads": 8.3,
+     "total": 118.9,
+     "median_total": 76
+    }
+   },
+   "boost_check": "7 boost Shorts (11 AM, Dec 11-17) avg 107.3 combined vs 3 PM 92.9 and 5:30 PM 118.9. All 15 boost Shorts so far (Dec 3-17) avg 193.2 vs 3 PM 172.6 and 5:30 PM 113.9. Account views, same days: this week 3,430, last week 3,884, pre-boost Nov 23-29 3,615 (-5%; also -5% vs Nov 24-30, 3,593). Verdict: adjust - let it finish Dec 31 as planned, don't extend.",
+   "full_lyric_videos_youtube_views": {
+    "Nobody Watches a Draw": 10,
+    "Two Percent": 26,
+    "Plot Twist": 8,
+    "Tough On Me": 11,
+    "Straight From My Page": 9,
+    "Nobody Wore a Cape": 5,
+    "I Ain't a Rapper": 1
+   },
+   "failed_not_reposted": [],
+   "notes": [
+    "Light One, Let It Go Dec 13 11 AM has no YouTube row yet: total is the other 3 apps; YouTube average uses 6 posts.",
+    "YouTube counts for Dec 16-17 posts are still filling in, so those totals may be low.",
+    "9 AM Christmas Shorts (from Dec 16) are extra posts, tracked as their own slot, not as boost.",
+    "Weekday names in the 2026-12-07 entry's slots are one day early (Dec 4, 2026 was a Friday); dates are right."
+   ],
+   "queue": "non-draft Shorts every day Dec 21-Jan 3 (checked). Last non-draft 5:30 PM Short Jan 31, 2027; Feb 2027 has no Shorts.",
+   "playbook_lesson": null
   }
  ],
  "all_time": [
@@ -903,22 +1452,6 @@
   },
   {
    "rank": 2,
-   "song": "Remember Me When I'm Gone",
-   "avg": 403.0,
-   "posts": 3,
-   "weeks": 2,
-   "one_off": false
-  },
-  {
-   "rank": 3,
-   "song": "Floor of Shadows",
-   "avg": 385.7,
-   "posts": 3,
-   "weeks": 2,
-   "one_off": false
-  },
-  {
-   "rank": 4,
    "song": "Live Now, Die Later",
    "avg": 306.0,
    "posts": 1,
@@ -926,23 +1459,23 @@
    "one_off": false
   },
   {
+   "rank": 3,
+   "song": "Floor of Shadows",
+   "avg": 304.5,
+   "posts": 4,
+   "weeks": 3,
+   "one_off": false
+  },
+  {
+   "rank": 4,
+   "song": "Remember Me When I'm Gone",
+   "avg": 296.4,
+   "posts": 5,
+   "weeks": 3,
+   "one_off": false
+  },
+  {
    "rank": 5,
-   "song": "Island Time",
-   "avg": 304.0,
-   "posts": 1,
-   "weeks": 1,
-   "one_off": false
-  },
-  {
-   "rank": 6,
-   "song": "My Word Won't Die",
-   "avg": 286.0,
-   "posts": 2,
-   "weeks": 2,
-   "one_off": false
-  },
-  {
-   "rank": 7,
    "song": "Take a Number",
    "avg": 264.0,
    "posts": 4,
@@ -950,7 +1483,7 @@
    "one_off": false
   },
   {
-   "rank": 8,
+   "rank": 6,
    "song": "Make Your Time Count",
    "avg": 234.0,
    "posts": 2,
@@ -958,15 +1491,7 @@
    "one_off": false
   },
   {
-   "rank": 9,
-   "song": "I Live On Through You",
-   "avg": 216.0,
-   "posts": 1,
-   "weeks": 1,
-   "one_off": false
-  },
-  {
-   "rank": 10,
+   "rank": 7,
    "song": "The Audacity",
    "avg": 207.0,
    "posts": 1,
@@ -974,7 +1499,15 @@
    "one_off": true
   },
   {
-   "rank": 11,
+   "rank": 8,
+   "song": "My Word Won't Die",
+   "avg": 207.0,
+   "posts": 3,
+   "weeks": 3,
+   "one_off": false
+  },
+  {
+   "rank": 9,
    "song": "I'm Fine",
    "avg": 190.0,
    "posts": 1,
@@ -982,7 +1515,15 @@
    "one_off": false
   },
   {
-   "rank": 12,
+   "rank": 10,
+   "song": "Island Time",
+   "avg": 184.7,
+   "posts": 3,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 11,
    "song": "Living in the Echo",
    "avg": 178.0,
    "posts": 2,
@@ -990,15 +1531,15 @@
    "one_off": false
   },
   {
-   "rank": 13,
-   "song": "Say It Like a Kid Would",
-   "avg": 169.0,
-   "posts": 1,
-   "weeks": 1,
+   "rank": 12,
+   "song": "I Live On Through You",
+   "avg": 175.7,
+   "posts": 3,
+   "weeks": 2,
    "one_off": false
   },
   {
-   "rank": 14,
+   "rank": 13,
    "song": "Hold It Lightly, Love It Hard",
    "avg": 168.0,
    "posts": 2,
@@ -1006,39 +1547,31 @@
    "one_off": false
   },
   {
-   "rank": 15,
+   "rank": 14,
    "song": "Embrace Every Scar",
-   "avg": 153.0,
-   "posts": 2,
-   "weeks": 2,
+   "avg": 166.2,
+   "posts": 4,
+   "weeks": 3,
    "one_off": false
   },
   {
-   "rank": 16,
+   "rank": 15,
    "song": "That's Up",
-   "avg": 149.5,
-   "posts": 2,
-   "weeks": 1,
-   "one_off": false
-  },
-  {
-   "rank": 17,
-   "song": "Dying to Live",
-   "avg": 146.0,
+   "avg": 157.3,
    "posts": 3,
    "weeks": 2,
    "one_off": false
   },
   {
-   "rank": 18,
-   "song": "Footprints of Gold",
-   "avg": 142.0,
-   "posts": 1,
-   "weeks": 1,
+   "rank": 16,
+   "song": "Dying to Live",
+   "avg": 140.5,
+   "posts": 4,
+   "weeks": 3,
    "one_off": false
   },
   {
-   "rank": 19,
+   "rank": 17,
    "song": "Accidental Motivation",
    "avg": 139.5,
    "posts": 2,
@@ -1046,7 +1579,7 @@
    "one_off": false
   },
   {
-   "rank": 20,
+   "rank": 18,
    "song": "We Die Before We Quit",
    "avg": 138.0,
    "posts": 1,
@@ -1054,51 +1587,83 @@
    "one_off": false
   },
   {
-   "rank": 21,
-   "song": "How You Come Back",
-   "avg": 129.0,
+   "rank": 19,
+   "song": "I Ain't a Rapper",
+   "avg": 130.0,
    "posts": 1,
    "weeks": 1,
    "one_off": false
   },
   {
-   "rank": 22,
-   "song": "A Mile An Hour",
+   "rank": 20,
+   "song": "Footprints of Gold",
    "avg": 111.5,
    "posts": 2,
-   "weeks": 1,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 21,
+   "song": "Patient",
+   "avg": 106.7,
+   "posts": 3,
+   "weeks": 2,
+   "one_off": false
+  },
+  {
+   "rank": 22,
+   "song": "Say It Like a Kid Would",
+   "avg": 105.7,
+   "posts": 3,
+   "weeks": 2,
    "one_off": false
   },
   {
    "rank": 23,
-   "song": "Light One, Let It Go",
+   "song": "A Mile An Hour",
    "avg": 94.0,
-   "posts": 2,
+   "posts": 3,
    "weeks": 2,
    "one_off": false
   },
   {
    "rank": 24,
-   "song": "Patient",
-   "avg": 89.0,
-   "posts": 2,
-   "weeks": 1,
+   "song": "How You Come Back",
+   "avg": 93.3,
+   "posts": 3,
+   "weeks": 2,
    "one_off": false
   },
   {
    "rank": 25,
-   "song": "Beautiful Anyway",
-   "avg": 88.5,
-   "posts": 2,
-   "weeks": 2,
+   "song": "Lion's Heart",
+   "avg": 90.0,
+   "posts": 3,
+   "weeks": 3,
    "one_off": false
   },
   {
    "rank": 26,
-   "song": "Lion's Heart",
-   "avg": 78.0,
-   "posts": 2,
-   "weeks": 2,
+   "song": "Beautiful Anyway",
+   "avg": 82.3,
+   "posts": 3,
+   "weeks": 3,
+   "one_off": false
+  },
+  {
+   "rank": 27,
+   "song": "Light One, Let It Go",
+   "avg": 79.8,
+   "posts": 4,
+   "weeks": 3,
+   "one_off": false
+  },
+  {
+   "rank": 28,
+   "song": "Presents to Open",
+   "avg": 54.0,
+   "posts": 1,
+   "weeks": 1,
    "one_off": false
   }
  ]

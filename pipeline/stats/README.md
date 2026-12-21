@@ -13,38 +13,41 @@ Written by the "Weekly music stats report" scheduled task every Monday. Use this
 
 ## All-time ranking (avg combined views per Short)
 
-Updated each Monday. Last update: Dec 14, 2026 (3 weeks logged). Songs with only 1 week of data are leads, not patterns.
+Updated each Monday. Last update: Dec 21, 2026 (4 weeks logged). Songs with only 1 week of data are leads, not patterns.
 
 1. Only The Strong Survive — 591 (1 posts, 1 week)
-2. Remember Me When I'm Gone — 403 (3 posts, 2 weeks)
-3. Floor of Shadows — 385.7 (3 posts, 2 weeks)
-4. Live Now, Die Later — 306 (1 posts, 1 week)
-5. Island Time — 304 (1 posts, 1 week)
-6. My Word Won't Die — 286 (2 posts, 2 weeks)
-7. Take a Number — 264 (4 posts, 2 weeks)
-8. Make Your Time Count — 234 (2 posts, 2 weeks)
-9. I Live On Through You — 216 (1 posts, 1 week)
-10. The Audacity — 207 (1 posts, 1 week, one-off)
-11. I'm Fine — 190 (1 posts, 1 week)
-12. Living in the Echo — 178 (2 posts, 2 weeks)
-13. Say It Like a Kid Would — 169 (1 posts, 1 week)
-14. Hold It Lightly, Love It Hard — 168 (2 posts, 2 weeks)
-15. Embrace Every Scar — 153 (2 posts, 2 weeks)
-16. That's Up — 149.5 (2 posts, 1 week)
-17. Dying to Live — 146 (3 posts, 2 weeks)
-18. Footprints of Gold — 142 (1 posts, 1 week)
-19. Accidental Motivation — 139.5 (2 posts, 1 week)
-20. We Die Before We Quit — 138 (1 posts, 1 week)
-21. How You Come Back — 129 (1 posts, 1 week)
-22. A Mile An Hour — 111.5 (2 posts, 1 week)
-23. Light One, Let It Go — 94 (2 posts, 2 weeks)
-24. Patient — 89 (2 posts, 1 week)
-25. Beautiful Anyway — 88.5 (2 posts, 2 weeks)
-26. Lion's Heart — 78 (2 posts, 2 weeks)
+2. Live Now, Die Later — 306 (1 posts, 1 week)
+3. Floor of Shadows — 304.5 (4 posts, 3 weeks)
+4. Remember Me When I'm Gone — 296.4 (5 posts, 3 weeks)
+5. Take a Number — 264 (4 posts, 2 weeks)
+6. Make Your Time Count — 234 (2 posts, 2 weeks)
+7. The Audacity — 207 (1 posts, 1 week, one-off)
+8. My Word Won't Die — 207 (3 posts, 3 weeks)
+9. I'm Fine — 190 (1 posts, 1 week)
+10. Island Time — 184.7 (3 posts, 2 weeks)
+11. Living in the Echo — 178 (2 posts, 2 weeks)
+12. I Live On Through You — 175.7 (3 posts, 2 weeks)
+13. Hold It Lightly, Love It Hard — 168 (2 posts, 2 weeks)
+14. Embrace Every Scar — 166.2 (4 posts, 3 weeks)
+15. That's Up — 157.3 (3 posts, 2 weeks)
+16. Dying to Live — 140.5 (4 posts, 3 weeks)
+17. Accidental Motivation — 139.5 (2 posts, 1 week)
+18. We Die Before We Quit — 138 (1 posts, 1 week)
+19. I Ain't a Rapper — 130 (1 posts, 1 week)
+20. Footprints of Gold — 111.5 (2 posts, 2 weeks)
+21. Patient — 106.7 (3 posts, 2 weeks)
+22. Say It Like a Kid Would — 105.7 (3 posts, 2 weeks)
+23. A Mile An Hour — 94 (3 posts, 2 weeks)
+24. How You Come Back — 93.3 (3 posts, 2 weeks)
+25. Lion's Heart — 90 (3 posts, 3 weeks)
+26. Beautiful Anyway — 82.3 (3 posts, 3 weeks)
+27. Light One, Let It Go — 79.8 (4 posts, 3 weeks)
+28. Presents to Open — 54 (1 posts, 1 week)
 
 ## Playbook lessons
 
 - Dec 14, 2026: quick-hook Shorts (face + big hook) averaged ~241 combined views vs ~122 for 5:30 PM lyric Shorts. The same song swings hugely by hook (Take a Number 79 vs 596), so the hook matters more than the song.
+  - Dec 21, 2026 check: the quick-hook lead did NOT repeat (11 AM + 3 PM averaged 100 vs 119 at 5:30 PM). Treat it as unproven until more weeks are in.
 
 ## Week of Nov 23–29, 2026 (first week logged)
 - Account views vs last week: Instagram 1,980 vs 1,006 (Mon–Sat), TikTok 735 vs 726 (Mon–Sat), Threads 184 vs 200, YouTube 94 vs 494 (Mon–Tue only).
@@ -82,3 +85,16 @@ Updated each Monday. Last update: Dec 14, 2026 (3 weeks logged). Songs with only
 - Patterns (2+ weeks): Remember Me and My Word Won't Die high both weeks; Beautiful Anyway (85, 92) and Light One, Let It Go (85, 103) low both weeks. Same song swings hugely by hook (Take a Number 79 vs 596; Floor of Shadows 74 vs 667), so the hook matters more than the song.
 - Playbook lesson: quick-hook Shorts (face + big hook) averaged ~241 vs 122 for 5:30 PM lyric Shorts.
 - No failed posts (Dec 10 5:30 PM YouTube "ERROR" = first comment not added; Short published). Queue: Shorts every day through Jan 31, 2027.
+
+## Week of Dec 14–20, 2026 (logged Dec 21)
+- Included: music Shorts posted Dec 11–17 PT (Dec 11–13 rolled over).
+- Account views vs last week: TikTok 1,131 vs 901 (Mon–Sat), Instagram 1,420 vs 1,501 (Mon–Sat), YouTube 667 vs 1,252 (Mon–Fri), Threads 212 vs 230 (Mon–Sun).
+- Top Shorts: Embrace Every Scar 11 AM Dec 16 "My most stubborn scar taught me the most." 238 (178 on Instagram); I Live On Through You 5:30 PM Dec 11 "Everything I did was to make you great." 235; Remember Me When I'm Gone 5:30 PM Dec 15 "What they'd tell you if they could." 198. Two of the three are about someone who is gone speaking to family.
+- Bottom: My Word Won't Die 5:30 PM Dec 17 (49), Presents to Open 9 AM Dec 17 (54), Light One, Let It Go 5:30 PM Dec 12 (57). The Dec 17 posts still have YouTube views filling in.
+- By song (avg views/post): Embrace Every Scar 179.5 (2), That's Up 173, I Live On Through You 155.5 (2), Patient 142, Remember Me When I'm Gone 136.5 (2), I Ain't a Rapper 130, Island Time 125 (2), Dying to Live 124, Lion's Heart 114, Footprints of Gold 81, How You Come Back 75.5 (2), Say It Like a Kid Would 74 (2), Beautiful Anyway 70, Light One, Let It Go 65.5 (2), Floor of Shadows 61, A Mile An Hour 59, Presents to Open 54, My Word Won't Die 49. Likes, comments and engagement rates are in the JSON.
+- Slots (combined avg): 5:30 PM 119 (n=7), 11 AM boost 107 (n=7), 3 PM 93 (n=7), 9 AM Christmas 92 (n=2), 12 PM 142 (n=1), 1:30 PM 121 (n=1). No slot reached last week's 3 PM (258) or 11 AM (223) averages: there was no big YouTube spike this week.
+- Boost: adjust (let it finish Dec 31, don't extend). The boost Shorts do about as well as the others, but total views are 5% below the pre-boost week (3,430 vs 3,615, same days) with more posts a day.
+- All-time top 3: Only The Strong Survive 591 (1 post), Live Now, Die Later 306 (1 post), Floor of Shadows 304.5 (4 posts, 3 weeks).
+- Patterns (3 weeks of data): Beautiful Anyway (85, 92, 70) and Light One, Let It Go (85, 103, 65.5) are low every week. Remember Me When I'm Gone fell to 136.5 after 313 and 448, still above the week's average. Same song still swings by hook: I Live On Through You 235 vs 76, Remember Me 198 vs 75, Embrace Every Scar 238 vs 121.
+- Playbook lesson: none new this week (last week's quick-hook lead didn't repeat).
+- No failed posts Dec 14–20. Queue: Shorts every day through Jan 31, 2027.
