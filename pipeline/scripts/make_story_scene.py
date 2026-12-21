@@ -75,10 +75,11 @@ def flame_state(t):
     """x, y of the flame's heart, brightness (flickers), reach (grows with the swell)"""
     m = C['match']; p = min(max((t - m['t0']) / (m['t1'] - m['t0']), 0), 1); y = m['top'] + (m['bottom'] - m['top']) * p
     fl = 1 + .05 * np.sin(t * 11.3) + .04 * np.sin(t * 17.9 + 1) + .03 * np.sin(t * 29 + 2); sw = float(key(m['swell'], t)[0])
-    return m['x'] + m['lean'] * (y - m['top']), y, fl * (.8 + .35 * (sw - 1)), sw
+    out = 1 - sm((t - m['t1']) / .45); stay = sm((t - m['t1'] + .1) / 1.6)      # flame goes out, the warmth stays and fills the room
+    return m['x'] + m['lean'] * (y - m['top']), y, fl * (.8 + .35 * (sw - 1)) * max(out, .55 * stay) + .85 * stay, sw * (1 + 1.1 * stay), out, stay
 def draw_match(im, t, fire):
     """a real-looking match in front of him: wood, black curled burnt part, layered flame"""
-    m = C['match']; x, y, br, sw = fire; X = lambda q: m['x'] + m['lean'] * (q - m['top']); w = 19
+    m = C['match']; x, y, br, sw, out, stay = fire; sw = min(sw, 1.6); X = lambda q: m['x'] + m['lean'] * (q - m['top']); w = 19
     L = np.zeros((H, W, 3), np.float32); A_ = np.zeros((H, W), np.uint8)
     cv2.fillPoly(A_, [np.int32(np.array([[X(y) - w, y], [X(y) + w, y], [X(H) + w + 3, H], [X(H) - w - 3, H]]) * 16)], 255, cv2.LINE_AA, 4)
     x0, x1 = int(min(X(y), X(H))) - 40, int(max(X(y), X(H))) + 40; yr = np.arange(H, dtype=np.float32)[:, None]; xr = np.arange(x0, x1, dtype=np.float32)[None, :]
@@ -94,7 +95,13 @@ def draw_match(im, t, fire):
             r_ = 10 - 3.5 * i / 21; h_ = max(0, 1 - i / 5); c = (10 + 4 * h_, 14 + 22 * h_, 20 + 70 * h_)
             cv2.line(im, tuple(int(v * 16) for v in pts[i]), tuple(int(v * 16) for v in pts[i + 1]), c, int(r_ * 2), cv2.LINE_AA, 4)
     elif True: cv2.ellipse(im, (int(X(y)), int(y - 4)), (20, 28), 0, 0, 360, (24, 30, 92), -1, cv2.LINE_AA)
-    fh, fw = int(285 * (.82 + .25 * sw)), 62 * (.85 + .2 * sw)                    # flame
+    if stay > 0:                       # a thin curl of smoke where the flame was
+        age = t - m['t1']; sk = np.zeros((H // 2, W // 2), np.uint8); q = [(X(y) + (6 + v * .13) * np.sin(v / 62 - age * 2.4) * min(1, v / 90), y - v) for v in range(0, int(min(520, 40 + age * 330)), 10)]
+        if len(q) > 2: cv2.polylines(sk, [np.int32(np.array(q) / 2 * 16)], False, 255, 5, cv2.LINE_AA, 4)
+        sk = cv2.resize(cv2.GaussianBlur(sk, (0, 0), 3.2), (W, H))[..., None].astype(np.float32) / 255
+        im += sk * np.clip((yr - y + 520) / 420, 0, 1)[..., None] * np.array([120, 150, 175], np.float32) * .8 * max(0, 1 - age / 2.6)
+    if out < .03: return
+    fh, fw = max(60, int(285 * (.82 + .25 * sw) * out)), 62 * (.85 + .2 * sw) * (.35 + .65 * out)   # flame
     gx, gy = np.meshgrid(np.arange(-150, 150, dtype=np.float32), np.arange(-fh, 46, dtype=np.float32)); v = np.clip((40 - gy) / (fh + 40), 0, 1)
     off = v ** 1.6 * (16 * np.sin(t * 7.3 - v * 4) + 9 * np.sin(t * 12.7 - v * 7)); wd = fw * 1.9 * v ** .55 * (1 - v) ** .8 + .01
     d = np.abs(gx - off) / wd; a = np.clip((1 - d) / .55, 0, 1); a = a * a * (3 - 2 * a) * np.clip(v / .06, 0, 1)
@@ -102,9 +109,9 @@ def draw_match(im, t, fire):
     core = core ** .7; col = np.array([18, 112, 255], np.float32) * (1 - core[..., None]) + np.array([205, 246, 255], np.float32) * core[..., None]
     a = a * (1 - .62 * low); col = col * (1 - low[..., None] * .6) + np.array([190, 95, 40], np.float32) * low[..., None] * .6
     ix, iy = int(X(y)), int(y); xa, xb = max(0, ix - 150), min(W, ix + 150); ya, yb = max(0, iy - fh), min(H, iy + 46)
-    sl = (slice(ya - iy + fh, yb - iy + fh), slice(xa - ix + 150, xb - ix + 150)); a = (a[sl] * .96)[..., None]
+    sl = (slice(ya - iy + fh, yb - iy + fh), slice(xa - ix + 150, xb - ix + 150)); a = (a[sl] * .96 * min(1, out * 2))[..., None]
     im[ya:yb, xa:xb] = im[ya:yb, xa:xb] * (1 - a) + col[sl] * a
-    im += blob(ix, iy - fh * .4, 120 * sw) * np.array([16, 62, 125], np.float32) * br
+    im += blob(ix, iy - fh * .4, 120 * sw) * np.array([16, 62, 125], np.float32) * br * out
 
 def picture(t):
     s, cx, ey = key(C['camera'], t); warm, light = key(C['light'], t)
@@ -141,10 +148,10 @@ def picture(t):
     lit = np.exp(-(((np.arange(W, dtype=np.float32)[None, :] - cx) / (265 * s)) ** 4 + ((np.arange(H, dtype=np.float32)[:, None] - ey) / (92 * s)) ** 4))[..., None]
     fc *= (1 - dark) + dark * lit * eyes
     if fire:                           # the match is the only light: warm on the near side, cold and dim on the far side
-        L = blob(fire[0] - 120, fire[1], 470 * fire[3]); real = cv2.warpAffine(face, P, (W, H), flags=cv2.INTER_CUBIC).astype(np.float32)
+        L = blob(fire[0] - 120 - 200 * fire[5], fire[1] - 250 * fire[5], 470 * fire[3]); real = cv2.warpAffine(face, P, (W, H), flags=cv2.INTER_CUBIC).astype(np.float32)
         fc = fc * (1 - .75 * L) + real * np.array([.62, 1.0, 1.32], np.float32) * L * 1.45 * fire[2]
     if light > 0: fc *= 1 + light * .55 * np.clip(1 - (LX * -1 * (np.arange(W, dtype=np.float32)[None, :, None] - cx) + 330 * s) / (420 * s), 0, 1) * np.array([.75, 1, 1.25], np.float32)
-    if fire: b = cap(b, 80, 150); fc = cap(fc, 150, 222)
+    if fire: b = cap(b, 80, 150 + 62 * fire[5]); fc = cap(fc, 150, 222)
     im = b * (1 - m) + fc * m
     if fire: draw_match(im, t, fire)
     return im * (1 - topshade) * (1 - botshade)
