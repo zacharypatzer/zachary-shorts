@@ -1,0 +1,119 @@
+{
+ "lyrics": "/home/claude/zachary-shorts/pipeline/songs/take_a_number/lyrics_final.json",
+ "audio_src": "/home/claude/zachary-shorts/shorts/R2_take_a_number.mp4",
+ "audio_off": 12.91,
+ "song_start": 104.81,
+ "song_end": 118.11,
+ "accent": "#ffb838",
+ "proof": "STAGE 4 SURVIVOR  \u00b7  4 YEARS CLEAR",
+ "images": {
+  "face": {
+   "file": "/home/claude/zachary-shorts/pipeline/assets/face_src.jpg"
+  },
+  "scene": {
+   "file": "/home/claude/zachary-shorts/pipeline/out/Take_a_Number_Facebook_Vertical.jpg",
+   "title_band": [
+    325,
+    800
+   ]
+  }
+ },
+ "beats": [
+  {
+   "at": 0,
+   "end": 3.3,
+   "image": "face",
+   "view": [
+    540,
+    20,
+    960
+   ],
+   "to": [
+    540,
+    50,
+    890
+   ],
+   "cold": 0.85,
+   "gain": 1.25,
+   "text": [
+    "Death was winning",
+    [
+     "UNTIL SHE",
+     "WALKED IN."
+    ]
+   ]
+  },
+  {
+   "at": 3.3,
+   "end": 6.5,
+   "image": "face",
+   "view": [
+    500,
+    95,
+    800
+   ],
+   "to": [
+    575,
+    95,
+    800
+   ],
+   "cold": 0.95,
+   "gain": 1.02,
+   "text": [
+    "I was too weak",
+    [
+     "TO HOLD",
+     "A CUP."
+    ]
+   ]
+  },
+  {
+   "at": 6.5,
+   "end": 9.88,
+   "image": "scene",
+   "view": [
+    540,
+    800,
+    1080
+   ],
+   "to": [
+    545,
+    690,
+    1230
+   ],
+   "glow": true,
+   "ease": true,
+   "text": [
+    "Eyes red, standing tall.",
+    [
+     "IT WAS",
+     "MY MAMA."
+    ]
+   ]
+  },
+  {
+   "at": 9.88,
+   "end": 13.3,
+   "image": "scene",
+   "view": [
+    560,
+    600,
+    1320
+   ],
+   "to": [
+    610,
+    420,
+    1500
+   ],
+   "ease": true,
+   "text": [
+    "Even Death",
+    [
+     "TIPPED",
+     "HIS HAT."
+    ]
+   ]
+  }
+ ],
+ "out": "/home/claude/s27/raw/S01_take_a_number.mp4"
+}
