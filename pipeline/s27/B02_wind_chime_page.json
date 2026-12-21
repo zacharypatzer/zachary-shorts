@@ -1,0 +1,106 @@
+{
+ "dur": 16.2,
+ "audio": "/home/claude/s27/b2.wav",
+ "out": "/home/claude/s27/raw/B02p.mp4",
+ "cover": 2,
+ "size": 90,
+ "lead": 130,
+ "head": [
+  "Things Break. People Rebuild.",
+  "The Second Growth"
+ ],
+ "cont": [
+  1,
+  1
+ ],
+ "pages": [
+  [
+   "There’s a row of houses that backs up to the park, and somebody on that row has a wind chime. A breeze came across the soccer field, and it rang. {1|He flinched like somebody had pressed on a bruise.}",
+   "{2|“Not a fan of wind chimes?”}",
+   "{3|“My wife was.”} He kept his eyes on the houses. {4|“She hung one on our back porch the year we bought the place. Thirty-one years.} It came down in that windstorm last month. The cord rotted through. It’s sitting in a shoebox in my garage.”",
+   "“She pick it out?”",
+   "“At a craft fair in Oregon. I told her it cost too much. She told me I’d thank her someday.” He smiled a little. “I did, too. Most mornings, drinking coffee on that porch.”",
+   "“When did you lose her?”",
+   "“Seven months ago. How did you know?”",
+   "“You said hung. Not hangs.”"
+  ],
+  [
+   "He nodded slowly.",
+   "“Here’s the stupid part,” he said. “When it fell, I was relieved. I’d been thinking about taking it down for months. Every time the wind blew, I’d hear it and look for her. {5|Then the storm took it down, and it got so quiet, and the quiet was worse.} I bought new cord to restring it. The cord’s sitting right next to the shoebox. I can’t make myself open the lid.”",
+   "“That’s not stupid. That’s the whole thing, right there.”",
+   "“What whole thing?”",
+   "“You can’t live with the sound, and you can’t live without it.”",
+   "He looked down at his hands. “My kids think I should start clearing out her stuff. Her coat’s still on the hook by the door."
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.6,
+   0.25
+  ],
+  "2": [
+   2.55,
+   3.3
+  ],
+  "3": [
+   4.3,
+   4.9
+  ],
+  "4": [
+   6.1,
+   8.3
+  ],
+  "5": [
+   9.3,
+   11.7
+  ]
+ },
+ "gusts": [
+  [
+   -1.6,
+   2.2,
+   1.0
+  ],
+  [
+   0.6,
+   1.5,
+   0.9
+  ],
+  [
+   2.6,
+   0.8,
+   0.7
+  ],
+  [
+   8.9,
+   2.4,
+   0.8
+  ]
+ ],
+ "fall": 9.75,
+ "end": 13.1,
+ "close": [
+  [
+   300,
+   "Twenty honest conversations",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "at a picnic table.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "sharp": 350
+}

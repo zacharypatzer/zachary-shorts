@@ -44,6 +44,12 @@ Read this before making, changing or scheduling ANY Short. It replaces the old q
 11. **Schedule** in Metricool with the raw GitHub links (same fields as the posts already there), check it shows PENDING, put the old post in that spot to draft, and update `s27/sched_log.tsv`.
 12. `python3 pipeline/scripts/new_short_check.py --audit` must say OK.
 
+## Look: no cartoon or crayon art (Zachary's note, Dec 21, 2026)
+He said the fake-looking art and crayon work make the book Shorts feel cheap, so people won't take the books seriously.
+- **Books:** no drawings, cartoons or app-style screens. Sample of the serious look: `scripts/scene_page.py` (config `s27/B02_wind_chime_page.json`): a close-up of a printed page in real light, the exact book text, one slow glide, then the real cover on a dark table. Waiting on his OK before it replaces B01, B02 and B03, which are still scheduled.
+- Every sentence on the page is checked word for word against the book file. Each book Short needs its own light or shadow idea, so they don't all look alike.
+- **Songs:** S10 People Rebuild (drawn kitchen) has the same weakness.
+
 ## Quality list (from his own notes)
 - Starts right away: no quiet gap, no leftover word.
 - No jumps: one uncut stretch of the song, one smooth camera move, no hard cuts.
