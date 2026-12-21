@@ -15,6 +15,7 @@ def words(im, t, C, top=None):
     """im: BGR float; top: optional (text, colour) row above the words (clock, counter)"""
     fr = Image.fromarray(np.clip(im, 0, 255).astype(np.uint8)[..., ::-1]); d = ImageDraw.Draw(fr); ACC = C['accent']
     tag = [g for g in C['tags'] if g[0] <= t][-1][1]; f_ = font(36); w_ = d.textlength(tag, font=f_)
+    if w_ > 960: f_ = font(int(36 * 960 / w_)); w_ = d.textlength(tag, font=f_)      # long song titles
     d.rounded_rectangle([W / 2 - w_ / 2 - 26, 178, W / 2 + w_ / 2 + 26, 240], 31, fill=(0, 0, 0), outline=ACC, width=3)
     d.text((W / 2, 209), tag, font=f_, fill='#fff', anchor='mm')
     c = [c for c in C['cards'] if c['at'] <= t][-1]; y = 276
