@@ -12,7 +12,7 @@ if '--look' in sys.argv:
     print('v',[(round(t,2),db(t,t+.1)) for t in np.arange(34.6,36.3,.1)]);print('b',[(round(t,2),db(t,t+.1)) for t in np.arange(200,201.7,.1)])
     print('end',[(round(t,2),db(t,t+.1)) for t in np.arange(206,208.2,.1)]);print('start',[(round(t,2),db(t,t+.05)) for t in np.arange(26.6,27.1,.05)])
     print('lv',db(29,35),db(201.3,206.5)); sys.exit()
-A,C1,SH,E=26.84,35.78,201.46-35.96,207.05        # SH: song time jump, so "And" lands on the same beat
+A,C1,SH,E=28.98,35.78,201.46-35.96,207.35        # SH: song time jump, so "And" lands on the same beat
 n=int(.18*sr);i=lambda t:int(round(t*sr));g=10**((db(29,35)-db(201.3,206.5))/20*.6)
 p1=x[i(A):i(C1)+n//2].copy();p2=x[i(C1+SH)-n//2:i(E)].copy()*g
 w=np.linspace(0,np.pi/2,n)[:,None];y=np.vstack([p1[:-n],p1[-n:]*np.cos(w)+p2[:n]*np.sin(w),p2[n:]])

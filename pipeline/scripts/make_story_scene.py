@@ -69,6 +69,43 @@ def grade(im, warm):                   # cold blue steel <-> real warm colour
     cold = g * COLD * .85 + im * .15
     return cold * (1 - warm) + im * WARM * warm
 
+def cap(a, lo, hi):                    # roll bright areas off without losing their colour
+    mx = a.max(2, keepdims=True); return a * np.where(mx > lo, (lo + (hi - lo) * (1 - np.exp(-(mx - lo) / (hi - lo)))) / np.maximum(mx, 1), 1)
+def flame_state(t):
+    """x, y of the flame's heart, brightness (flickers), reach (grows with the swell)"""
+    m = C['match']; p = min(max((t - m['t0']) / (m['t1'] - m['t0']), 0), 1); y = m['top'] + (m['bottom'] - m['top']) * p
+    fl = 1 + .05 * np.sin(t * 11.3) + .04 * np.sin(t * 17.9 + 1) + .03 * np.sin(t * 29 + 2); sw = float(key(m['swell'], t)[0])
+    return m['x'] + m['lean'] * (y - m['top']), y, fl * (.8 + .35 * (sw - 1)), sw
+def draw_match(im, t, fire):
+    """a real-looking match in front of him: wood, black curled burnt part, layered flame"""
+    m = C['match']; x, y, br, sw = fire; X = lambda q: m['x'] + m['lean'] * (q - m['top']); w = 19
+    L = np.zeros((H, W, 3), np.float32); A_ = np.zeros((H, W), np.uint8)
+    cv2.fillPoly(A_, [np.int32(np.array([[X(y) - w, y], [X(y) + w, y], [X(H) + w + 3, H], [X(H) - w - 3, H]]) * 16)], 255, cv2.LINE_AA, 4)
+    x0, x1 = int(min(X(y), X(H))) - 40, int(max(X(y), X(H))) + 40; yr = np.arange(H, dtype=np.float32)[:, None]; xr = np.arange(x0, x1, dtype=np.float32)[None, :]
+    u = (xr - (m['x'] + m['lean'] * (yr - m['top']))) / w                       # across the stick, -1..1
+    glow = np.exp(-np.clip(yr - y, 0, None) / 330) * br * .95 + .2; scorch = np.clip((yr - y - 4) / 70, .12, 1)
+    grain = 1 + .07 * np.sin(u * 9 + yr * .013) + .05 * np.sin(u * 23 + yr * .031)
+    L[:, x0:x1] = (np.array([92, 158, 232], np.float32) * (glow * scorch * grain * (1 - .42 * np.clip(u + .25, 0, 1) ** 1.5))[..., None])
+    k = A_[..., None].astype(np.float32) / 255; im[:] = im * (1 - k) + L * k
+    n_ = int(min(y - m['top'], 190) / 9)                                         # burnt part: thin, black, curling over
+    if n_ > 1:
+        pts = [(X(y) + 34 * (i / 21) ** 2.2, y - i * 9 + 10 * (i / 21) ** 3) for i in range(n_ + 1)]
+        for i in range(n_):
+            r_ = 10 - 3.5 * i / 21; h_ = max(0, 1 - i / 5); c = (10 + 4 * h_, 14 + 22 * h_, 20 + 70 * h_)
+            cv2.line(im, tuple(int(v * 16) for v in pts[i]), tuple(int(v * 16) for v in pts[i + 1]), c, int(r_ * 2), cv2.LINE_AA, 4)
+    elif True: cv2.ellipse(im, (int(X(y)), int(y - 4)), (20, 28), 0, 0, 360, (24, 30, 92), -1, cv2.LINE_AA)
+    fh, fw = int(285 * (.82 + .25 * sw)), 62 * (.85 + .2 * sw)                    # flame
+    gx, gy = np.meshgrid(np.arange(-150, 150, dtype=np.float32), np.arange(-fh, 46, dtype=np.float32)); v = np.clip((40 - gy) / (fh + 40), 0, 1)
+    off = v ** 1.6 * (16 * np.sin(t * 7.3 - v * 4) + 9 * np.sin(t * 12.7 - v * 7)); wd = fw * 1.9 * v ** .55 * (1 - v) ** .8 + .01
+    d = np.abs(gx - off) / wd; a = np.clip((1 - d) / .55, 0, 1); a = a * a * (3 - 2 * a) * np.clip(v / .06, 0, 1)
+    core = np.clip((1 - d * 1.5) / .8, 0, 1) * np.clip(1.25 - v, 0, 1); low = np.exp(-((v - .06) / .09) ** 2)
+    core = core ** .7; col = np.array([18, 112, 255], np.float32) * (1 - core[..., None]) + np.array([205, 246, 255], np.float32) * core[..., None]
+    a = a * (1 - .62 * low); col = col * (1 - low[..., None] * .6) + np.array([190, 95, 40], np.float32) * low[..., None] * .6
+    ix, iy = int(X(y)), int(y); xa, xb = max(0, ix - 150), min(W, ix + 150); ya, yb = max(0, iy - fh), min(H, iy + 46)
+    sl = (slice(ya - iy + fh, yb - iy + fh), slice(xa - ix + 150, xb - ix + 150)); a = (a[sl] * .96)[..., None]
+    im[ya:yb, xa:xb] = im[ya:yb, xa:xb] * (1 - a) + col[sl] * a
+    im += blob(ix, iy - fh * .4, 120 * sw) * np.array([16, 62, 125], np.float32) * br
+
 def picture(t):
     s, cx, ey = key(C['camera'], t); warm, light = key(C['light'], t)
     for b in C['punch']:               # small zoom punch on each beat change
@@ -79,8 +116,10 @@ def picture(t):
     M2 = M.copy(); M2[0, 2] += t * 16; M2[1, 2] -= t * 26
     fog = cv2.warpAffine(smoke, M2, (W, H), borderMode=cv2.BORDER_REFLECT)[..., None]
     b = grade(b * (.55 + .9 * fog), warm)
-    st = key(C['shadow'], t)
-    if not GLOW: b += blob(st[0] - 30, st[1] - 190 * st[2], 420) * np.array([150, 128, 104] if warm < .5 else [80, 140, 205], np.float32) * (.75 * (.6 + .6 * fog)) * min(1, st[7] + .25)
+    st = key(C['shadow'], t) if 'shadow' in C else [0] * 9
+    fire = flame_state(t) if 'match' in C else None
+    if fire: b = b * .30 + b * blob(fire[0], fire[1], 520 * fire[3]) * np.array([.5, 1.0, 1.55], np.float32) * 1.5 * fire[2] + blob(fire[0], fire[1], 230 * fire[3]) * np.array([14, 58, 120], np.float32) * fire[2]
+    if not GLOW and 'shadow' in C: b += blob(st[0] - 30, st[1] - 190 * st[2], 420) * np.array([150, 128, 104] if warm < .5 else [80, 140, 205], np.float32) * (.75 * (.6 + .6 * fog)) * min(1, st[7] + .25)
     if light > 0: b += blob(-60 if LX < 0 else W + 60, 900, 620) * np.array([70, 150, 245], np.float32) * light
     if st[7] > .01:
         a = shadow(st)
@@ -101,8 +140,13 @@ def picture(t):
     dark, eyes = key(C['relight'], t)  # face falls into shadow, eyes stay lit
     lit = np.exp(-(((np.arange(W, dtype=np.float32)[None, :] - cx) / (265 * s)) ** 4 + ((np.arange(H, dtype=np.float32)[:, None] - ey) / (92 * s)) ** 4))[..., None]
     fc *= (1 - dark) + dark * lit * eyes
+    if fire:                           # the match is the only light: warm on the near side, cold and dim on the far side
+        L = blob(fire[0] - 120, fire[1], 470 * fire[3]); real = cv2.warpAffine(face, P, (W, H), flags=cv2.INTER_CUBIC).astype(np.float32)
+        fc = fc * (1 - .75 * L) + real * np.array([.62, 1.0, 1.32], np.float32) * L * 1.45 * fire[2]
     if light > 0: fc *= 1 + light * .55 * np.clip(1 - (LX * -1 * (np.arange(W, dtype=np.float32)[None, :, None] - cx) + 330 * s) / (420 * s), 0, 1) * np.array([.75, 1, 1.25], np.float32)
+    if fire: b = cap(b, 80, 150); fc = cap(fc, 150, 222)
     im = b * (1 - m) + fc * m
+    if fire: draw_match(im, t, fire)
     return im * (1 - topshade) * (1 - botshade)
 
 FB = '/usr/share/fonts/opentype/inter/Inter-Black.otf'; fc_ = {}
@@ -122,7 +166,7 @@ def words(im, t):
     y = 276
     if C.get('timer'):                 # a real countdown: starts when they start talking, hits 0:00 on the last word
         a_, b_, z = C['timer']; left = int(np.ceil(min(b_ - a_, max(0, b_ - t)) - 1e-6))
-        if t >= a_:
+        if t >= a_ and not c[-1].get('notimer'):
             tx = f"0:{left:02d}"; d.text((W / 2, y + 44), tx, font=font(92), fill=ACC if left > 3 else '#ffffff', anchor='mm', stroke_width=9, stroke_fill=(0, 0, 0)); y += 108
     for r in c[-1]['rows']:
         z = r['z']; f_ = font(z); x = W / 2 - d.textlength(' '.join(q[0] for q in r['w']), font=f_) / 2
@@ -136,7 +180,7 @@ def words(im, t):
     return fr
 def frame(t):
     im = picture(t)
-    if t > T - .3: k = sm((t - T + .3) / .3); im = im * (1 - k) + picture(0) * k
+    if t > T - .3 and 'match' not in C: k = sm((t - T + .3) / .3); im = im * (1 - k) + picture(0) * k
     return words(im, t)
 if '--stills' in sys.argv:
     for i, q in enumerate(sys.argv[sys.argv.index('--stills') + 1:]): frame(float(q)).save(f"{C['out'][:-4]}_{i:02d}.jpg", quality=90)
