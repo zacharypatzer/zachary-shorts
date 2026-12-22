@@ -22,3 +22,9 @@ def smoke(shape, x, y, t, tall, wide, seed=0, rise=95., curl=1.0):   # soft wisp
     for i in range(3):
         c = x + wide * u ** .8 * curl * (np.sin(u * 5.2 - t * rise / tall * 5.2 + seed + i * 2.1) * .8 + .5 * np.sin(u * 11 - t * rise / tall * 11 + i * 1.3 + seed)); s = 3 + wide * (.10 + .42 * u); out = out + np.exp(-((xx - c) / s) ** 2) * (.55 + .45 * np.sin(u * 7 - t * 1.7 + i * 2 + seed))
     out = out * np.clip(u / .05, 0, 1) * (1 - u) ** 1.5 * (yy < y); return cv2.resize(np.maximum(out, 0).astype(f32) / 2, (w, h))[..., None]
+def shape916(pts, r, h, soft=1.0): m = np.zeros((h, BW), np.uint8); cv2.fillPoly(m, [np.int32(np.array(pts) * r * 16)], 255, cv2.LINE_AA, 4); return cv2.GaussianBlur(m.astype(f32) / 255, (0, 0), soft)[..., None]
+def on_screen(im, ui, quad, r, power=1.0):      # light up a phone in the photo: ui = RGB picture, quad = the glass corners TL TR BR BL
+    h, w = ui.shape[:2]; M = cv2.getPerspectiveTransform(f32([[0, 0], [w, 0], [w, h], [0, h]]), f32(np.array(quad) * r)); s = cv2.GaussianBlur(ui, (0, 0), 1.0); L = cv2.warpPerspective((s[..., 2::-1].astype(f32) / 255) ** 2.2, M, (im.shape[1], im.shape[0]), flags=cv2.INTER_AREA)
+    m = Image.new('L', (w, h), 0); ImageDraw.Draw(m).rounded_rectangle([w * .025, h * .012, w * .975, h * .988], int(w * .11), fill=255); a = cv2.warpPerspective(np.asarray(m).astype(f32) / 255, M, (im.shape[1], im.shape[0]), flags=cv2.INTER_AREA)[..., None]
+    b = cv2.resize(cv2.GaussianBlur(cv2.resize(L * a, (BW // 8, im.shape[0] // 8), interpolation=cv2.INTER_AREA), (0, 0), 5), (im.shape[1], im.shape[0])); return im + (L * a * 1.35 + b * .55) * power
+def spill(shape, x, y, reach, r, sx=1.0, sy=1.0): yy, xx = np.mgrid[0:shape[0], 0:shape[1]].astype(f32) / r; return 1 / (1 + (((xx - x) / sx) ** 2 + ((yy - y) / sy) ** 2) / reach ** 2)[..., None]
