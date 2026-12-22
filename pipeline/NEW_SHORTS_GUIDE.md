@@ -52,14 +52,15 @@ He said the fake-looking art and crayon work make the book Shorts feel cheap, so
 - **Songs:** same standard. Real materials and light (wall, paper, sun, metal) instead of flat drawings: the best example is `scripts/scene_glasses.py` (People Rebuild), a real 3D render from `scripts/render3d/` with light that changes frame by frame.
 - **The picture must SHOW what the hook says.** Zachary called the painted-wall version the weakest: the hook was about supper at the sink and the picture was just a wall. If the picture doesn't tell the story with the words covered up, pick a stronger moment in the song instead of polishing.
 - Scenes change through black, never with words ghosting over the cover.
-- The first versions of B01, B02, B03 and both early S10 versions (paint, wall) are still in `shorts/s27/` but are retired. Don't schedule them.
+- The first versions of B01, B02, B03 and the three early S10 versions (paint, wall, 3D glasses) are still in `shorts/s27/` but are retired. Don't schedule them.
 
-## Next step up: photo-real pictures (being tested Dec 21, 2026)
-Zachary said the 3D glasses version still looks a bit fake. Objects built in code are too clean, so start from a photo-quality picture and add only light, shadows, movement and words.
-- Best source: a real photo he takes on his phone. Second: a photo-style still made with the Canva connection (`generate-image`, PORTRAIT_9_16, no people, no text; ask for wear, dust, crumbs, "documentary photograph").
-- First test picture: Canva media id `MAHeaDxeVrs` (worn glasses, dark phone, coffee ring, 1536x2720). The shell can't download from canva.com unless he allows it in settings, so he saves the picture and attaches it in chat.
-- Still no AI people, AI video or b-roll. He rejected those.
-- The 3D glasses version stays scheduled (Jan 7, 3 PM) until the photo version replaces it.
+## Photo-real pictures (the best look so far, Dec 21, 2026)
+Zachary said the 3D glasses version still looked a bit fake. Objects built in code are too clean, so start from a photo-quality picture and add only light, shadows, a slow camera push, and words.
+- **How:** `scripts/scene_photo.py CFG.json` (example `s27/S10_people_rebuild_photo.json`, picture `assets/plates/glasses_table.jpg`). It needs the picture's horizon, table edge and phone-screen corners, measured in the picture's own pixels at width 1455.
+- **Picture source:** best is a real photo he takes. Otherwise Canva `generate-image` (PORTRAIT_9_16; ask for "real documentary photograph", wear, dust, scratches, dark blurred top third for words, no people, no text, no logos). One picture per Short; his free Canva credits are limited.
+- **Getting the picture:** Claude can make it in Canva, but the shell can't download from canva.com, and there's no allowed-websites setting in his phone app. Give him the Canva link; he downloads it and attaches it in chat.
+- Keep files under 30 MiB (film grain makes them big: `-crf 21.5 -maxrate 14M`).
+- No AI people, AI video or b-roll. He rejected those.
 
 ## Quality list (from his own notes)
 - Starts right away: no quiet gap, no leftover word.
