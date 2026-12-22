@@ -16,9 +16,9 @@ Lyrics below are from songs/<slug>/lyrics.txt. Hooks are first ideas: score seve
 | 10 | footprints_of_gold | "Every little kindness leaves a step that glows" | shoe prints on a path at dusk | Who left footprints on you? | prints fill with gold one by one | picture in assets/plates/, not built yet |
 | 11 | say_it_like_a_kid_would | "Holiday dinner with an empty chair" | dinner table, one empty chair | Nobody would say his name | warm light reaches the empty chair | picture in assets/plates/, not built yet |
 | 12 | if_we_can_we_do | "Some pass a pocket watch from an old man's hand" | open pocket watch on wood | What did your family hand down? | hands sweep, light moves across the wood | picture in assets/plates/, not built yet |
-| 13 | i_see_you | "half the hearts in every home are hurtin' and nobody knows it" | dark neighborhood street at 3 AM, every window dark | It's 3 AM. Who else is up? | windows light up one by one | asked |
-| 14 | hold_it_lightly | "You can't hold a river, you can only feel it run" | shallow river over stones, evening light | Try to hold this | water runs, light plays on it | asked |
-| 15 | embrace_every_scar | "It's a stamp in my passport from a place I didn't choose to go" | open blank booklet like a passport | Got a scar? It's a stamp | a stamp lands on the page | asked |
-| 16 | beautiful_anyway | "Remember the kitchen, the radio on" | old radio on a kitchen counter | What song was on in their kitchen? | dial lights up, gray room turns warm | asked |
-| 17 | im_good_for_it | "I watched those words float off like a kid's balloon" | red balloon tied to a fence | "I'll call you soon." | string slips, balloon floats off | asked |
-| 18 | givin_time_more_life | "My birthday came around" | small cake with unlit candles | Stop asking for more time | candles light one by one | asked |
+| 13 | i_see_you | "half the hearts in every home are hurtin' and nobody knows it" | dark neighborhood street at 3 AM, every window dark | It's 3 AM. Who else is up? | windows light up one by one | picture in assets/plates/, not built yet |
+| 14 | hold_it_lightly | "You can't hold a river, you can only feel it run" | shallow river over stones, evening light | Try to hold this | water runs, light plays on it | picture in assets/plates/, not built yet |
+| 15 | embrace_every_scar | "It's a stamp in my passport from a place I didn't choose to go" | open blank booklet like a passport | Got a scar? It's a stamp | a stamp lands on the page | picture in assets/plates/, not built yet |
+| 16 | beautiful_anyway | "Remember the kitchen, the radio on" | old radio on a kitchen counter | What song was on in their kitchen? | dial lights up, gray room turns warm | picture in assets/plates/, not built yet |
+| 17 | im_good_for_it | "I watched those words float off like a kid's balloon" | red balloon tied to a fence | "I'll call you soon." | string slips, balloon floats off | picture in assets/plates/, not built yet |
+| 18 | givin_time_more_life | "My birthday came around" | small cake with unlit candles | Stop asking for more time | candles light one by one | picture in assets/plates/, not built yet |
