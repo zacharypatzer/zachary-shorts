@@ -45,7 +45,7 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 | Weekly stats report | Scheduled task, Mondays 8:37 AM PT; writes `pipeline/stats/` (Resonance Tracker) | `pipeline/stats/README.md` | (runs on its own) |
 
 ### Next up
-1. **Keep building new-style Shorts**: finish week 1, then Jan 8-31, then February on, one week at a time. Check January's numbers around Jan 25 and lean toward what won. Remake the 3 saved Nobody Wore a Cape Shorts in the new style.
+1. **Keep building new-style Shorts**: finish week 1, then Jan 8-31, then February on, one week at a time. Planning day is the 18th of each month (scheduled task, 11:13 AM PT): check the numbers and lean toward what won. Remake the 3 saved Nobody Wore a Cape Shorts in the new style.
 2. **Full lyric videos after Jan 12**: nothing until he decides to add one (his call, Dec 21).
 3. Ask him about reposting the bell-ringing video. It beat everything about 10x, but on Nov 30 he chose not to repost it, so only bring it up again if the numbers call for it.
 
