@@ -36,7 +36,7 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 ### Scheduled and running
 | Project | Status | File | Say this to continue |
 |---|---|---|---|
-| **2027 Shorts, new style** | Running. From Jan 1: 2 a day at 9 AM + 3 PM (books Mon/Wed/Fri 3 PM). Jan 1-7: all 14 are new style. Jan 8-31 still on the old 3-a-day set and must be converted. | `pipeline/NEW_SHORTS_GUIDE.md`, `pipeline/s27/README.md` "What's left" | "keep building the new Shorts" |
+| **2027 Shorts, new style** | Running. From Jan 1: 2 a day at 9 AM + 3 PM (books Mon/Wed/Fri 3 PM). ALL of January (62 posts, Jan 1-31) is new style, checked in Metricool Dec 21, 2026. Nothing scheduled from Feb 1 on. | `pipeline/NEW_SHORTS_GUIDE.md`, `pipeline/s27/README.md` "What's left" | "keep building the new Shorts" |
 | Old 2027 January set (102 posts) | Being replaced one by one; replaced posts become drafts, never deleted | `pipeline/q27/README.md`, ids `q27/sched_log.tsv` | (don't build more of these) |
 | Full lyric videos to YouTube, 7 PM | Scheduled through Jan 12, 2027. After that, only when Zachary decides to add a new song. Don't refill the slot. | `pipeline/full_videos/STATUS.md`, `full_videos/sched_log.tsv` (Metricool is right if they differ) | "add a full song" |
 | Dec 2026 boost Shorts (Facebook limited till March) | DONE Dec 2: 40 extra quick-hook Shorts scheduled + checked Pending, 11 AM daily Dec 3-31 and 6:30 PM Dec 21-31, YouTube/TikTok/Instagram/Threads | `pipeline/qx/README.md`, ids `qx/sched_log.tsv` | "check the December boost numbers" |
@@ -45,7 +45,7 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 | Weekly stats report | Scheduled task, Mondays 8:37 AM PT; writes `pipeline/stats/` (Resonance Tracker) | `pipeline/stats/README.md` | (runs on its own) |
 
 ### Next up
-1. **Keep building new-style Shorts**: finish week 1, then Jan 8-31, then February on, one week at a time. Planning day is the 18th of each month (scheduled task, 11:13 AM PT): check the numbers and lean toward what won. Remake the 3 saved Nobody Wore a Cape Shorts in the new style.
+1. **Keep building new-style Shorts**: January is finished. February is next. Planning day is the 18th of each month (scheduled task, 11:13 AM PT): check the numbers and lean toward what won. Remake the 3 saved Nobody Wore a Cape Shorts in the new style.
 2. **Full lyric videos after Jan 12**: nothing until he decides to add one (his call, Dec 21).
 3. Ask him about reposting the bell-ringing video. It beat everything about 10x, but on Nov 30 he chose not to repost it, so only bring it up again if the numbers call for it.
 

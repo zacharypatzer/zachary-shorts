@@ -47,6 +47,6 @@ Zachary said the first sample was a strong improvement but needs far more intrig
 
 ## What's left (update this as you go)
 1. Week 1 is done: all 14 Shorts are new style (Dec 21). S07-S11 share `scripts/scene_kit.py`; their configs come from `s27/make_cfg_s07_s11.py`, which pulls word times straight from the song's timed lyrics (copy it for the next batch).
-2. Jan 8-31 is still the old 3-a-day schedule. Change it week by week to 9 AM + 3 PM.
-3. January has 13 book days; 3 new-style book Shorts are made.
+2. January is finished (Dec 21): 62 Shorts, 2 a day, all scheduled. Next is February.
+3. January has all 13 book Shorts (B01-B13). Each used its own light; the list is in NEW_SHORTS_GUIDE.md.
 4. Ideas not built yet: hallway lights and a night nurse's rounds (Floor of Shadows); "I'm fine" typed and erased on a phone; the screen dimming like a 2% battery (Two Percent); "I love you, and I'm proud of who you are" (Remember Me When I'm Gone, 201-207 s).
