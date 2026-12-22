@@ -138,7 +138,7 @@ if SC == 'rooster':
 if SC == 'bread':
     WIN = P([(945, 0), (1152, 0), (1152, 825), (915, 735)], 2.5); LMP = SP(10, 590, 230, 1.1, 1); TAB = P([(0, 760), (330, 760), (860, 1030), (1152, 1060), (1152, 2048), (0, 2048)], 12); beam = np.clip(1.15 - np.hypot((XI - 1100) / 1000, (YI - 1000) / 800), 0, 1)[..., None]; BRD = SP(460, 1300, 260, 1.4, .8); vy = np.clip(YI / 800, 0, 1)[..., None]
     def frame(t):
-        k = S(t, C['dawn']); fl = 1 + .08 * np.sin(t * 6.1) * np.sin(t * 2.2) + .03 * np.sin(t * 15); im = LIN * .95 + LMP * (LIN * 2 + .002) * WARM * fl * (1 - .5 * k) + BRD * LIN * f3(.2, .55, .9) * .6; st = smoke((bh, BW), 470 * R, 1290 * R, t, 560 * R, 90 * R, 1.0, rise=85) * .8 + smoke((bh, BW), 560 * R, 1330 * R, t, 480 * R, 80 * R, 4.0, rise=95) * .6
+        k = S(t, C['dawn']); fl = 1 + .08 * np.sin(t * 6.1) * np.sin(t * 2.2) + .03 * np.sin(t * 15); on = S(t, (.45, 1.25)) + .12 * np.exp(-((t - .38) / .07) ** 2); im = LIN * (.30 * f3(1.5, 1.15, .8) * (1 - on) + .95 * on) + on * LMP * (LIN * 2 + .002) * WARM * fl * (1 - .5 * k) + BRD * LIN * f3(.2, .55, .9) * .6 * on; st = (.35 + .65 * on) * smoke((bh, BW), 470 * R, 1290 * R, t, 560 * R, 90 * R, 1.0, rise=85) * .8 + smoke((bh, BW), 560 * R, 1330 * R, t, 480 * R, 80 * R, 4.0, rise=95) * .6
         im = im + st * f3(.13, .145, .16) * (1 + .8 * k); sky = f3(.30, .42, .62) * (1 - vy) + f3(.22, .62, 1.15) * vy; return im * (1 - WIN * k * .75) + k * (WIN * sky * (.10 + .62 * np.clip((LG - .003) * 60, 0, 1)) + TAB * beam ** 1.5 * (LIN * 4.0 + .002) * SUN * .9 + (1 - TAB) * (1 - WIN) * SP(1000, 500, 260, 1, 1.4) * (LIN * 4 + .003) * SUN * .8)
     FIN.update(gain=1.55, push=(.04, .055), dy=0)
 
