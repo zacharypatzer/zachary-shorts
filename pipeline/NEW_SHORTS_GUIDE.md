@@ -54,6 +54,13 @@ He said the fake-looking art and crayon work make the book Shorts feel cheap, so
 - Scenes change through black, never with words ghosting over the cover.
 - The first versions of B01, B02, B03 and both early S10 versions (paint, wall) are still in `shorts/s27/` but are retired. Don't schedule them.
 
+## Next step up: photo-real pictures (being tested Dec 21, 2026)
+Zachary said the 3D glasses version still looks a bit fake. Objects built in code are too clean, so start from a photo-quality picture and add only light, shadows, movement and words.
+- Best source: a real photo he takes on his phone. Second: a photo-style still made with the Canva connection (`generate-image`, PORTRAIT_9_16, no people, no text; ask for wear, dust, crumbs, "documentary photograph").
+- First test picture: Canva media id `MAHeaDxeVrs` (worn glasses, dark phone, coffee ring, 1536x2720). The shell can't download from canva.com unless he allows it in settings, so he saves the picture and attaches it in chat.
+- Still no AI people, AI video or b-roll. He rejected those.
+- The 3D glasses version stays scheduled (Jan 7, 3 PM) until the photo version replaces it.
+
 ## Quality list (from his own notes)
 - Starts right away: no quiet gap, no leftover word.
 - No jumps: one uncut stretch of the song, one smooth camera move, no hard cuts.
