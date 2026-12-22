@@ -1,0 +1,165 @@
+{
+ "dur": 13.58,
+ "audio": "/home/claude/s27/ba.wav",
+ "out": "/home/claude/s27/raw/S27ph.mp4",
+ "accent": "#ff9d6b",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   10.2,
+   "BEAUTIFUL ANYWAY  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 100,
+     "w": [
+      [
+       "What song was on",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 180,
+     "w": [
+      [
+       "IN THEIR",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 180,
+     "w": [
+      [
+       "KITCHEN?",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3.68,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 100,
+     "w": [
+      [
+       "the",
+       3.76
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "RADIO",
+       4.0
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 200,
+     "w": [
+      [
+       "ON",
+       5.09
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7.36,
+   "rows": [
+    {
+     "c": "#ff9d6b",
+     "max": 170,
+     "w": [
+      [
+       "DANCING",
+       7.44
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 170,
+     "w": [
+      [
+       "IN",
+       8.4
+      ],
+      [
+       "SOCKS",
+       8.64
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 9.92,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "to",
+       10.0
+      ],
+      [
+       "a",
+       10.32
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 140,
+     "w": [
+      [
+       "HALF-REMEMBERED",
+       10.56
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 200,
+     "w": [
+      [
+       "SONG",
+       12.24
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "on": 0.55,
+ "color": [
+  0.8,
+  4.6
+ ],
+ "sun": [
+  7.0,
+  11.0
+ ]
+}
