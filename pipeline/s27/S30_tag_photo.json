@@ -1,0 +1,203 @@
+{
+ "scene": "tag",
+ "dur": 13.72,
+ "audio": "/home/claude/s27/im_fine.wav",
+ "out": "/home/claude/s27/raw/S30ph.mp4",
+ "accent": "#8fd0ff",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   10.52,
+   "I’M FINE  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "What does your",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 190,
+     "w": [
+      [
+       "NAME TAG",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 190,
+     "w": [
+      [
+       "REALLY SAY?",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 2.84,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 104,
+     "w": [
+      [
+       "Two words",
+       0.01
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 190,
+     "w": [
+      [
+       "TO",
+       2.92
+      ],
+      [
+       "HIDE",
+       3.16
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 190,
+     "w": [
+      [
+       "BEHIND",
+       3.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6.92,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Say",
+       7.0
+      ],
+      [
+       "’em",
+       7.32
+      ],
+      [
+       "quick",
+       7.56
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "and",
+       8.68
+      ],
+      [
+       "say",
+       8.76
+      ],
+      [
+       "’em",
+       9.08
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 190,
+     "w": [
+      [
+       "SMILIN’",
+       9.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 10.52,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "So",
+       10.6
+      ],
+      [
+       "nobody",
+       10.92
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 190,
+     "w": [
+      [
+       "ASKS",
+       11.64
+      ],
+      [
+       "A",
+       12.04
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 190,
+     "w": [
+      [
+       "SECOND",
+       12.44
+      ],
+      [
+       "TIME",
+       13.08
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "write": [
+  0.35,
+  1.5
+ ],
+ "cross": [
+  8.0,
+  8.5
+ ],
+ "truth": [
+  10.4,
+  12.4
+ ]
+}

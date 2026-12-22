@@ -1,0 +1,355 @@
+{
+ "scene": "cans",
+ "dur": 13.28,
+ "audio": "/home/claude/s27/straight_from_my_page.wav",
+ "out": "/home/claude/s27/raw/S33ph.mp4",
+ "accent": "#7fe6d8",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   7.8,
+   "STRAIGHT FROM MY PAGE  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Who’s telling",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "YOUR STORY?",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 2.52,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Play",
+       2.6
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "TELEPHONE",
+       2.84
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "with",
+       3.56
+      ],
+      [
+       "it",
+       3.72
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3.88,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "It’s",
+       3.96
+      ],
+      [
+       "wrong",
+       4.2
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "BY",
+       4.36
+      ],
+      [
+       "THE",
+       4.6
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "THIRD",
+       4.92
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 5.32,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Skip",
+       5.4
+      ],
+      [
+       "the",
+       5.72
+      ],
+      [
+       "middleman",
+       5.8
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "SEND",
+       6.52
+      ],
+      [
+       "’EM",
+       6.76
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "STRAIGHT",
+       6.92
+      ],
+      [
+       "TO",
+       7.16
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "my",
+       7.32
+      ],
+      [
+       "word",
+       7.48
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7.8,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Someone’s",
+       7.88
+      ],
+      [
+       "hurtin’",
+       8.28
+      ],
+      [
+       "tonight",
+       8.84
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Who",
+       9.32
+      ],
+      [
+       "needs",
+       9.48
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "THE",
+       9.72
+      ],
+      [
+       "TRUE",
+       9.8
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "VERSION",
+       10.12
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 10.44,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "And",
+       10.52
+      ],
+      [
+       "your",
+       10.68
+      ],
+      [
+       "share",
+       10.84
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "just",
+       11.08
+      ],
+      [
+       "might",
+       11.48
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "REACH",
+       11.96
+      ],
+      [
+       "THAT",
+       12.36
+      ]
+     ]
+    },
+    {
+     "c": "#7fe6d8",
+     "max": 190,
+     "w": [
+      [
+       "ONE",
+       12.52
+      ],
+      [
+       "PERSON",
+       12.76
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "says": [
+  [
+   0.3,
+   2.5,
+   [
+    "I bought a hat",
+    "he got a cat",
+    "he fought a bat"
+   ]
+  ],
+  [
+   2.7,
+   5.3,
+   [
+    "I took a walk",
+    "he had a talk",
+    "he stole a hawk"
+   ]
+  ],
+  [
+   6.4,
+   8.6,
+   [
+    "my own words",
+    "my own words",
+    "my own words"
+   ]
+  ],
+  [
+   9.4,
+   12.6,
+   [
+    "my own words",
+    "my own words",
+    "my own words"
+   ]
+  ]
+ ]
+}

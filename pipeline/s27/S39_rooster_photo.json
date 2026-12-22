@@ -1,0 +1,227 @@
+{
+ "scene": "rooster",
+ "dur": 14.0,
+ "audio": "/home/claude/s27/make_your_time_count.wav",
+ "out": "/home/claude/s27/raw/S39ph.mp4",
+ "accent": "#ff9d6b",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   10.37,
+   "MAKE YOUR TIME COUNT  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Who’s loud,",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "AND WHO",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "SHOWS UP?",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3.17,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 104,
+     "w": [
+      [
+       "Some folks are",
+       0.01
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "CROWING",
+       3.25
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "LOUD",
+       4.21
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "before",
+       5.01
+      ],
+      [
+       "the",
+       5.49
+      ],
+      [
+       "dawn",
+       5.73
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7.09,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "But",
+       7.17
+      ],
+      [
+       "the",
+       7.33
+      ],
+      [
+       "real",
+       7.65
+      ],
+      [
+       "ones",
+       7.97
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "ARE",
+       8.61
+      ],
+      [
+       "THE",
+       8.93
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "SUNRISE,",
+       9.17
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 10.37,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "they",
+       10.45
+      ],
+      [
+       "don’t",
+       10.61
+      ],
+      [
+       "crow,",
+       11.01
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "THEY",
+       11.97
+      ],
+      [
+       "JUST",
+       12.21
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "COME",
+       12.53
+      ],
+      [
+       "ON",
+       12.85
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "crow": [
+  [
+   0.3,
+   1.5
+  ],
+  [
+   2.1,
+   3.0
+  ],
+  [
+   3.3,
+   5.2
+  ]
+ ],
+ "sun": [
+  6.5,
+  13.5
+ ]
+}

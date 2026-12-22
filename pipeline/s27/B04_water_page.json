@@ -1,0 +1,82 @@
+{
+ "dur": 14.0,
+ "audio": "/home/claude/s27/B04.wav",
+ "out": "/home/claude/s27/raw/B04p.mp4",
+ "cover": 3,
+ "size": 90,
+ "lead": 130,
+ "page_h": 8200,
+ "sharp": 390,
+ "light": "water",
+ "table": "stone",
+ "head": [
+  "Figuring Things Out. Walk With Me.",
+  "Losing to a Water Bottle"
+ ],
+ "cont": [
+  0,
+  0
+ ],
+ "pages": [
+  [
+   "{1|The water bottle won.}",
+   "Nothing dramatic. I was in the kitchen trying to get the lid off the big water bottle that rides in my buggie’s cup holder, and {2|my hands, which don’t grip like they used to, just wouldn’t.} I tried a towel. I tried running it under hot water. I tried banging it on the counter. Nothing.",
+   "Here’s the funny part. The old me would’ve thrown that bottle across the room. {3|A guy who used to toss a sixty-pound kettlebell like a toy, beaten by a water bottle lid.} But standing there, I just started laughing. Because {4|I was still here to lose to a water bottle.} A few years ago, I wasn’t sure I’d be here for anything."
+  ],
+  [
+   "I was still grinning about it when I got to the roundabout. Somebody in a backyard nearby was smoking, like somebody usually is, and the smell drifted over the fence. And there was a guy sitting on the low wall there, elbows on his knees, staring at the pavement like it had insulted his mother.",
+   "“You look like you lost to a water bottle too,” I said.",
+   "He glanced up. Fifties. Work boots. Hands that had done real work. “Yeah? What’s your problem?”"
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.6,
+   0.4
+  ],
+  "2": [
+   2.3,
+   4.0
+  ],
+  "3": [
+   5.0,
+   7.3
+  ],
+  "4": [
+   8.3,
+   9.9
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 10.9,
+ "close": [
+  [
+   300,
+   "Twenty walks,",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "about a mile an hour.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "music": [
+  "island_time",
+  333.55,
+  347.55
+ ],
+ "chapter": 10
+}

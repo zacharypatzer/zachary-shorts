@@ -1,0 +1,91 @@
+{
+ "dur": 14.8,
+ "audio": "/home/claude/s27/B13.wav",
+ "out": "/home/claude/s27/raw/B13p.mp4",
+ "cover": 3,
+ "size": 90,
+ "lead": 130,
+ "page_h": 8200,
+ "sharp": 390,
+ "light": "fence",
+ "table": "stone",
+ "head": [
+  "Figuring Things Out. Walk With Me.",
+  "Somebody Slowed Down"
+ ],
+ "cont": [
+  0,
+  0
+ ],
+ "pages": [
+  [
+   "{1|“Does it suck?” he said finally. “Walking like that?”}",
+   "“Some days. Today’s not bad.”",
+   "“Oh.”",
+   "More walking. He had the board under his arm and kept spinning one wheel with his thumb.",
+   "“You’re not at school,” I said. Not a question.",
+   "“Nope.”",
+   "“Okay.”"
+  ],
+  [
+   "{2|“You need flames on this thing,”} he said.",
+   "“I’ve been told.”",
+   "“Like, real flames. Painted on. And a horn.”",
+   "“I keep saying I should get a bell.”",
+   "{3|“A bell is sad, dude.”}",
+   "“A bell would be classy.”",
+   "He shook his head at me like I was hopeless. The next time he came by, he had a sticker. {4|A little yellow happy face. He didn’t say anything. He just stuck it on the front of the buggie,} gave it a pat, and rode off.",
+   "It’s still there. Some days it’s doing more smiling than I am."
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.7,
+   0.9
+  ],
+  "2": [
+   2.8,
+   3.8
+  ],
+  "3": [
+   5.0,
+   5.9
+  ],
+  "4": [
+   7.4,
+   10.2
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 11.700000000000001,
+ "close": [
+  [
+   300,
+   "Twenty walks",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "with whoever falls into step.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "music": [
+  "say_thank_you_for_me",
+  154.4,
+  169.2
+ ],
+ "chapter": 11
+}

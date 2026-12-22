@@ -1,0 +1,83 @@
+{
+ "dur": 14.6,
+ "audio": "/home/claude/s27/B08.wav",
+ "out": "/home/claude/s27/raw/B08p.mp4",
+ "cover": 2,
+ "size": 90,
+ "lead": 130,
+ "page_h": 8200,
+ "sharp": 390,
+ "light": "swing",
+ "table": "dark",
+ "head": [
+  "Things Break. People Rebuild.",
+  "One Hello at a Time"
+ ],
+ "cont": [
+  0,
+  0
+ ],
+ "pages": [
+  [
+   "{1|“Is it weird that I’m a grown woman sitting on a swing?”}",
+   "“Not as weird as a grown man parking a buggie at a playground every day. I figure we’re even.”",
+   "She laughed and sat down. Mid-twenties, scrubs under a hoodie, the kind of tired that comes from a twelve-hour shift.",
+   "“I’m new,” she said. “Five months. {2|I moved here for a job at the hospital. I know exactly nobody.} I work three twelves, and on my days off I just drive around. Go to Target for no reason. Sit on swings, apparently.”",
+   "“Where’s home?”"
+  ],
+  [
+   "“About eight hundred miles that way.” She pointed without looking. {3|“My mom calls every night. That almost makes it worse.} {4|I hang up, and the apartment’s so quiet.”}",
+   "“Have you tried anything? Groups, apps, that kind of thing?”"
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.7,
+   0.9
+  ],
+  "2": [
+   2.7,
+   4.8
+  ],
+  "3": [
+   6.0,
+   7.8
+  ],
+  "4": [
+   8.5,
+   10.1
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 11.5,
+ "close": [
+  [
+   300,
+   "For anyone who moved",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "and knows nobody yet.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "music": [
+  "im_fine",
+  216.4,
+  231.0
+ ],
+ "chapter": 6
+}

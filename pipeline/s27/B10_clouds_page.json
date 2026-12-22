@@ -1,0 +1,89 @@
+{
+ "dur": 14.8,
+ "audio": "/home/claude/s27/B10.wav",
+ "out": "/home/claude/s27/raw/B10p.mp4",
+ "cover": 3,
+ "size": 90,
+ "lead": 130,
+ "page_h": 8200,
+ "sharp": 390,
+ "light": "clouds",
+ "table": "stone",
+ "head": [
+  "Figuring Things Out. Walk With Me.",
+  "Joy Without a Permission Slip"
+ ],
+ "cont": [
+  0,
+  0
+ ],
+ "pages": [
+  [
+   "“He is,” she said. Then, almost to herself: {1|“I haven’t laughed in a while.”}",
+   "“Rough stretch?”",
+   "She closed the book. “My husband has Parkinson’s. It’s gotten a lot worse this year. My daughter comes on Tuesdays so I can get out of the house for two hours. So here I am. Getting out of the house.” She held up the book. “I’ve been on the same page for three Tuesdays.”",
+   "“How are you doing? Not him. You.”",
+   "She looked at me like nobody had asked her that in a long time.",
+   "{2|“I feel guilty,” she said. “Right now. Sitting in the sun.} He’s home, he can barely hold a cup, and I’m out here in the breeze like everything’s fine. When I start to enjoy something, I feel like I’m betraying him.”"
+  ],
+  [
+   "“I try really hard not to feel guilty for enjoying any part of my life. Not one breeze. It’s one of the things I tell pretty much everybody I talk to, no matter what they’re going through. Find something you enjoy. Even if nobody else understands why you enjoy it. Hold on to it.”",
+   "“Even now? With everything?”",
+   "“Especially now. Here’s what I keep coming back to. {3|Me skipping the good day doesn’t give anybody else a better day.} {4|Me sitting in the dark doesn’t make it lighter for anybody.} It just means there’s one less person in the world having a good day.”"
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.4,
+   0.5
+  ],
+  "2": [
+   2.4,
+   4.3
+  ],
+  "3": [
+   5.6,
+   7.6
+  ],
+  "4": [
+   8.3,
+   10.1
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 11.700000000000001,
+ "close": [
+  [
+   300,
+   "For the one who takes care",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "of everybody else.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "music": [
+  "pray_for_somebody_else",
+  119.6,
+  134.4
+ ],
+ "chapter": 7,
+ "sunout": [
+  5.4,
+  10.0
+ ]
+}

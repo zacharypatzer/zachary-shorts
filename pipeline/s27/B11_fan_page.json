@@ -1,0 +1,81 @@
+{
+ "dur": 14.2,
+ "audio": "/home/claude/s27/B11.wav",
+ "out": "/home/claude/s27/raw/B11p.mp4",
+ "cover": 2,
+ "size": 90,
+ "lead": 130,
+ "page_h": 8200,
+ "sharp": 390,
+ "light": "fan",
+ "table": "dark",
+ "head": [
+  "Things Break. People Rebuild.",
+  "A Foot Higher"
+ ],
+ "cont": [
+  0,
+  0
+ ],
+ "pages": [
+  [
+   "“I passed out at work last Thursday. In the middle of a meeting. {1|I thought I was having a heart attack.} Chest tight, couldn’t breathe, arm tingling. They took me in an ambulance. The school had to call my husband off a job site to get the kids.” She pressed her lips together. “It wasn’t my heart. The ER doctor called it a panic attack on top of exhaustion. {2|He asked me when I’d last slept eight hours, and I laughed at him. Out loud. In the ER.”}",
+   "{3|“When was it?”}",
+   "{4|“I honestly couldn’t tell him.”}"
+  ],
+  [
+   "“I run the office at a dental practice,” she said. “Three dentists, eleven staff, one of me. My dad moved in with us in the spring, after his stroke, so I do all his appointments. Two kids in two different schools. And I’m the one everybody calls. For everything.” She shrugged. “I’m good at it. That’s the problem. I’m really good at it.”",
+   "“Sounds like somebody I used to be,” I said."
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.4,
+   0.6
+  ],
+  "2": [
+   2.6,
+   5.4
+  ],
+  "3": [
+   6.9,
+   7.3
+  ],
+  "4": [
+   8.3,
+   9.4
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 11.1,
+ "close": [
+  [
+   300,
+   "A picnic table,",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "and somebody who’ll listen.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "music": [
+  "living_in_the_echo",
+  222.4,
+  236.6
+ ],
+ "chapter": 12
+}

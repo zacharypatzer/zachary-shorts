@@ -1,0 +1,79 @@
+{
+ "dur": 14.8,
+ "audio": "/home/claude/s27/B09.wav",
+ "out": "/home/claude/s27/raw/B09p.mp4",
+ "cover": 1,
+ "size": 90,
+ "lead": 130,
+ "page_h": 8200,
+ "sharp": 390,
+ "light": "pendant",
+ "table": "linen",
+ "head": [
+  "Real Life Happens. Real People Don’t.",
+  "All the Way There"
+ ],
+ "cont": [
+  0,
+  0
+ ],
+ "pages": [
+  [
+   "“Hey. So I did something tonight. {1|I put my phone in the other room.} I sat at the kitchen table and {2|listened to my daughter talk about her day for a whole hour} without looking at a screen once. No emails, no notifications. Just eye contact.”"
+  ],
+  [
+   "“Honestly? {3|At first my thumb kept twitching, like I was missing something.} But after about ten minutes, the whole room changed. She started opening up about stuff she’s scared of at school. Stuff she usually keeps locked up tight. It felt like I was really there for the first time in months. {4|Like I wasn’t a ghost sitting at my own table.”}",
+   "“That hour is the kind of wealth that doesn’t show up in a bank account. Long after the fancy stuff breaks down and money loses its value, what you put into people stays with them.”"
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.4,
+   0.5
+  ],
+  "2": [
+   2.2,
+   4.2
+  ],
+  "3": [
+   5.3,
+   7.2
+  ],
+  "4": [
+   8.6,
+   10.4
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 11.700000000000001,
+ "close": [
+  [
+   300,
+   "A book of phone calls",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "about being all the way there.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "music": [
+  "i_live_on_through_you",
+  316.6,
+  331.4
+ ],
+ "chapter": 16
+}

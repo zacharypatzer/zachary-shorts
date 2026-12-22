@@ -1,0 +1,205 @@
+{
+ "scene": "masks",
+ "dur": 14.3,
+ "audio": "/home/claude/s27/live_now_die_later.wav",
+ "out": "/home/claude/s27/raw/S32ph.mp4",
+ "accent": "#ffd27a",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   8.63,
+   "LIVE NOW, DIE LATER  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "What do these",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 190,
+     "w": [
+      [
+       "TWO MASKS",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 190,
+     "w": [
+      [
+       "SAY?",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3.35,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Smile",
+       3.43
+      ],
+      [
+       "now",
+       4.15
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "and",
+       4.55
+      ],
+      [
+       "cry",
+       4.87
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 190,
+     "w": [
+      [
+       "LATER",
+       5.59
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6.71,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "But",
+       6.79
+      ],
+      [
+       "the",
+       7.03
+      ],
+      [
+       "words",
+       7.19
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 190,
+     "w": [
+      [
+       "AIN’T",
+       7.83
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 190,
+     "w": [
+      [
+       "ON",
+       8.31
+      ],
+      [
+       "MINE",
+       8.55
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8.63,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Mine",
+       8.71
+      ],
+      [
+       "say",
+       9.51
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 190,
+     "w": [
+      [
+       "LIVE",
+       9.99
+      ],
+      [
+       "NOW,",
+       10.28
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 190,
+     "w": [
+      [
+       "DIE",
+       12.79
+      ],
+      [
+       "LATER",
+       13.59
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "left": [
+  0.2,
+  1.5
+ ],
+ "right": [
+  1.7,
+  3.0
+ ],
+ "keys": [
+  3.4,
+  4.5,
+  6.7,
+  9.9
+ ]
+}

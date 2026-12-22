@@ -1,0 +1,221 @@
+{
+ "scene": "rug",
+ "dur": 13.5,
+ "audio": "/home/claude/s27/pray_for_somebody_else.wav",
+ "out": "/home/claude/s27/raw/S47ph.mp4",
+ "accent": "#ffc46b",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   8.38,
+   "PRAY FOR SOMEBODY ELSE  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Who said",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ffc46b",
+     "max": 190,
+     "w": [
+      [
+       "YOUR NAME",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ffc46b",
+     "max": 190,
+     "w": [
+      [
+       "TONIGHT?",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 4.22,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 104,
+     "w": [
+      [
+       "Somebody’s",
+       0.01
+      ]
+     ]
+    },
+    {
+     "c": "#ffc46b",
+     "max": 190,
+     "w": [
+      [
+       "PRAYING",
+       4.3
+      ],
+      [
+       "FOR",
+       5.02
+      ]
+     ]
+    },
+    {
+     "c": "#ffc46b",
+     "max": 190,
+     "w": [
+      [
+       "A",
+       5.26
+      ],
+      [
+       "STRANGER",
+       5.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6.62,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "they",
+       6.7
+      ],
+      [
+       "never",
+       7.02
+      ]
+     ]
+    },
+    {
+     "c": "#ffc46b",
+     "max": 190,
+     "w": [
+      [
+       "MET",
+       7.34
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8.38,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "And",
+       8.46
+      ],
+      [
+       "that",
+       8.62
+      ]
+     ]
+    },
+    {
+     "c": "#ffc46b",
+     "max": 190,
+     "w": [
+      [
+       "STRANGER",
+       8.86
+      ]
+     ]
+    },
+    {
+     "c": "#ffc46b",
+     "max": 190,
+     "w": [
+      [
+       "IS",
+       9.66
+      ],
+      [
+       "YOU,",
+       9.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 9.98,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "you",
+       10.06
+      ],
+      [
+       "just",
+       11.18
+      ]
+     ]
+    },
+    {
+     "c": "#ffc46b",
+     "max": 190,
+     "w": [
+      [
+       "DON’T",
+       11.42
+      ],
+      [
+       "KNOW",
+       11.82
+      ],
+      [
+       "IT",
+       12.06
+      ]
+     ]
+    },
+    {
+     "c": "#ffc46b",
+     "max": 190,
+     "w": [
+      [
+       "YET",
+       12.38
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "far": [
+  0.3,
+  1.6
+ ],
+ "lamp": 9.55
+}

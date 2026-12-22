@@ -1,0 +1,88 @@
+{
+ "dur": 15.6,
+ "audio": "/home/claude/s27/B06.wav",
+ "out": "/home/claude/s27/raw/B06p.mp4",
+ "cover": 1,
+ "size": 90,
+ "lead": 130,
+ "page_h": 8200,
+ "sharp": 390,
+ "light": "traffic",
+ "table": "linen",
+ "head": [
+  "Real Life Happens. Real People Don’t.",
+  "The Steering-Wheel Redline"
+ ],
+ "cont": [
+  0,
+  0
+ ],
+ "pages": [
+  [
+   "“Honestly? Both. Right now it’s traffic. {1|I’m sitting here not moving, and my brain’s already off to the races.} Am I gonna be late? Is my boss gonna say something? {2|What if I lose this job? What happens to my kids then?} I hit snooze one time, and now I’m spiraling.”",
+   "{3|“Hold on. You went from the snooze button to unemployment in what, ten seconds?”}",
+   "He laughed, a short, tired laugh. “Maybe five.”",
+   "“Here’s what I want you to notice. Your boss hasn’t called. Rent isn’t due for three weeks. Nothing has happened yet, except in your chest, where you’ve already lost the whole war.”"
+  ],
+  [
+   "“It feels real, though. That’s the crazy part.”",
+   "“It is real. I’m not saying the panic is fake. I’m saying it’s aimed at the wrong target. {4|Your mind took one red brake light and built a whole disaster movie three months out.”}"
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.9,
+   0.9
+  ],
+  "2": [
+   2.6,
+   4.2
+  ],
+  "3": [
+   5.2,
+   7.2
+  ],
+  "4": [
+   8.4,
+   11.0
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 12.5,
+ "close": [
+  [
+   300,
+   "Twenty calls",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "you’ve probably made too.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "music": [
+  "i_live_on_through_you",
+  123.0,
+  138.6
+ ],
+ "chapter": 1,
+ "cars": [
+  0.2,
+  3.3,
+  6.4,
+  9.6
+ ]
+}

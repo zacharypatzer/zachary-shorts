@@ -1,0 +1,83 @@
+{
+ "dur": 14.2,
+ "audio": "/home/claude/s27/B12.wav",
+ "out": "/home/claude/s27/raw/B12p.mp4",
+ "cover": 1,
+ "size": 90,
+ "lead": 130,
+ "page_h": 8200,
+ "sharp": 390,
+ "light": "rain",
+ "table": "linen",
+ "head": [
+  "Real Life Happens. Real People Don’t.",
+  "The Night I Made the Call"
+ ],
+ "cont": [
+  0,
+  0
+ ],
+ "pages": [
+  [
+   "{1|This time, I was the one who dialed.}",
+   "It had been one of those days. By mid-morning my legs had turned that purple that means sit down and quit arguing. Then an ocular migraine rolled in, and I spent the afternoon flat on my back in a cool, dark room, just breathing. By evening the headache let go, but it took all my gas with it. And somewhere in there, {2|I’d missed three calls.} Three people reaching for somebody, and the somebody was in the dark.",
+   "So I called a buddy of mine. A guy I’d talked off a few ledges over the years.",
+   "He picked up on the second ring. “Well, this is new. You never call me. What’s wrong?”"
+  ],
+  [
+   "He was quiet a second. Then he laughed. Not mean. Just surprised.",
+   "{3|“Hold on. You? The guy who told me resting isn’t quitting?} {4|You’re lying there feeling guilty for resting?”}",
+   "“I know. I know.”"
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.5,
+   0.8
+  ],
+  "2": [
+   2.6,
+   3.4
+  ],
+  "3": [
+   5.0,
+   6.9
+  ],
+  "4": [
+   7.8,
+   9.4
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 11.1,
+ "close": [
+  [
+   300,
+   "Even the friend who answers",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "needs a friend who answers.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "music": [
+  "live_now_die_later",
+  345.0,
+  359.2
+ ],
+ "chapter": 18
+}

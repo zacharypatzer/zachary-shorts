@@ -1,0 +1,223 @@
+{
+ "scene": "tire",
+ "dur": 14.63,
+ "audio": "/home/claude/s27/accidental_motivation.wav",
+ "out": "/home/claude/s27/raw/S35ph.mp4",
+ "accent": "#ff9d6b",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   10.44,
+   "ACCIDENTAL MOTIVATION  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Flat tire.",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "GUESS WHO’S",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "WATCHING.",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3.8,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 104,
+     "w": [
+      [
+       "Some kid",
+       0.01
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "CARRYIN’",
+       3.88
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "SOMETHIN’",
+       4.68
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "that",
+       5.16
+      ],
+      [
+       "nobody",
+       5.64
+      ],
+      [
+       "knows",
+       6.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 6.92,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Sees",
+       7.0
+      ],
+      [
+       "you",
+       7.24
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "GRINNIN’",
+       7.4
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "through",
+       7.96
+      ],
+      [
+       "the",
+       8.12
+      ],
+      [
+       "grease",
+       8.36
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "and",
+       9.48
+      ],
+      [
+       "the",
+       9.64
+      ],
+      [
+       "grind",
+       9.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 10.44,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "Now",
+       10.52
+      ],
+      [
+       "you’re",
+       10.76
+      ],
+      [
+       "somebody’s",
+       11.08
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "ACCIDENTAL",
+       12.01
+      ]
+     ]
+    },
+    {
+     "c": "#ff9d6b",
+     "max": 190,
+     "w": [
+      [
+       "SIGN",
+       13.48
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "blink": [
+  0.3,
+  7.0
+ ],
+ "dawn": [
+  4.5,
+  12.5
+ ]
+}

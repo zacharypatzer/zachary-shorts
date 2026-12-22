@@ -1,0 +1,85 @@
+{
+ "dur": 14.7,
+ "audio": "/home/claude/s27/B05.wav",
+ "out": "/home/claude/s27/raw/B05p.mp4",
+ "cover": 2,
+ "size": 90,
+ "lead": 130,
+ "page_h": 8200,
+ "sharp": 390,
+ "light": "blinds",
+ "table": "dark",
+ "head": [
+  "Things Break. People Rebuild.",
+  "The Damage Assessment"
+ ],
+ "cont": [
+  0,
+  0
+ ],
+ "pages": [
+  [
+   "{1|“Got laid off Monday. Sixteen years.} They called four of us into a conference room, some lady from HR I’d never met read off a sheet, and they walked us out with a box. {2|My badge quit working before I made it to the parking lot.”}",
+   "“Bro. I’m sorry. What’d you do there?”",
+   "“Warehouse. I ran the floor.”",
+   "I sat back. “No way. I ran a warehouse for about sixteen years myself, before cancer changed my plans.”",
+   "He looked at me for real for the first time. “Seriously?”"
+  ],
+  [
+   "{3|“My wife doesn’t know yet. I’ve been putting this shirt on every morning,} leaving at seven, and driving around. {4|Yesterday I sat out here five hours.} Today I’m back.”",
+   "“So the park’s your alibi.”",
+   "“The park’s my alibi.”",
+   "“At least you can drive around,” I said. “My family drives my GTI now. I’ve got this buggie. Zero to three miles an hour in about a week.”"
+  ]
+ ],
+ "read": {
+  "1": [
+   -0.7,
+   0.5
+  ],
+  "2": [
+   2.6,
+   4.5
+  ],
+  "3": [
+   5.7,
+   8.2
+  ],
+  "4": [
+   9.2,
+   10.4
+  ]
+ },
+ "gusts": [],
+ "fall": 99,
+ "end": 11.6,
+ "close": [
+  [
+   300,
+   "He sat down at my table.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   384,
+   "This is what we said.",
+   64,
+   "italic",
+   "#f4ecd8"
+  ],
+  [
+   1700,
+   "Search Zachary Patzer on Amazon",
+   44,
+   "regular",
+   "#d9cfb8"
+  ]
+ ],
+ "music": [
+  "living_in_the_echo",
+  153.85,
+  168.55
+ ],
+ "chapter": 1
+}

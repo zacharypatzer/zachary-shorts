@@ -10,8 +10,8 @@ def cut(img, pts, grow=9):             # refine a rough outline to the real edge
     s = (np.clip(img, 0, 1) ** (1 / 2.2) * 255).astype(np.uint8); m = (poly(pts, .5) > .5).astype(np.uint8); k = np.ones((2 * grow + 1,) * 2, np.uint8); g = np.full(m.shape, cv2.GC_BGD, np.uint8); g[cv2.dilate(m, k) > 0] = cv2.GC_PR_BGD; g[m > 0] = cv2.GC_PR_FGD; g[cv2.erode(m, k) > 0] = cv2.GC_FGD
     cv2.grabCut(s, g, None, np.zeros((1, 65)), np.zeros((1, 65)), 4, cv2.GC_INIT_WITH_MASK); r = ((g == 1) | (g == 3)).astype(np.uint8); r = cv2.morphologyEx(cv2.morphologyEx(r, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)), cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)); return cv2.GaussianBlur(r.astype(f32), (0, 0), 1.0)
 YS = YG / H
-def finish(im, t, T, C, top=None, gain=1.28, push=(.028, .050), cy=.526, near0=.27, drift=6, shade=.85, dy=0):
-    im = im * (1 + .18 * im) / (1 + im * .55) * gain; im = 255 * np.clip(im, 0, 1) ** (1 / 2.2); u = t / T; near = np.clip((YS - near0) / (1 - near0), 0, 1); z = (W / BW) * (1.012 + push[0] * u + (push[1] * u + .004) * near)
+def finish(im, t, T, C, top=None, gain=1.28, push=(.028, .050), cy=.526, near0=.27, drift=6, shade=.85, dy=0, z0=1.012):
+    im = im * (1 + .18 * im) / (1 + im * .55) * gain; im = 255 * np.clip(im, 0, 1) ** (1 / 2.2); u = t / T; near = np.clip((YS - near0) / (1 - near0), 0, 1); z = (W / BW) * (z0 + push[0] * u + (push[1] * u + .004) * near)
     im = cv2.remap(im.astype(f32), ((XG - 540) / z + BW / 2 + (drift - 2 * drift * u) * (1 - near)).astype(f32), ((YG - 1010) / z + BH * cy + dy).astype(f32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
     im = im * (1 - SHADE * shade) + rng.normal(0, 2.0, (H, W, 1)).astype(f32) * (.6 + .4 * np.sin(np.pi * np.clip(im[..., 1:2] / 255, 0, 1))); return words(im, t, C, top)
 
