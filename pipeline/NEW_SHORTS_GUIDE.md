@@ -49,9 +49,10 @@ He said the fake-looking art and crayon work make the book Shorts feel cheap, so
 - **Books (approved Dec 21: "Much better. In that style plus can be unique for each"):** `scripts/scene_page.py`. A close-up of a printed page in real light, the exact book text, one slow glide, then the real cover on a table. No drawings, cartoons or app-style screens.
 - **Each book Short gets its own light.** Used so far: wind chime shadow (`light: chime`, wood table), phone glow then morning (`phone`, bed linen), leaf shadows outdoors (`leaves`, stone). Make a new one for the next: rain on a window, a candle, headlights passing, a ceiling fan, blinds, a porch light.
 - Pick lines that sit close together in the book and tell a tiny story. Check every sentence on the page word for word against the book file.
-- **Songs:** same standard. Real materials and light (wall, paper, sun, metal) instead of flat drawings: see `scripts/scene_wall.py` (People Rebuild).
+- **Songs:** same standard. Real materials and light (wall, paper, sun, metal) instead of flat drawings: the best example is `scripts/scene_glasses.py` (People Rebuild), a real 3D render from `scripts/render3d/` with light that changes frame by frame.
+- **The picture must SHOW what the hook says.** Zachary called the painted-wall version the weakest: the hook was about supper at the sink and the picture was just a wall. If the picture doesn't tell the story with the words covered up, pick a stronger moment in the song instead of polishing.
 - Scenes change through black, never with words ghosting over the cover.
-- The first versions of B01, B02, B03 and S10 are still in `shorts/s27/` but are retired. Don't schedule them.
+- The first versions of B01, B02, B03 and both early S10 versions (paint, wall) are still in `shorts/s27/` but are retired. Don't schedule them.
 
 ## Quality list (from his own notes)
 - Starts right away: no quiet gap, no leftover word.
