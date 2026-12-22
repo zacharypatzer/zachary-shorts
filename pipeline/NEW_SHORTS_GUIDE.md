@@ -59,6 +59,11 @@ Zachary said the 3D glasses version still looked a bit fake. Objects built in co
 - **How:** `scripts/scene_photo.py CFG.json` (example `s27/S10_people_rebuild_photo.json`, picture `assets/plates/glasses_table.jpg`). It needs the picture's horizon, table edge and phone-screen corners, measured in the picture's own pixels at width 1455.
 - **Picture source:** best is a real photo he takes. Otherwise Canva `generate-image` (PORTRAIT_9_16; ask for "real documentary photograph", wear, dust, scratches, dark blurred top third for words, no people, no text, no logos). One picture per Short; his free Canva credits are limited.
 - **Getting the picture:** Claude can make it in Canva, but the shell can't download from canva.com, and there's no allowed-websites setting in his phone app. Give him the Canva link; he downloads it and attaches it in chat.
+- **Zachary approved this look Dec 21 ("Glasses one looks much better now").** Four more pictures are made in his Canva, waiting for him to download and attach them, then rebuild each Short and swap the video inside its existing post:
+  - S08 Floor of Shadows, elevator doors: `MAHeaLoxpBk`
+  - S09 Lost It in the Paperwork, pile of mail with empty table at lower left (slide a printed calendar page with a red circle under the pile): `MAHeaLuo-gw`
+  - S05 Who You Stay For, night kitchen, fridge drawings, lamp (darken it for lamp-off, bring it up at "kitchen light"): `MAHeaFFuj7Q`
+  - S04 Lion's Heart, visitor's chair at a window before dawn (bring the sunrise up): `MAHeaFbJmx4`
 - Keep files under 30 MiB (film grain makes them big: `-crf 21.5 -maxrate 14M`).
 - No AI people, AI video or b-roll. He rejected those.
 
