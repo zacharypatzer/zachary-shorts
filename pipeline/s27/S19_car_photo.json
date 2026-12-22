@@ -1,0 +1,211 @@
+{
+ "dur": 13.08,
+ "audio": "/home/claude/s27/hy.wav",
+ "out": "/home/claude/s27/raw/S19ph.mp4",
+ "accent": "#8fd0ff",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   8.1,
+   "HOW YOU COME BACK  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 100,
+     "w": [
+      [
+       "How long did you",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 180,
+     "w": [
+      [
+       "SIT IN",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 180,
+     "w": [
+      [
+       "THE CAR?",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3.3,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 104,
+     "w": [
+      [
+       "And",
+       3.38
+      ],
+      [
+       "the",
+       3.62
+      ],
+      [
+       "waiting",
+       3.78
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 170,
+     "w": [
+      [
+       "DOESN’T",
+       4.74
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 190,
+     "w": [
+      [
+       "WAIT",
+       5.22
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8.1,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 120,
+     "w": [
+      [
+       "Get",
+       8.18
+      ],
+      [
+       "up",
+       8.42
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 180,
+     "w": [
+      [
+       "SCARED",
+       8.66
+      ]
+     ]
+    },
+    {
+     "c": "#ffffff",
+     "max": 120,
+     "w": [
+      [
+       "get",
+       9.04
+      ],
+      [
+       "up",
+       9.06
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 170,
+     "w": [
+      [
+       "SHAKING",
+       9.28
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 9.94,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 120,
+     "w": [
+      [
+       "Get",
+       10.02
+      ],
+      [
+       "up",
+       10.34
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 150,
+     "w": [
+      [
+       "WITH",
+       10.58
+      ],
+      [
+       "YOUR",
+       10.74
+      ],
+      [
+       "HEART",
+       10.98
+      ]
+     ]
+    },
+    {
+     "c": "#8fd0ff",
+     "max": 150,
+     "w": [
+      [
+       "IN",
+       11.38
+      ],
+      [
+       "YOUR",
+       11.62
+      ],
+      [
+       "THROAT",
+       11.86
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "buzz": [
+  0.3,
+  1.6
+ ],
+ "sweep": 4.0,
+ "window": 5.0,
+ "dome": 8.15
+}

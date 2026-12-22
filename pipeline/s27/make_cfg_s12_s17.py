@@ -9,8 +9,8 @@ def cfg(name, song, a, b, wav, acc, title, tag_at, hook, hold, groups, **k):
         for t, c, m in rows:
             r = []
             for w in t.split():
-                s = round(max(0, ws[i]['s'] - a), 2); assert ''.join(ch for ch in w.lower() if ch.isalnum()) == ''.join(ch for ch in ws[i]['w'].lower() if ch.isalnum()), (w, ws[i]); i += 1; first = s if first is None else first; r.append([w.upper() if m > 120 else w, max(s, .01)])
-            out.append({'c': c, 'max': m, 'w': r})
+                s = round(max(0, ws[i]['s'] - a), 2); assert ''.join(ch for ch in w.lower() if ch.isalnum()) == ''.join(ch for ch in ws[i]['w'].lower() if ch.isalnum()), (w, ws[i]); i += 1; first = s if first is None else first; w.startswith('~') or r.append([w.upper() if m > 120 else w, max(s, .01)])     # ~word = sung in the background, not shown
+            r and out.append({'c': c, 'max': m, 'w': r})
         if first >= hold: cards.append({'at': round(first - .08, 2), 'rows': out})
     c = {'dur': round(b - a, 2), 'audio': R + wav, 'out': R + f'raw/{name[:3]}ph.mp4', 'accent': acc, 'tags': [[0, 'STAGE 4 SURVIVOR  ·  4 YEARS CLEAR'], [tag_at, title + '  ·  FULL SONG ON MY CHANNEL']], 'cards': cards, **k}
     json.dump(c, open(f'{P}/{name}.json', 'w'), indent=1, ensure_ascii=False); print(name, c['dur'], [(q['at'], ' / '.join(' '.join(w[0] for w in r['w']) for r in q['rows'])) for q in cards])

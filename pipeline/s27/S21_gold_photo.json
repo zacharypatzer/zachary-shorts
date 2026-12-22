@@ -1,0 +1,196 @@
+{
+ "dur": 12.35,
+ "audio": "/home/claude/s27/fg.wav",
+ "out": "/home/claude/s27/raw/S21ph.mp4",
+ "accent": "#ffd27a",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   8.4,
+   "FOOTPRINTS OF GOLD  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 100,
+     "w": [
+      [
+       "Who left",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 170,
+     "w": [
+      [
+       "FOOTPRINTS",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 180,
+     "w": [
+      [
+       "ON YOU?",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3.85,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 104,
+     "w": [
+      [
+       "The",
+       3.93
+      ],
+      [
+       "gold",
+       4.33
+      ],
+      [
+       "is",
+       4.73
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 160,
+     "w": [
+      [
+       "EVERY",
+       4.97
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 170,
+     "w": [
+      [
+       "FOOTPRINT",
+       5.29
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 5.77,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 104,
+     "w": [
+      [
+       "that",
+       5.85
+      ],
+      [
+       "you",
+       6.01
+      ],
+      [
+       "leave",
+       6.17
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 150,
+     "w": [
+      [
+       "ON",
+       6.65
+      ],
+      [
+       "SOMEBODY",
+       7.13
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 180,
+     "w": [
+      [
+       "ELSE",
+       7.85
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 8.33,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 110,
+     "w": [
+      [
+       "So",
+       8.41
+      ],
+      [
+       "leave",
+       8.65
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 170,
+     "w": [
+      [
+       "FOOTPRINTS",
+       9.05
+      ]
+     ]
+    },
+    {
+     "c": "#ffd27a",
+     "max": 180,
+     "w": [
+      [
+       "OF",
+       9.69
+      ],
+      [
+       "GOLD",
+       9.85
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "steps": [
+  0.35,
+  1.2,
+  4.0,
+  0.3
+ ],
+ "glow": [
+  8.2,
+  10.4
+ ]
+}
