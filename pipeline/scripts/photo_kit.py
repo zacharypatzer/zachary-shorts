@@ -14,3 +14,11 @@ def finish(im, t, T, C, top=None, gain=1.28, push=(.028, .050), cy=.526, near0=.
     im = im * (1 + .18 * im) / (1 + im * .55) * gain; im = 255 * np.clip(im, 0, 1) ** (1 / 2.2); u = t / T; near = np.clip((YS - near0) / (1 - near0), 0, 1); z = (W / BW) * (1.012 + push[0] * u + (push[1] * u + .004) * near)
     im = cv2.remap(im.astype(f32), ((XG - 540) / z + BW / 2 + (drift - 2 * drift * u) * (1 - near)).astype(f32), ((YG - 1010) / z + BH * cy + dy).astype(f32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
     im = im * (1 - SHADE * shade) + rng.normal(0, 2.0, (H, W, 1)).astype(f32) * (.6 + .4 * np.sin(np.pi * np.clip(im[..., 1:2] / 255, 0, 1))); return words(im, t, C, top)
+
+def plate916(name):                     # 1152x2048 pictures (Meta): linear picture, grids, points in the picture's own pixels, scale
+    p = cv2.imread(A + '/assets/plates/' + name); r = BW / 1152; h = int(round(p.shape[0] * r)); p = cv2.resize(p, (BW, h), interpolation=cv2.INTER_CUBIC).astype(f32); x, y = np.meshgrid(np.arange(BW, dtype=f32), np.arange(h, dtype=f32)); return (np.clip(p, 0, 255) / 255) ** 2.2, x, y, x / r, y / r, r
+def smoke(shape, x, y, t, tall, wide, seed=0, rise=95., curl=1.0):   # soft wisps going up from (x, y), 0..1; made small and enlarged
+    h, w = shape; q = 4; yy, xx = np.mgrid[0:h // q, 0:w // q].astype(f32) * q; u = np.clip((y - yy) / tall, 0, 1); out = 0
+    for i in range(3):
+        c = x + wide * u ** .8 * curl * (np.sin(u * 5.2 - t * rise / tall * 5.2 + seed + i * 2.1) * .8 + .5 * np.sin(u * 11 - t * rise / tall * 11 + i * 1.3 + seed)); s = 3 + wide * (.10 + .42 * u); out = out + np.exp(-((xx - c) / s) ** 2) * (.55 + .45 * np.sin(u * 7 - t * 1.7 + i * 2 + seed))
+    out = out * np.clip(u / .05, 0, 1) * (1 - u) ** 1.5 * (yy < y); return cv2.resize(np.maximum(out, 0).astype(f32) / 2, (w, h))[..., None]
