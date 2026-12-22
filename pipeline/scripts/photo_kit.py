@@ -1,0 +1,16 @@
+"""Shared by the photo-real scenes: loads a picture (points are in its own pixels at width 1455), camera push, film finish."""
+from scene_kit import *
+BW = 1240; K = BW / 1455; rng = np.random.default_rng(9)
+def plate(name):
+    p = cv2.imread(A + '/assets/plates/' + name); p = cv2.resize(p, (BW, int(round(p.shape[0] * BW / p.shape[1]))), interpolation=cv2.INTER_AREA).astype(f32); return (p / 255) ** 2.2
+BH = int(round(2720 * BW / 1536)); X, Y = np.meshgrid(np.arange(BW, dtype=f32), np.arange(BH, dtype=f32)); XI, YI = X / K, Y / K
+L_ = lambda a: (a @ f32([.11, .59, .30]))[..., None]
+def poly(pts, soft=1.0, ss=4): m = np.zeros((BH, BW), np.uint8); cv2.fillPoly(m, [np.int32(np.array(pts) * K * 16)], 255, cv2.LINE_AA, 4); return cv2.GaussianBlur(m.astype(f32) / 255, (0, 0), soft)
+def cut(img, pts, grow=9):             # refine a rough outline to the real edges in the photo
+    s = (np.clip(img, 0, 1) ** (1 / 2.2) * 255).astype(np.uint8); m = (poly(pts, .5) > .5).astype(np.uint8); k = np.ones((2 * grow + 1,) * 2, np.uint8); g = np.full(m.shape, cv2.GC_BGD, np.uint8); g[cv2.dilate(m, k) > 0] = cv2.GC_PR_BGD; g[m > 0] = cv2.GC_PR_FGD; g[cv2.erode(m, k) > 0] = cv2.GC_FGD
+    cv2.grabCut(s, g, None, np.zeros((1, 65)), np.zeros((1, 65)), 4, cv2.GC_INIT_WITH_MASK); r = ((g == 1) | (g == 3)).astype(np.uint8); r = cv2.morphologyEx(cv2.morphologyEx(r, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)), cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)); return cv2.GaussianBlur(r.astype(f32), (0, 0), 1.0)
+YS = YG / H
+def finish(im, t, T, C, top=None, gain=1.28, push=(.028, .050), cy=.526, near0=.27, drift=6, shade=.85, dy=0):
+    im = im * (1 + .18 * im) / (1 + im * .55) * gain; im = 255 * np.clip(im, 0, 1) ** (1 / 2.2); u = t / T; near = np.clip((YS - near0) / (1 - near0), 0, 1); z = (W / BW) * (1.012 + push[0] * u + (push[1] * u + .004) * near)
+    im = cv2.remap(im.astype(f32), ((XG - 540) / z + BW / 2 + (drift - 2 * drift * u) * (1 - near)).astype(f32), ((YG - 1010) / z + BH * cy + dy).astype(f32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+    im = im * (1 - SHADE * shade) + rng.normal(0, 2.0, (H, W, 1)).astype(f32) * (.6 + .4 * np.sin(np.pi * np.clip(im[..., 1:2] / 255, 0, 1))); return words(im, t, C, top)

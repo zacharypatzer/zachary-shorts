@@ -1,0 +1,194 @@
+{
+ "dur": 14.93,
+ "audio": "/home/claude/s27/fs.wav",
+ "out": "/home/claude/s27/raw/S08ph.mp4",
+ "accent": "#ffd84a",
+ "tags": [
+  [
+   0,
+   "STAGE 4 SURVIVOR  ·  4 YEARS CLEAR"
+  ],
+  [
+   12.4,
+   "FLOOR OF SHADOWS  ·  FULL SONG ON MY CHANNEL"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 96,
+     "w": [
+      [
+       "What’s waiting",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ffd84a",
+     "max": 150,
+     "w": [
+      [
+       "ON THE",
+       0
+      ]
+     ]
+    },
+    {
+     "c": "#ffd84a",
+     "max": 170,
+     "w": [
+      [
+       "4TH FLOOR?",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 3.73,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 100,
+     "w": [
+      [
+       "But",
+       3.81
+      ],
+      [
+       "it’s",
+       4.05
+      ],
+      [
+       "still",
+       4.37
+      ],
+      [
+       "a",
+       4.53
+      ]
+     ]
+    },
+    {
+     "c": "#ffd84a",
+     "max": 150,
+     "w": [
+      [
+       "MOUNTAIN",
+       4.69
+      ]
+     ]
+    },
+    {
+     "c": "#ffd84a",
+     "max": 170,
+     "w": [
+      [
+       "CLIMB",
+       5.25
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 7.81,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 100,
+     "w": [
+      [
+       "And",
+       7.89
+      ],
+      [
+       "a",
+       8.13
+      ],
+      [
+       "current",
+       8.29
+      ],
+      [
+       "runs",
+       8.85
+      ]
+     ]
+    },
+    {
+     "c": "#ffd84a",
+     "max": 150,
+     "w": [
+      [
+       "RIGHT",
+       9.17
+      ]
+     ]
+    },
+    {
+     "c": "#ffd84a",
+     "max": 160,
+     "w": [
+      [
+       "THROUGH",
+       9.49
+      ],
+      [
+       "ME",
+       9.81
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": 10.93,
+   "rows": [
+    {
+     "c": "#ffffff",
+     "max": 100,
+     "w": [
+      [
+       "Every",
+       11.01
+      ]
+     ]
+    },
+    {
+     "c": "#ffd84a",
+     "max": 140,
+     "w": [
+      [
+       "SINGLE",
+       11.97
+      ]
+     ]
+    },
+    {
+     "c": "#ffd84a",
+     "max": 150,
+     "w": [
+      [
+       "TIME",
+       13.17
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "floors": [
+  0,
+  3.3,
+  6.6,
+  9.8
+ ],
+ "open": 11.0,
+ "zap": 8.2
+}

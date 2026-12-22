@@ -52,18 +52,16 @@ He said the fake-looking art and crayon work make the book Shorts feel cheap, so
 - **Songs:** same standard. Real materials and light (wall, paper, sun, metal) instead of flat drawings: the best example is `scripts/scene_glasses.py` (People Rebuild), a real 3D render from `scripts/render3d/` with light that changes frame by frame.
 - **The picture must SHOW what the hook says.** Zachary called the painted-wall version the weakest: the hook was about supper at the sink and the picture was just a wall. If the picture doesn't tell the story with the words covered up, pick a stronger moment in the song instead of polishing.
 - Scenes change through black, never with words ghosting over the cover.
-- The first versions of B01, B02, B03 and the three early S10 versions (paint, wall, 3D glasses) are still in `shorts/s27/` but are retired. Don't schedule them.
+- The first versions of B01, B02, B03 and the three early S10 versions (paint, wall, 3D glasses) are still in `shorts/s27/` but are retired. Also retired: the drawn versions of S04, S05, S08 and S09. Don't schedule them.
 
 ## Photo-real pictures (the best look so far, Dec 21, 2026)
 Zachary said the 3D glasses version still looked a bit fake. Objects built in code are too clean, so start from a photo-quality picture and add only light, shadows, a slow camera push, and words.
 - **How:** `scripts/scene_photo.py CFG.json` (example `s27/S10_people_rebuild_photo.json`, picture `assets/plates/glasses_table.jpg`). It needs the picture's horizon, table edge and phone-screen corners, measured in the picture's own pixels at width 1455.
 - **Picture source:** best is a real photo he takes. Otherwise Canva `generate-image` (PORTRAIT_9_16; ask for "real documentary photograph", wear, dust, scratches, dark blurred top third for words, no people, no text, no logos). One picture per Short; his free Canva credits are limited.
 - **Getting the picture:** Claude can make it in Canva, but the shell can't download from canva.com, and there's no allowed-websites setting in his phone app. Give him the Canva link; he downloads it and attaches it in chat.
-- **Zachary approved this look Dec 21 ("Glasses one looks much better now").** Four more pictures are made in his Canva, waiting for him to download and attach them, then rebuild each Short and swap the video inside its existing post:
-  - S08 Floor of Shadows, elevator doors: `MAHeaLoxpBk`
-  - S09 Lost It in the Paperwork, pile of mail with empty table at lower left (slide a printed calendar page with a red circle under the pile): `MAHeaLuo-gw`
-  - S05 Who You Stay For, night kitchen, fridge drawings, lamp (darken it for lamp-off, bring it up at "kitchen light"): `MAHeaFFuj7Q`
-  - S04 Lion's Heart, visitor's chair at a window before dawn (bring the sunrise up): `MAHeaFbJmx4`
+- **Zachary approved this look Dec 21 ("Glasses one looks much better now").** Done this way: S04, S05, S08, S09, S10. Shared tools: `scripts/photo_kit.py`; scenes: `scene_photo.py`, `scene_photo_elevator.py`, `_kitchen.py`, `_window.py`, `_mail.py`; pictures: `pipeline/assets/plates/`.
+- His Canva monthly picture limit is used up (Dec 21). He suggested Gemini or Meta instead: give him a copy-ready prompt box for each picture; he makes it in that app and attaches it here. Stills first. He's also open to 5-10 second clips.
+- No fast flashing light: never more than 3 flashes a second (it can trigger seizures).
 - Keep files under 30 MiB (film grain makes them big: `-crf 21.5 -maxrate 14M`).
 - No AI people, AI video or b-roll. He rejected those.
 
