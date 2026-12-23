@@ -19,7 +19,7 @@ Read this before making, changing or scheduling ANY Short. It replaces the old q
 ## Posting plan (his decision, from Jan 1, 2027)
 - 2 Shorts a day for two different audiences: **9 AM and 3 PM Pacific**. Networks: Instagram, TikTok, YouTube, Threads. Never Facebook.
 - Mon / Wed / Fri: song at 9, **book at 3** (one book each per week). Tue / Thu / Sat / Sun: two songs.
-- 7 PM full song (YouTube only) through Jan 12, then only when he decides to add a new one.
+- 1 PM full song (YouTube only; was 7 PM until Dec 22, 2026) through Jan 12, then only when he decides to add a new one. Nothing goes to YouTube after 3 PM Pacific.
 - Old-style Shorts hold a spot until a new one replaces it. Then the old post goes to draft, never deleted.
 - Don't put two heavy grief ones back to back. Same song no sooner than 7 days apart.
 
