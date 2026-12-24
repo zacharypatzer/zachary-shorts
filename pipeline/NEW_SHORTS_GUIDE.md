@@ -65,6 +65,9 @@ Zachary said the 3D glasses version still looked a bit fake. Objects built in co
 - Keep files under 30 MiB (film grain makes them big: `-crf 21.5 -maxrate 14M`).
 - No AI people, AI video or b-roll. He rejected those.
 
+## Second style: lyric pictures (Dec 24, 2026, being tested)
+Zachary liked the Christmas Eve Short and said this version "could be awesome as well". His photo opens and closes it; between, one Meta/Gemini still per pair of lyric lines, soft fades, slow zooms, small movement (snow outside windows, lights, candle flicker). About 46 s, about 4 pictures. For songs where each line paints a picture. No viewer numbers yet. Here soft fades between pictures are fine. How: `scripts/scene_lyric_pictures.py`; pictures `assets/plates/xmas_*.webp`.
+
 ## Quality list (from his own notes)
 - Starts right away: no quiet gap, no leftover word.
 - No jumps: one uncut stretch of the song, one smooth camera move, no hard cuts.
