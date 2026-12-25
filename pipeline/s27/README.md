@@ -33,13 +33,13 @@ Zachary said the first sample was a strong improvement but needs far more intrig
 - **Sound-off check, who is talking:** if the words belong to somebody else (a widower, a caller), don't put Zachary's face next to them, and label the speakers, so nobody thinks it happened to him.
 
 ## Posting plan from Jan 1, 2027 (Zachary's call, Dec 21, 2026)
-- 2 Shorts a day, each for a different audience, 9 AM and 3 PM PT (his windows were 8-9 AM and 2-3 PM; the later hour in each scored higher on YouTube and Instagram in Metricool), plus the full song at 7 PM.
+- 2 Shorts a day, each for a different audience, 9 AM and 3 PM PT (his windows were 8-9 AM and 2-3 PM; the later hour in each scored higher on YouTube and Instagram in Metricool), plus the full song at 1 PM (was 7 PM until Dec 22, 2026).
 - Mon / Wed / Fri: 9 AM song Short + 3 PM book Short, so each of the 3 books gets one a week. Tue / Thu / Sat / Sun: 2 song Shorts.
 - Old-style Shorts only hold a spot until a new-style one replaces them; extras go to draft, never deleted.
-- Week 1 set up in Metricool Dec 21 (log: `sched_log.tsv`). **Jan 8-31 still has the old 3-a-day schedule and needs the same change.** 7 PM full songs end Jan 12. Only 9 book Shorts exist for 13 January book days: 4 more needed.
+- Week 1 set up in Metricool Dec 21 (log: `sched_log.tsv`). Jan 8-31 was switched over the same day: all 62 January Shorts are new style, with all 13 book Shorts made. 1 PM full songs end Jan 12.
 
 ## Building the rest (Zachary's go-ahead, Dec 21): replace EVERY old Short, songs and books, with the new style
-- 7 PM full songs: only new ones when he decides to add one. Nothing gets refilled after Jan 12.
+- 1 PM full songs: only new ones when he decides to add one. Nothing gets refilled after Jan 12.
 - Scene Shorts: `scene_cover.py` splits a song's vertical cover into the scene and his cut-out; `story_text.py` = shared text and encoder; `story_audio.py` = one uncut stretch, whine notched. Audio comes from the Drive MP3 (ids in CATALOG.md).
 - Book Shorts: use real lines from the book (EPUBs on his private "Real Life Series Files" page; never put manuscripts in this repo). Music under them is an instrumental stretch, so no sung words fight the text.
 - S03 (Jan 5 9 AM), S04 (Jan 6 9 AM), B01 (Jan 6 3 PM) approved and scheduled Dec 21; the old posts in those spots are drafts.

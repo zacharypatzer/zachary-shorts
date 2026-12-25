@@ -1,4 +1,4 @@
-# START HERE: everything Zachary is working on (updated Dec 21, 2026)
+# START HERE: everything Zachary is working on (updated Dec 25, 2026)
 
 One page to find every project, where its files are, and the words to say to pick it up.
 Nothing is ever deleted. Projects that are passed on or on hold stay listed here.
@@ -49,15 +49,10 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 2. **Full lyric videos after Jan 12**: nothing until he decides to add one (his call, Dec 21).
 3. Ask him about reposting the bell-ringing video. It beat everything about 10x, but on Nov 30 he chose not to repost it, so only bring it up again if the numbers call for it.
 
-### Open notes (from the stats check, Nov 30)
-- 7 PM YouTube clash in December: book Shorts and full lyric videos both at 7 PM on Dec 2, 6, 9, 13, 30.
-- Dec 5: Dying to Live is in both the 3 PM and 5:30 PM slots.
-
 ### Songs not finished yet (drafts)
 Drafts stay out of this repo until a version works (his rule). They're saved in Claude's memory (song drafts files) and the chats below.
 | Song | Status | Where the lyrics are |
 |---|---|---|
-| Nobody Wore a Cape (cinematic pop-rock, hero tribute, no names) | Final draft passed the checker, ready to run in Suno | Memory file "song-drafts-2"; chat "Avengers song lyrics idea" (Nov 30) |
 | Pour One More (toast song) | On hold, wasn't working | `pipeline/songs/pour_one_more/` + memory "song-drafts" |
 | Bless Your Heart slow sway duet | Set aside | Memory "bless-your-heart" |
 
@@ -71,7 +66,7 @@ Drafts stay out of this repo until a version works (his rule). They're saved in 
 | Plot Twist disco-funk version | Passed on, replaced by the rap version | Memory "song-drafts" |
 | Even If We Fall, Bleeding the Same Red | Skipped: same words as other takes | `full/`, `full_videos/sched/` |
 | Raise One for Jim | Private one-time song. Never post | `pipeline/songs/raise_one_for_jim/` |
-| Bloodline Endures, Bleeding the Same, True Strength Isn't Loud, Lone Wolf Rising, A New God Rises, Beacon of Hope, The Patzer Pro-Files, Maze Made the Man | DO NOT SHARE for now (Dec 8, 2026). Drafts in Metricool, off the website | `pipeline/DO_NOT_SHARE.md` |
+| Bloodline Endures, Bleeding the Same, True Strength Isn't Loud, Lone Wolf Rising, A New God Rises, Beacon of Hope, The Patzer Pro-Files, Maze Made the Man, Cancer Fighter | DO NOT SHARE for now (Dec 8, 2026; Cancer Fighter added Dec 20). Drafts in Metricool, off the website | `pipeline/DO_NOT_SHARE.md` |
 
 ### Books (The Real Life Series, live on Amazon)
 1. Real Life Happens. Real People Don't.

@@ -15,7 +15,7 @@ until he takes it off the list himself. Keep every file (videos in `full/`, payl
 | Maze Made the Man | d_maze_made_the_man | Dec 8, 2026 | Jan 5, 2027 7 PM | Metricool post switched to draft (id 459634752), website card removed |
 | Cancer Fighter | d_cancer_fighter | Dec 20, 2026 | Jan 12, 2027 7 PM | Same song as We Die Before We Quit under a different title. Metricool post is a draft (id 477097572, checked Dec 23, 2026); website card removed Dec 23, 2026 |
 
-"For now" (his words): he may bring them back. To bring one back, set its Metricool draft to scheduled on an open 7 PM slot
+"For now" (his words): he may bring them back. To bring one back, set its Metricool draft to scheduled on an open 1 PM Pacific slot (nothing goes to YouTube after 3 PM)
 and re-add its card to `SONGS` in docs/index.html (`["Title", "slug", "YYYY-MM-DD", "more", 0]`).
 
 Also never post (older rules, see START_HERE.md "On hold / passed on"): Raise One for Jim, Light the Way (Drive take).
