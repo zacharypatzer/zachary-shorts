@@ -58,7 +58,6 @@ like "(Early Take)" so DistroKid doesn't block them, no paid add-ons.
 - Words Unspoken Remain Thoughts
 - Monsters Out of Shadows
 - Empty Out the Cup
-- The Man Behind the Scenes
 - Stranger's Anchor
 - Just Remember My Name
 - The Ink Is Setting
@@ -69,7 +68,7 @@ See drive_versions/early_takes.tsv (18 takes).
 
 ## Never upload (kept for the record)
 - Do Not Share list: Bloodline Endures, Bleeding the Same, True Strength Isn't Loud, Lone Wolf Rising,
-  A New God Rises, Beacon of Hope, The Patzer Pro-Files, Maze Made the Man
+  A New God Rises, Beacon of Hope, The Patzer Pro-Files, Maze Made the Man, The Man Behind the Scenes
 - Duplicate takes (same words, skipped Nov 30): Bleeding the Same Red, Even If We Fall
 - Raise One for Jim, Light the Way (Drive take), That'd Be Easy
 - Under 3 min: Follow Along, Thank You for Joining, Living 2 Die (short take), Tick Talk Whoa

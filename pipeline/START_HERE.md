@@ -66,7 +66,7 @@ Drafts stay out of this repo until a version works (his rule). They're saved in 
 | Plot Twist disco-funk version | Passed on, replaced by the rap version | Memory "song-drafts" |
 | Even If We Fall, Bleeding the Same Red | Skipped: same words as other takes | `full/`, `full_videos/sched/` |
 | Raise One for Jim | Private one-time song. Never post | `pipeline/songs/raise_one_for_jim/` |
-| Bloodline Endures, Bleeding the Same, True Strength Isn't Loud, Lone Wolf Rising, A New God Rises, Beacon of Hope, The Patzer Pro-Files, Maze Made the Man, Cancer Fighter | DO NOT SHARE for now (Dec 8, 2026; Cancer Fighter added Dec 20). Drafts in Metricool, off the website | `pipeline/DO_NOT_SHARE.md` |
+| Bloodline Endures, Bleeding the Same, True Strength Isn't Loud, Lone Wolf Rising, A New God Rises, Beacon of Hope, The Patzer Pro-Files, Maze Made the Man, Cancer Fighter, The Man Behind the Scenes | DO NOT SHARE for now (Dec 8, 2026; Cancer Fighter added Dec 20, The Man Behind the Scenes added Dec 25). Drafts in Metricool, off the website | `pipeline/DO_NOT_SHARE.md` |
 
 ### Books (The Real Life Series, live on Amazon)
 1. Real Life Happens. Real People Don't.

@@ -14,6 +14,7 @@ until he takes it off the list himself. Keep every file (videos in `full/`, payl
 | The Patzer Pro-Files | d_patzer_pro_files | Dec 8, 2026 | Dec 28, 2026 7 PM | Metricool post switched to draft (id 459634702), website card removed |
 | Maze Made the Man | d_maze_made_the_man | Dec 8, 2026 | Jan 5, 2027 7 PM | Metricool post switched to draft (id 459634752), website card removed |
 | Cancer Fighter | d_cancer_fighter | Dec 20, 2026 | Jan 12, 2027 7 PM | Same song as We Die Before We Quit under a different title. Metricool post is a draft (id 477097572, checked Dec 23, 2026); website card removed Dec 23, 2026 |
+| The Man Behind the Scenes | d_man_behind_the_scenes | Dec 25, 2026 | Went out Dec 25, 2026 1 PM | His call: the chorus says "prodigal" ("prodigal son" idea). Full video was published on YouTube Dec 25 (1TSLWrLlUyo, Metricool id 481648658); he is removing it from YouTube himself. Website card removed Dec 25, 2026. Do not reschedule it as a missed post |
 
 "For now" (his words): he may bring them back. To bring one back, set its Metricool draft to scheduled on an open 1 PM Pacific slot (nothing goes to YouTube after 3 PM)
 and re-add its card to `SONGS` in docs/index.html (`["Title", "slug", "YYYY-MM-DD", "more", 0]`).

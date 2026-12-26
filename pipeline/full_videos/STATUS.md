@@ -56,7 +56,7 @@ Caution noted in an Oct 30, 2026 chat: early takes of songs already on YouTube c
 ## Phase 2 progress (Nov 30, 2026)
 Scheduled (7 PM PT, all ids in `sched_log.tsv`, every one checked in Metricool as Pending on Nov 30):
 Dec 17 Living 2 Die or Dying 2 Live, Dec 18 Time Is the Currency, Dec 19 Keep On Breathing, Dec 20 Cancer Fighter, Dec 21 Cancer Fighters Blueprint,
-Dec 22 Quality Over Quantity, Dec 23 Words Unspoken Remain Thoughts, Dec 24 Empty Out the Cup, Dec 25 The Man Behind the Scenes, Dec 26 Stranger's Anchor,
+Dec 22 Quality Over Quantity, Dec 23 Words Unspoken Remain Thoughts, Dec 24 Empty Out the Cup, Dec 25 The Man Behind the Scenes (went out, then pulled by him the same day: DO_NOT_SHARE.md, don't repost), Dec 26 Stranger's Anchor,
 Dec 27 Beacon of Hope, Dec 28 The Patzer Pro-Files, Dec 29 Just Remember My Name, Dec 30 Bloodline Endures, Jan 1 Bleeding the Same,
 Jan 3 The Ink Is Setting, Jan 4 Intertwined Motivational Minds, Jan 5 Maze Made the Man, Jan 6 True Strength Isn't Loud, Jan 7 Lone Wolf Rising, Jan 8 A New God Rises.
 
