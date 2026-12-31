@@ -160,3 +160,5 @@ Dec 16, 2026 (his ask): two scheduled full videos rebuilt so on-screen words mat
 Dec 17, 2026 (his ask): swapped I Ain't a Rapper to Dec 17 7 PM and Living 2 Die or Dying 2 Live to Dec 20 7 PM (both verified Pending; website dates updated).
 
 Dec 23, 2026 (his OK): CURRENT SCHEDULE, replaces every 7 PM note and open-slot list above. Full songs post at 1 PM Pacific, YouTube only, one a day Dec 24 to Jan 12, 2027 (each checked in Metricool: Pending, not a draft). Ids are the last lines of `sched_log.tsv`; "none" there means nothing posts that day. After Jan 12, only when he adds one. Cancer Fighter, Live Now Die Later (Early Take C) and Only The Strong Survive (Early Take C) are drafts in Metricool, so their website cards were removed. Website cards now appear at 1 PM on their date.
+
+Dec 31, 2026 (his ask): Words Unspoken Remain Thoughts is on hold (DO_NOT_SHARE.md; Metricool draft id 496866899). Cancer Fighters Blueprint moved Jan 12 -> Jan 1, 2027 1 PM (id 496866928). Full songs now end Jan 11, 2027; nothing on Jan 12.

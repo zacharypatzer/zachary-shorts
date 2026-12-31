@@ -38,7 +38,7 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 |---|---|---|---|
 | **2027 Shorts, new style** | Running. From Jan 1: 2 a day at 9 AM + 3 PM (books Mon/Wed/Fri 3 PM). ALL of January (62 posts, Jan 1-31) is new style, checked in Metricool Dec 21, 2026. Nothing scheduled from Feb 1 on. | `pipeline/NEW_SHORTS_GUIDE.md`, `pipeline/s27/README.md` "What's left" | "keep building the new Shorts" |
 | Old 2027 January set (102 posts) | Being replaced one by one; replaced posts become drafts, never deleted | `pipeline/q27/README.md`, ids `q27/sched_log.tsv` | (don't build more of these) |
-| Full lyric videos to YouTube, 1 PM Pacific (was 7 PM until Dec 22, 2026) | Scheduled through Jan 12, 2027. After that, only when Zachary decides to add a new song. Don't refill the slot. | `pipeline/full_videos/STATUS.md`, `full_videos/sched_log.tsv` (Metricool is right if they differ) | "add a full song" |
+| Full lyric videos to YouTube, 1 PM Pacific (was 7 PM until Dec 22, 2026) | Scheduled through Jan 11, 2027. After that, only when Zachary decides to add a new song. Don't refill the slot. | `pipeline/full_videos/STATUS.md`, `full_videos/sched_log.tsv` (Metricool is right if they differ) | "add a full song" |
 | Dec 2026 boost Shorts (Facebook limited till March) | DONE Dec 2: 40 extra quick-hook Shorts scheduled + checked Pending, 11 AM daily Dec 3-31 and 6:30 PM Dec 21-31, YouTube/TikTok/Instagram/Threads | `pipeline/qx/README.md`, ids `qx/sched_log.tsv` | "check the December boost numbers" |
 | Dec 2026 Shorts (3 PM, 5:30 PM, 12 PM story, 10 AM carousels) | Running through Dec 31 | `pipeline/qh/`, `pipeline/carousels/` | (runs on its own) |
 | Book commercials | Thursdays 10:45 AM: Dec 3, 10, 17, 24, plus Dec 31 "Moving" (animated, People Rebuild instrumental; script pipeline/books_moving/render.py) | `shorts/books/RLS_Commercial_*` | (runs on its own) |
@@ -46,7 +46,7 @@ and the three Real Life Series books on Amazon. Most of his audience is women 50
 
 ### Next up
 1. **Keep building new-style Shorts**: January is finished. February is next. Planning day is the 18th of each month (scheduled task, 11:13 AM PT): check the numbers and lean toward what won. Remake the 3 saved Nobody Wore a Cape Shorts in the new style.
-2. **Full lyric videos after Jan 12**: nothing until he decides to add one (his call, Dec 21).
+2. **Full lyric videos after Jan 11**: nothing until he decides to add one (his call, Dec 21).
 3. Ask him about reposting the bell-ringing video. It beat everything about 10x, but on Nov 30 he chose not to repost it, so only bring it up again if the numbers call for it.
 
 ### Songs not finished yet (drafts)
@@ -66,7 +66,7 @@ Drafts stay out of this repo until a version works (his rule). They're saved in 
 | Plot Twist disco-funk version | Passed on, replaced by the rap version | Memory "song-drafts" |
 | Even If We Fall, Bleeding the Same Red | Skipped: same words as other takes | `full/`, `full_videos/sched/` |
 | Raise One for Jim | Private one-time song. Never post | `pipeline/songs/raise_one_for_jim/` |
-| Bloodline Endures, Bleeding the Same, True Strength Isn't Loud, Lone Wolf Rising, A New God Rises, Beacon of Hope, The Patzer Pro-Files, Maze Made the Man, Cancer Fighter, The Man Behind the Scenes | DO NOT SHARE for now (Dec 8, 2026; Cancer Fighter added Dec 20, The Man Behind the Scenes added Dec 25). Drafts in Metricool, off the website | `pipeline/DO_NOT_SHARE.md` |
+| Bloodline Endures, Bleeding the Same, True Strength Isn't Loud, Lone Wolf Rising, A New God Rises, Beacon of Hope, The Patzer Pro-Files, Maze Made the Man, Cancer Fighter, The Man Behind the Scenes, Words Unspoken Remain Thoughts | DO NOT SHARE for now (Dec 8, 2026; Cancer Fighter added Dec 20, The Man Behind the Scenes added Dec 25; Words Unspoken added Dec 31). Drafts in Metricool, off the website | `pipeline/DO_NOT_SHARE.md` |
 
 ### Books (The Real Life Series, live on Amazon)
 1. Real Life Happens. Real People Don't.
